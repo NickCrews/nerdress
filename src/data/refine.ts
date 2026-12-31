@@ -31,7 +31,7 @@
  *   "SE Division St" as "S East Division St" ~4x as often as a literal "S West Temple St"
  *   occurs; `road:split-directional` counts both.
  * - A road of two directionals ("E North") is a pre-directional and a name.
- * - A directional and one suffix-spelled word that isn't an everyday type ("N Wells", "S Lake")
+ * - A one-letter directional and one suffix-spelled word that isn't an everyday type ("N Wells", "S Lake")
  *   is a pre-directional and a name; "N Street" and "North Rd" are a name and a type.
  *   `road:directional-before-suffix-name` counts them.
  * - "Old" before a pre-typed road is StreetNamePreModifier ("Old Hwy 9"); elsewhere it's part
@@ -291,6 +291,8 @@ function preTypeLength(t: readonly string[], start: number): number {
   // "Illinois Route 31", "New Mexico Highway 5"
   for (const len of [1, 2]) {
     if (!STATE_NAMES.has(t.slice(start, start + len).join(" "))) continue;
+    // "Pennsylvania Ave E" is an avenue, though "Avenue E" has a pre-type.
+    if (!/^(route|rte|rt|highway|hwy|state|sr)$/.test(t[start + len] ?? "")) continue;
     const rest = preTypeLength(t, start + len);
     if (rest > 0) return rest + len;
   }
@@ -371,8 +373,9 @@ export function refineRoad(tokens: readonly string[], notes: string[]): Label[] 
     return labels;
   }
 
-  // "N Wells", "S Lake": Wells and Lake are USPS suffixes, but a street isn't named "N".
-  if (n === 2 && directional(t[0]!) && isSuffix(t[1]!, []) && !isThoroughfare(t[1]!)) {
+  // "N Wells", "S Lake": Wells and Lake are USPS suffixes, but a street isn't named "N". One can be
+  // named "Northwest" ("Northwest Expressway").
+  if (n === 2 && /^[nsew]$/.test(t[0]!) && isSuffix(t[1]!, []) && !isThoroughfare(t[1]!)) {
     notes.push("road:directional-before-suffix-name");
     const labels: Label[] = ["StreetNamePreDirectional", "StreetName"];
     noteDirectional(labels);

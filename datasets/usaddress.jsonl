@@ -661,7 +661,7 @@
 {"text":"2780 WATERFRONT PKWY EAST DR STE 200","spans":[["2780","AddressNumber"],["WATERFRONT PKWY EAST","StreetName"],["DR","StreetNamePostType"],["STE","OccupancyType"],["200","OccupancyIdentifier"]]}
 {"text":"1750 TYSONS BLVD FOURTH FL","spans":[["1750","AddressNumber"],["TYSONS","StreetName"],["BLVD","StreetNamePostType"],["FOURTH","OccupancyIdentifier"],["FL","OccupancyType"]]}
 {"text":"6477 COLLEGE PARK SQUARE","spans":[["6477","AddressNumber"],["COLLEGE PARK","StreetName"],["SQUARE","StreetNamePostType"]]}
-{"text":"7322 SW FREEWAY STE 1600","spans":[["7322","AddressNumber"],["SW","StreetNamePreDirectional"],["FREEWAY","StreetName"],["STE","OccupancyType"],["1600","OccupancyIdentifier"]]}
+{"text":"7322 SW FREEWAY STE 1600","spans":[["7322","AddressNumber"],["SW","StreetName"],["FREEWAY","StreetNamePostType"],["STE","OccupancyType"],["1600","OccupancyIdentifier"]]}
 {"text":"6405 G DICKENS PL","spans":[["6405","AddressNumber"],["G","AddressNumberSuffix"],["DICKENS","StreetName"],["PL","StreetNamePostType"]]}
 {"text":"223 PERIMETER CENTER PARKWAY","spans":[["223","AddressNumber"],["PERIMETER CENTER","StreetName"],["PARKWAY","StreetNamePostType"]]}
 {"text":"340 ROYAL POINCIANA WAY STE 305","spans":[["340","AddressNumber"],["ROYAL POINCIANA","StreetName"],["WAY","StreetNamePostType"],["STE","OccupancyType"],["305","OccupancyIdentifier"]]}
@@ -1406,7 +1406,7 @@
 {"text":"COUNTY ROAD UV, Logan Township, NE 68038","spans":[["COUNTY ROAD UV","StreetName"],["Logan Township","PlaceName"],["NE","StateName"],["68038","ZipCode"]]}
 {"text":"1224 COUNTY ROAD DV, CASHTON, WI 54619","spans":[["1224","AddressNumber"],["COUNTY ROAD","StreetName"],["DV","StreetNamePostType"],["CASHTON","PlaceName"],["WI","StateName"],["54619","ZipCode"]]}
 {"text":"610 EAST MAIN MARION KANSAS","spans":[["610","AddressNumber"],["EAST","StreetNamePreDirectional"],["MAIN","StreetName"],["MARION","PlaceName"],["KANSAS","StateName"]]}
-{"text":"10 EAST LAKE, DENVER, COLORADO","spans":[["10","AddressNumber"],["EAST","StreetNamePreDirectional"],["LAKE","StreetName"],["DENVER","PlaceName"],["COLORADO","StateName"]]}
+{"text":"10 EAST LAKE, DENVER, COLORADO","spans":[["10","AddressNumber"],["EAST","StreetName"],["LAKE","StreetNamePostType"],["DENVER","PlaceName"],["COLORADO","StateName"]]}
 {"text":"2104 WINDSOR PLACE, SAVOY, ILLINOIS","spans":[["2104","AddressNumber"],["WINDSOR","StreetName"],["PLACE","StreetNamePostType"],["SAVOY","PlaceName"],["ILLINOIS","StateName"]]}
 {"text":"19 HARGROVE GRADE, PALM COAST FL","spans":[["19","AddressNumber"],["HARGROVE GRADE","StreetName"],["PALM COAST","PlaceName"],["FL","StateName"]]}
 {"text":"100 WEST SEVENTH, LOS ANGELES, CALIFORNIA","spans":[["100","AddressNumber"],["WEST","StreetNamePreDirectional"],["SEVENTH","StreetName"],["LOS ANGELES","PlaceName"],["CALIFORNIA","StateName"]]}

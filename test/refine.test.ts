@@ -149,6 +149,15 @@ describe("refineRoad", () => {
     assert.deepEqual(road("N Wells"), ["StreetNamePreDirectional", "StreetName"]);
     assert.deepEqual(road("N Str"), ["StreetName", "StreetNamePostType"]);
     assert.deepEqual(road("E Ave"), ["StreetName", "StreetNamePostType"]);
+    assert.deepEqual(road("Northwest Expressway"), ["StreetName", "StreetNamePostType"]);
+  });
+
+  it("does not read a state's avenue as a state highway", () => {
+    assert.deepEqual(road("Pennsylvania Ave E"), [
+      "StreetName",
+      "StreetNamePostType",
+      "StreetNamePostDirectional",
+    ]);
   });
 
   it("treats NE before a number as a directional, not Nebraska", () => {
