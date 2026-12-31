@@ -28,6 +28,12 @@ export default {
     if (r < 0.12) b = withoutType(b);
     const joiner = pickWeighted(rng, JOINERS);
     let line: Part[] = [...a, joiner, ...b];
+    // The tokenizer keeps "204/11th" whole, as it does "1/2".
+    if (
+      joiner === "/" &&
+      /\d\/\d/.test(line.map((p) => (typeof p === "string" ? p : p[0])).join(""))
+    )
+      return undefined;
     if (rng() < 0.1) {
       const words = line.map((p) => (typeof p === "string" ? p : p[0])).join("");
       if (/[,;]/.test(words)) return undefined;

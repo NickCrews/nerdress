@@ -238,10 +238,12 @@ function segment(ws: readonly Word[], only: boolean): Labels | undefined {
 
 /** "7th and Walnut", "Broad & Walnut Sts": the joining word has no label. */
 function intersection(ws: readonly Word[]): Labels | undefined {
-  const k = ws.findIndex((w) => /^(and|&|at)$/.test(w.n));
+  const k = ws.findIndex((w) => /^(and|at)$/.test(w.n) || w.text === "&");
   if (k < 1 || k === ws.length - 1 || ws.length > 9) return undefined;
   const side = (road: readonly Word[]): Label[] | undefined => {
     if (road.length > 4 || road.some((w) => NOT_IN_ROAD.test(w.n))) return undefined;
+    // "Cover & Rossiter PA" is a firm, and "GSB Bldg City Line & Belmont Aves" starts with a building.
+    if (road.some((w) => /^(bldg|cor|corner|ctr|pa|pc)$/.test(w.n))) return undefined;
     // "24 Avenue at Port Imperial" is a house number.
     if (/^\d+$/.test(road[0]!.n)) return undefined;
     const labels = refineRoad(
