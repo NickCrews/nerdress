@@ -1,0 +1,291 @@
+{"text":"426 C ST NE - REAR BLDG","spans":[["426","AddressNumber"],["C","StreetName"],["ST","StreetNamePostType"],["NE","StreetNamePostDirectional"],["REAR BLDG","LandmarkName"]]}
+{"text":"#134 - 7415 SW PKWY, BLDG 6, STE 500","spans":[["#134","OccupancyIdentifier"],["7415","AddressNumber"],["SW","StreetNamePreDirectional"],["PKWY","StreetName"],["BLDG","OccupancyType"],["6","OccupancyIdentifier"],["STE","OccupancyType"],["500","OccupancyIdentifier"]]}
+{"text":"CITY NY","spans":[["CITY","PlaceName"],["NY","StateName"]]}
+{"text":"60 BOULEVARD OF THE ALLIES","spans":[["60","AddressNumber"],["BOULEVARD OF THE ALLIES","StreetName"]]}
+{"text":"7002 BLVD EAST APT 26G","spans":[["7002","AddressNumber"],["BLVD","StreetName"],["EAST","StreetNamePostDirectional"],["APT","OccupancyType"],["26G","OccupancyIdentifier"]]}
+{"text":"175 SOUTH WEST TEMPLE SUITE 650","spans":[["175","AddressNumber"],["SOUTH WEST","StreetNamePreDirectional"],["TEMPLE","StreetName"],["SUITE","OccupancyType"],["650","OccupancyIdentifier"]]}
+{"text":"711 HIGH STREET, GOVERNMENT RELATIONS","spans":[["711","AddressNumber"],["HIGH","StreetName"],["STREET","StreetNamePostType"],["GOVERNMENT RELATIONS","Recipient"]]}
+{"text":"815 16TH STREET NW 4TH FL - NORTH","spans":[["815","AddressNumber"],["16TH","StreetName"],["STREET","StreetNamePostType"],["NW","StreetNamePostDirectional"],["4TH","OccupancyIdentifier"],["FL - NORTH","OccupancyType"]]}
+{"text":"127 PUBLIC SQUARE, OH-01-27-0200","spans":[["127","AddressNumber"],["PUBLIC","StreetName"],["SQUARE","StreetNamePostType"],["OH-01-27-0200","OccupancyIdentifier"]]}
+{"text":"ONE HARTFORD PLAZA, HO-1-11","spans":[["ONE","AddressNumber"],["HARTFORD","StreetName"],["PLAZA","StreetNamePostType"],["HO-1-11","OccupancyIdentifier"]]}
+{"text":"N/A","spans":[["N/A","NotAddress"]]}
+{"text":"5501 W I-40","spans":[["5501","AddressNumber"],["W","StreetNamePreDirectional"],["I-40","StreetName"]]}
+{"text":"1628 - 11TH STREET NW","spans":[["1628","AddressNumber"],["11TH","StreetName"],["STREET","StreetNamePostType"],["NW","StreetNamePostDirectional"]]}
+{"text":"186 DUKE OF GLOUCESTER STREET","spans":[["186","AddressNumber"],["DUKE OF GLOUCESTER","StreetName"],["STREET","StreetNamePostType"]]}
+{"text":"THREE RIVERWAY SUITE 1600","spans":[["THREE","AddressNumber"],["RIVERWAY","StreetName"],["SUITE","OccupancyType"],["1600","OccupancyIdentifier"]]}
+{"text":"2 IRON ORE ROAD AT RT 33","spans":[["2","AddressNumber"],["IRON ORE","StreetName"],["ROAD","StreetNamePostType"],["RT","StreetNamePreType"],["33","StreetName"]]}
+{"text":"NO 1 LEGGETT ROAD","spans":[["NO 1","AddressNumber"],["LEGGETT","StreetName"],["ROAD","StreetNamePostType"]]}
+{"text":"8700 WEST BRYN MAWR, SUITE 1200S","spans":[["8700","AddressNumber"],["WEST","StreetNamePreDirectional"],["BRYN MAWR","StreetName"],["SUITE","OccupancyType"],["1200S","OccupancyIdentifier"]]}
+{"text":"MUTUAL OF OMAHA PLAZA","spans":[["MUTUAL OF OMAHA PLAZA","LandmarkName"]]}
+{"text":"Mutual of Omaha Plaza","spans":[["Mutual of Omaha Plaza","LandmarkName"]]}
+{"text":"PO BOX 1306, (501 BAY DRIVE)","spans":[["PO BOX","USPSBoxType"],["1306","USPSBoxID"],["(501","AddressNumber"],["BAY","StreetName"],["DRIVE)","StreetNamePostType"]]}
+{"text":"BLAIR MILL ROAD","spans":[["BLAIR MILL","StreetName"],["ROAD","StreetNamePostType"]]}
+{"text":"451 FLORIDA STREET, BANK ONE CENTRE N TOWER 19TH FLOOR","spans":[["451","AddressNumber"],["FLORIDA","StreetName"],["STREET","StreetNamePostType"],["BANK ONE CENTRE N TOWER","LandmarkName"],["19TH","OccupancyIdentifier"],["FLOOR","OccupancyType"]]}
+{"text":"ONE PROCTER & GAMBLE PLAZA","spans":[["ONE","AddressNumber"],["PROCTER & GAMBLE","StreetName"],["PLAZA","StreetNamePostType"]]}
+{"text":"One Procter & Gamble Plaza","spans":[["One","AddressNumber"],["Procter & Gamble","StreetName"],["Plaza","StreetNamePostType"]]}
+{"text":"LIBERTY LANE","spans":[["LIBERTY","StreetName"],["LANE","StreetNamePostType"]]}
+{"text":"825 N E MULTNOMAH SUITE 2000 LCT","spans":[["825","AddressNumber"],["N E","StreetNamePreDirectional"],["MULTNOMAH","StreetName"],["SUITE","OccupancyType"],["2000 LCT","OccupancyIdentifier"]]}
+{"text":"LIBERTY CENTER-27TH FLOOR","spans":[["LIBERTY CENTER","LandmarkName"],["27TH","OccupancyIdentifier"],["FLOOR","OccupancyType"]]}
+{"text":"1901 SIXTH AVENUE NORTH, 2400 REGIONS/HARBERT PLAZA","spans":[["1901","AddressNumber"],["SIXTH","StreetName"],["AVENUE","StreetNamePostType"],["NORTH","StreetNamePostDirectional"],["2400","OccupancyIdentifier"],["REGIONS/HARBERT PLAZA","LandmarkName"]]}
+{"text":"P.O. BOX 455 315 NORTH BROADWAY","spans":[["P.O. BOX","USPSBoxType"],["455","USPSBoxID"],["315","AddressNumber"],["NORTH","StreetNamePreDirectional"],["BROADWAY","StreetName"]]}
+{"text":"1155 - 15TH STREET, NW, SUITE 410","spans":[["1155","AddressNumber"],["15TH","StreetName"],["STREET","StreetNamePostType"],["NW","StreetNamePostDirectional"],["SUITE","OccupancyType"],["410","OccupancyIdentifier"]]}
+{"text":"INTERSTATE 20 AT ALPINE ROAD","spans":[["INTERSTATE","StreetNamePreType"],["20","StreetName"],["ALPINE","StreetName"],["ROAD","StreetNamePostType"]]}
+{"text":"ONE FINANCIAL CENTER","spans":[["ONE","AddressNumber"],["FINANCIAL","StreetName"],["CENTER","StreetNamePostType"]]}
+{"text":"PO 393","spans":[["PO","USPSBoxType"],["393","USPSBoxID"]]}
+{"text":"PO 2017","spans":[["PO","USPSBoxType"],["2017","USPSBoxID"]]}
+{"text":"PO BOX","spans":[["PO BOX","USPSBoxType"]]}
+{"text":"1101 PENNSYLVANIA AVENUE FL-5","spans":[["1101","AddressNumber"],["PENNSYLVANIA","StreetName"],["AVENUE","StreetNamePostType"],["FL","OccupancyType"],["5","OccupancyIdentifier"]]}
+{"text":"600 S 4TH STREET, 11TH FLOOR, MAC N9300-110","spans":[["600","AddressNumber"],["S","StreetNamePreDirectional"],["4TH","StreetName"],["STREET","StreetNamePostType"],["11TH","OccupancyIdentifier"],["FLOOR","OccupancyType"],["MAC","OccupancyType"],["N9300-110","OccupancyIdentifier"]]}
+{"text":"800 17TH STREET NW, 12TH FLOOR, (MAIL STOP C6-CPNC-12-6)","spans":[["800","AddressNumber"],["17TH","StreetName"],["STREET","StreetNamePostType"],["NW","StreetNamePostDirectional"],["12TH","OccupancyIdentifier"],["FLOOR","OccupancyType"],["(MAIL STOP","OccupancyType"],["C6-CPNC-12-6)","OccupancyIdentifier"]]}
+{"text":"1600 WEST LOOP S STE 2640","spans":[["1600","AddressNumber"],["WEST","StreetNamePreDirectional"],["LOOP","StreetName"],["S","StreetNamePostDirectional"],["STE","OccupancyType"],["2640","OccupancyIdentifier"]]}
+{"text":"ONE WESTBROOK CORPORATE CENTER, SUITE 300","spans":[["ONE WESTBROOK CORPORATE CENTER","LandmarkName"],["SUITE","OccupancyType"],["300","OccupancyIdentifier"]]}
+{"text":"2465 CENTREVILLE RD., STE J17-714","spans":[["2465","AddressNumber"],["CENTREVILLE","StreetName"],["RD.","StreetNamePostType"],["STE","OccupancyType"],["J17-714","OccupancyIdentifier"]]}
+{"text":"2465 CENTREVILLE RD, STE J17-714","spans":[["2465","AddressNumber"],["CENTREVILLE","StreetName"],["RD","StreetNamePostType"],["STE","OccupancyType"],["J17-714","OccupancyIdentifier"]]}
+{"text":"BERRY HILL WAY","spans":[["BERRY HILL","StreetName"],["WAY","StreetNamePostType"]]}
+{"text":"701 AVENIDA DE LAS AMERICAS, SUITE 200","spans":[["701","AddressNumber"],["AVENIDA DE LAS AMERICAS","StreetName"],["SUITE","OccupancyType"],["200","OccupancyIdentifier"]]}
+{"text":"9909 246TH STREET COURT EAST","spans":[["9909","AddressNumber"],["246TH STREET","StreetName"],["COURT","StreetNamePostType"],["EAST","StreetNamePostDirectional"]]}
+{"text":"FIVE GATEWAY CENTER","spans":[["FIVE","AddressNumber"],["GATEWAY","StreetName"],["CENTER","StreetNamePostType"]]}
+{"text":"ONE JOHNSON & JOHNSON PLAZA","spans":[["ONE","AddressNumber"],["JOHNSON & JOHNSON","StreetName"],["PLAZA","StreetNamePostType"]]}
+{"text":"555 NEW JERSEY AVENUE N W","spans":[["555","AddressNumber"],["NEW JERSEY","StreetName"],["AVENUE","StreetNamePostType"],["N W","StreetNamePostDirectional"]]}
+{"text":"PO BOX 52025 ISB336","spans":[["PO BOX","USPSBoxType"],["52025","USPSBoxID"],["ISB336","OccupancyIdentifier"]]}
+{"text":"555 W GOODALE ST/PO BOX 1498","spans":[["555","AddressNumber"],["W","StreetNamePreDirectional"],["GOODALE","StreetName"],["ST","StreetNamePostType"],["PO BOX","USPSBoxType"],["1498","USPSBoxID"]]}
+{"text":"33RD FLOOR GULF TOWER, 707 GRANT STREET","spans":[["33RD","OccupancyIdentifier"],["FLOOR","OccupancyType"],["GULF TOWER","LandmarkName"],["707","AddressNumber"],["GRANT","StreetName"],["STREET","StreetNamePostType"]]}
+{"text":"707 GRANT STREET, 33RD FLOOR GULF TOWER","spans":[["707","AddressNumber"],["GRANT","StreetName"],["STREET","StreetNamePostType"],["33RD","OccupancyIdentifier"],["FLOOR","OccupancyType"],["GULF TOWER","LandmarkName"]]}
+{"text":"4600 - 46TH AVENUE","spans":[["4600","AddressNumber"],["46TH","StreetName"],["AVENUE","StreetNamePostType"]]}
+{"text":"POST OFFICE PLAZA, 150 MIDWAY ROAD SUITE 153","spans":[["POST OFFICE PLAZA","LandmarkName"],["150","AddressNumber"],["MIDWAY","StreetName"],["ROAD","StreetNamePostType"],["SUITE","OccupancyType"],["153","OccupancyIdentifier"]]}
+{"text":"1230 PEACHTREE ST NE STE 3100, PROMENADE II","spans":[["1230","AddressNumber"],["PEACHTREE","StreetName"],["ST","StreetNamePostType"],["NE","StreetNamePostDirectional"],["STE","OccupancyType"],["3100","OccupancyIdentifier"],["PROMENADE II","LandmarkName"]]}
+{"text":"4200 IDS CENTER 80 S 8TH STREET","spans":[["4200","OccupancyIdentifier"],["IDS CENTER","LandmarkName"],["80","AddressNumber"],["S","StreetNamePreDirectional"],["8TH","StreetName"],["STREET","StreetNamePostType"]]}
+{"text":"500 IDS CENTER, 80 SOUTH 8TH STREET","spans":[["500","OccupancyIdentifier"],["IDS CENTER","LandmarkName"],["80","AddressNumber"],["SOUTH","StreetNamePreDirectional"],["8TH","StreetName"],["STREET","StreetNamePostType"]]}
+{"text":"601 POYDRAS ST 12TH FL (LEGAL DEPT","spans":[["601","AddressNumber"],["POYDRAS","StreetName"],["ST","StreetNamePostType"],["12TH","OccupancyIdentifier"],["FL","OccupancyType"],["(LEGAL DEPT","Recipient"]]}
+{"text":"3000 TWO LOGAN SQUARE, 18TH & ARCH STREETS","spans":[["3000","OccupancyIdentifier"],["TWO LOGAN SQUARE","LandmarkName"],["18TH","StreetName"],["ARCH","StreetName"],["STREETS","StreetNamePostType"]]}
+{"text":"1155 - 21ST STREET NW SUITE 300","spans":[["1155","AddressNumber"],["21ST","StreetName"],["STREET","StreetNamePostType"],["NW","StreetNamePostDirectional"],["SUITE","OccupancyType"],["300","OccupancyIdentifier"]]}
+{"text":"2515 WHITE BEAR AVENUE, #8A-301","spans":[["2515","AddressNumber"],["WHITE BEAR","StreetName"],["AVENUE","StreetNamePostType"],["#8A-301","OccupancyIdentifier"]]}
+{"text":"607 - 14TH STREET NW SUITE 800","spans":[["607","AddressNumber"],["14TH","StreetName"],["STREET","StreetNamePostType"],["NW","StreetNamePostDirectional"],["SUITE","OccupancyType"],["800","OccupancyIdentifier"]]}
+{"text":"CHECKERBOARD SQUARE","spans":[["CHECKERBOARD","StreetName"],["SQUARE","StreetNamePostType"]]}
+{"text":"CAPITOL PLACE SUITE 500 21 OAK ST","spans":[["CAPITOL PLACE","LandmarkName"],["SUITE","OccupancyType"],["500","OccupancyIdentifier"],["21","AddressNumber"],["OAK","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"#1 UCCELLI BLVD","spans":[["#1","AddressNumber"],["UCCELLI","StreetName"],["BLVD","StreetNamePostType"]]}
+{"text":"175 E. Houston Street, Room 7-A-50","spans":[["175","AddressNumber"],["E.","StreetNamePreDirectional"],["Houston","StreetName"],["Street","StreetNamePostType"],["Room","OccupancyType"],["7-A-50","OccupancyIdentifier"]]}
+{"text":"4330 PARK TERRACE DRIVE","spans":[["4330","AddressNumber"],["PARK TERRACE","StreetName"],["DRIVE","StreetNamePostType"]]}
+{"text":"7825 PARK PLACE BLVD","spans":[["7825","AddressNumber"],["PARK PLACE","StreetName"],["BLVD","StreetNamePostType"]]}
+{"text":"ONE WILLIAMS CENTER MD 28-8","spans":[["ONE","AddressNumber"],["WILLIAMS","StreetName"],["CENTER","StreetNamePostType"],["MD","OccupancyType"],["28-8","OccupancyIdentifier"]]}
+{"text":"FRANKLIN STREET, PO BOX 2652","spans":[["FRANKLIN","StreetName"],["STREET","StreetNamePostType"],["PO BOX","USPSBoxType"],["2652","USPSBoxID"]]}
+{"text":"50 SOUTH LASALLE STREET - M-9","spans":[["50","AddressNumber"],["SOUTH","StreetNamePreDirectional"],["LASALLE","StreetName"],["STREET","StreetNamePostType"],["M-9","OccupancyIdentifier"]]}
+{"text":"ONE WILLIAMS CENTER 47TH FLOOR","spans":[["ONE","AddressNumber"],["WILLIAMS","StreetName"],["CENTER","StreetNamePostType"],["47TH","OccupancyIdentifier"],["FLOOR","OccupancyType"]]}
+{"text":"1 RIVERSIDE PLAZA - 26TH FLOOR","spans":[["1","AddressNumber"],["RIVERSIDE","StreetName"],["PLAZA","StreetNamePostType"],["26TH","OccupancyIdentifier"],["FLOOR","OccupancyType"]]}
+{"text":"P.O. BOX 97034 EST-11E","spans":[["P.O. BOX","USPSBoxType"],["97034","USPSBoxID"],["EST-11E","OccupancyIdentifier"]]}
+{"text":"233 S. WACKER, HDQGV","spans":[["233","AddressNumber"],["S.","StreetNamePreDirectional"],["WACKER","StreetName"],["HDQGV","OccupancyIdentifier"]]}
+{"text":"800 TENTH STREET, NW, TWO CITYCENTER, SUITE 400","spans":[["800","AddressNumber"],["TENTH","StreetName"],["STREET","StreetNamePostType"],["NW","StreetNamePostDirectional"],["TWO CITYCENTER","LandmarkName"],["SUITE","OccupancyType"],["400","OccupancyIdentifier"]]}
+{"text":"PLAZA OFFICE BUILDING","spans":[["PLAZA OFFICE BUILDING","LandmarkName"]]}
+{"text":"CENTRE SQUARE WEST, 1500 MARKET STREET, SUITE 3400","spans":[["CENTRE SQUARE WEST","LandmarkName"],["1500","AddressNumber"],["MARKET","StreetName"],["STREET","StreetNamePostType"],["SUITE","OccupancyType"],["3400","OccupancyIdentifier"]]}
+{"text":"3900 KEY CENTER, 127 PUBLIC SQUARE","spans":[["3900","OccupancyIdentifier"],["KEY CENTER","LandmarkName"],["127","AddressNumber"],["PUBLIC","StreetName"],["SQUARE","StreetNamePostType"]]}
+{"text":"300 E. RANDOLPH, LEGAL DEPARTMENT","spans":[["300","AddressNumber"],["E.","StreetNamePreDirectional"],["RANDOLPH","StreetName"],["LEGAL DEPARTMENT","Recipient"]]}
+{"text":"1109 BETHEL STREET, LOWER LEVEL","spans":[["1109","AddressNumber"],["BETHEL","StreetName"],["STREET","StreetNamePostType"],["LOWER LEVEL","OccupancyType"]]}
+{"text":"TWO NORTH NINTH STREET, GENTW2","spans":[["TWO","AddressNumber"],["NORTH","StreetNamePreDirectional"],["NINTH","StreetName"],["STREET","StreetNamePostType"],["GENTW2","OccupancyIdentifier"]]}
+{"text":"5405 S. MARTIN LUTHER KING, JR. BL","spans":[["5405","AddressNumber"],["S.","StreetNamePreDirectional"],["MARTIN LUTHER KING","StreetName"],["JR.","StreetName"],["BL","StreetNamePostType"]]}
+{"text":"2211 N E LOOP 410","spans":[["2211","AddressNumber"],["N E","StreetNamePreDirectional"],["LOOP","StreetNamePreType"],["410","StreetName"]]}
+{"text":"242 OLD NEW BRUNSWICK, SUITE 340","spans":[["242","AddressNumber"],["OLD NEW BRUNSWICK","StreetName"],["SUITE","OccupancyType"],["340","OccupancyIdentifier"]]}
+{"text":"421 GREAT CIRCLE RD","spans":[["421","AddressNumber"],["GREAT CIRCLE","StreetName"],["RD","StreetNamePostType"]]}
+{"text":"4025 S. RIVERPOINT PKWY, MS CF-KX10","spans":[["4025","AddressNumber"],["S.","StreetNamePreDirectional"],["RIVERPOINT","StreetName"],["PKWY","StreetNamePostType"],["MS","OccupancyType"],["CF-KX10","OccupancyIdentifier"]]}
+{"text":"20 F STREET, NW, SUITE 310 C","spans":[["20","AddressNumber"],["F","StreetName"],["STREET","StreetNamePostType"],["NW","StreetNamePostDirectional"],["SUITE","OccupancyType"],["310 C","OccupancyIdentifier"]]}
+{"text":"4300 SIX FORKS ROAD, FCC81","spans":[["4300","AddressNumber"],["SIX FORKS","StreetName"],["ROAD","StreetNamePostType"],["FCC81","OccupancyIdentifier"]]}
+{"text":"601 NEW JERSEY AVE NW - SUITE 900","spans":[["601","AddressNumber"],["NEW JERSEY","StreetName"],["AVE","StreetNamePostType"],["NW","StreetNamePostDirectional"],["SUITE","OccupancyType"],["900","OccupancyIdentifier"]]}
+{"text":"ONE BELLE MEADE PL 4400 HARDING RD","spans":[["ONE BELLE MEADE PL","LandmarkName"],["4400","AddressNumber"],["HARDING","StreetName"],["RD","StreetNamePostType"]]}
+{"text":"STERIS CORPORATION, 5960 HEISLEY ROAD","spans":[["STERIS CORPORATION","Recipient"],["5960","AddressNumber"],["HEISLEY","StreetName"],["ROAD","StreetNamePostType"]]}
+{"text":"CENTENE PLAZA 7700 FORSYTH BLVD.","spans":[["CENTENE PLAZA","LandmarkName"],["7700","AddressNumber"],["FORSYTH","StreetName"],["BLVD.","StreetNamePostType"]]}
+{"text":"ONE GATEWAY CENTER","spans":[["ONE","AddressNumber"],["GATEWAY","StreetName"],["CENTER","StreetNamePostType"]]}
+{"text":"PO BOX 780008, MC K06-37","spans":[["PO BOX","USPSBoxType"],["780008","USPSBoxID"],["MC","OccupancyType"],["K06-37","OccupancyIdentifier"]]}
+{"text":"ONE CITYCENTER, 850 TENTH STREET, NW","spans":[["ONE CITYCENTER","LandmarkName"],["850","AddressNumber"],["TENTH","StreetName"],["STREET","StreetNamePostType"],["NW","StreetNamePostDirectional"]]}
+{"text":"SIX PARKWAY NORTH, SUITE 400","spans":[["SIX","AddressNumber"],["PARKWAY","StreetName"],["NORTH","StreetNamePostDirectional"],["SUITE","OccupancyType"],["400","OccupancyIdentifier"]]}
+{"text":"6100 TOWER CIRCLE ROAD, SUITE 1000","spans":[["6100","AddressNumber"],["TOWER CIRCLE","StreetName"],["ROAD","StreetNamePostType"],["SUITE","OccupancyType"],["1000","OccupancyIdentifier"]]}
+{"text":"56 PERIMETER CENTER EAST SUITE 500","spans":[["56","AddressNumber"],["PERIMETER","StreetName"],["CENTER","StreetNamePostType"],["EAST","StreetNamePostDirectional"],["SUITE","OccupancyType"],["500","OccupancyIdentifier"]]}
+{"text":"3 WORLD FINANCIAL CENTER, 200 VESEY ST","spans":[["3 WORLD FINANCIAL CENTER","LandmarkName"],["200","AddressNumber"],["VESEY","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"24 AVENUE AT PORT IMPERIAL #209","spans":[["24","AddressNumber"],["AVENUE AT PORT IMPERIAL","StreetName"],["#209","OccupancyIdentifier"]]}
+{"text":"MARGINAL SUMMIT HILLS","spans":[["MARGINAL SUMMIT HILLS","StreetName"]]}
+{"text":"PMB 292 15600 NE 8TH ST, SUITE B1","spans":[["PMB","OccupancyType"],["292","OccupancyIdentifier"],["15600","AddressNumber"],["NE","StreetNamePreDirectional"],["8TH","StreetName"],["ST","StreetNamePostType"],["SUITE","OccupancyType"],["B1","OccupancyIdentifier"]]}
+{"text":"8515 E. ORCHARD ROAD, NUMBER 7T2","spans":[["8515","AddressNumber"],["E.","StreetNamePreDirectional"],["ORCHARD","StreetName"],["ROAD","StreetNamePostType"],["NUMBER","OccupancyType"],["7T2","OccupancyIdentifier"]]}
+{"text":"ABC","spans":[["ABC","NotAddress"]]}
+{"text":"17015 VENTURA BLVD, CAMPAIGN SECTION","spans":[["17015","AddressNumber"],["VENTURA","StreetName"],["BLVD","StreetNamePostType"],["CAMPAIGN SECTION","Recipient"]]}
+{"text":"2106 N.E. SHADY LANE DRIVE","spans":[["2106","AddressNumber"],["N.E.","StreetNamePreDirectional"],["SHADY LANE","StreetName"],["DRIVE","StreetNamePostType"]]}
+{"text":"8190 AMPHORA ST, NONE","spans":[["8190","AddressNumber"],["AMPHORA","StreetName"],["ST","StreetNamePostType"],["NONE","NotAddress"]]}
+{"text":"358S 600E","spans":[["358S","AddressNumber"],["600E","StreetName"]]}
+{"text":"LEMAN LAKE DR.","spans":[["LEMAN LAKE","StreetName"],["DR.","StreetNamePostType"]]}
+{"text":"405 LEXINGTON AVENUE, CHRYSLER BUILDING 25TH-26TH FLOORS","spans":[["405","AddressNumber"],["LEXINGTON","StreetName"],["AVENUE","StreetNamePostType"],["CHRYSLER BUILDING","LandmarkName"],["25TH-26TH","OccupancyIdentifier"],["FLOORS","OccupancyType"]]}
+{"text":"1600 WILSON BLVE SUITE 801","spans":[["1600","AddressNumber"],["WILSON","StreetName"],["BLVE","StreetNamePostType"],["SUITE","OccupancyType"],["801","OccupancyIdentifier"]]}
+{"text":"350 FRANK H. OGAWA PLAZA 11TH FLO","spans":[["350","AddressNumber"],["FRANK H. OGAWA","StreetName"],["PLAZA","StreetNamePostType"],["11TH","OccupancyIdentifier"],["FLO","OccupancyType"]]}
+{"text":"PMB 428 BOX 10001","spans":[["PMB","OccupancyType"],["428","OccupancyIdentifier"],["BOX","USPSBoxType"],["10001","USPSBoxID"]]}
+{"text":"AM RACING LLC, 2213 RANCH ROAD 620 N STE 105","spans":[["AM RACING LLC","Recipient"],["2213","AddressNumber"],["RANCH ROAD","StreetNamePreType"],["620","StreetName"],["N","StreetNamePostDirectional"],["STE","OccupancyType"],["105","OccupancyIdentifier"]]}
+{"text":"1201 S TOWN HALL","spans":[["1201","AddressNumber"],["S","StreetNamePreDirectional"],["TOWN HALL","StreetName"]]}
+{"text":"3130 ALPINE RD #288-#105","spans":[["3130","AddressNumber"],["ALPINE","StreetName"],["RD","StreetNamePostType"],["#288-#105","OccupancyIdentifier"]]}
+{"text":"2799 THE SPRINGS COURT","spans":[["2799","AddressNumber"],["THE SPRINGS","StreetName"],["COURT","StreetNamePostType"]]}
+{"text":"1030 EAST EL CAMINO REAL PMB 291","spans":[["1030","AddressNumber"],["EAST","StreetNamePreDirectional"],["EL CAMINO REAL","StreetName"],["PMB","OccupancyType"],["291","OccupancyIdentifier"]]}
+{"text":"11TH FLOOR BANK TOWERS, 321 SPRUCE STREET","spans":[["11TH","OccupancyIdentifier"],["FLOOR","OccupancyType"],["BANK TOWERS","LandmarkName"],["321","AddressNumber"],["SPRUCE","StreetName"],["STREET","StreetNamePostType"]]}
+{"text":"HARTSFIELD ATLANTA INTL AIRPORT, DEPARTMENT 976","spans":[["HARTSFIELD ATLANTA INTL AIRPORT","LandmarkName"],["DEPARTMENT","OccupancyType"],["976","OccupancyIdentifier"]]}
+{"text":"1333 NEW HAMPSHIRE AVE/NW STE 400","spans":[["1333","AddressNumber"],["NEW HAMPSHIRE","StreetName"],["AVE","StreetNamePostType"],["NW","StreetNamePostDirectional"],["STE","OccupancyType"],["400","OccupancyIdentifier"]]}
+{"text":"PO BOX 1724 - 400 N THIRD ST","spans":[["PO BOX","USPSBoxType"],["1724","USPSBoxID"],["400","AddressNumber"],["N","StreetNamePreDirectional"],["THIRD","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"P.O. BOX 93310, TOWN LINE RD","spans":[["P.O. BOX","USPSBoxType"],["93310","USPSBoxID"],["TOWN LINE","StreetName"],["RD","StreetNamePostType"]]}
+{"text":"PO BOX 2754, 802 W BANNOCK SUITE LP101","spans":[["PO BOX","USPSBoxType"],["2754","USPSBoxID"],["802","AddressNumber"],["W","StreetNamePreDirectional"],["BANNOCK","StreetName"],["SUITE","OccupancyType"],["LP101","OccupancyIdentifier"]]}
+{"text":"1501 S CAPITOL WAY/SUITE #203","spans":[["1501","AddressNumber"],["S","StreetNamePreDirectional"],["CAPITOL","StreetName"],["WAY","StreetNamePostType"],["SUITE","OccupancyType"],["#203","OccupancyIdentifier"]]}
+{"text":"P.O. BOX 1127, OLD HIGHWAY 995","spans":[["P.O. BOX","USPSBoxType"],["1127","USPSBoxID"],["OLD","StreetNamePreModifier"],["HIGHWAY","StreetNamePreType"],["995","StreetName"]]}
+{"text":"80 WEST END AVENUE (SIXTH FLOOR)","spans":[["80","AddressNumber"],["WEST END","StreetName"],["AVENUE","StreetNamePostType"],["(SIXTH","OccupancyIdentifier"],["FLOOR)","OccupancyType"]]}
+{"text":"SUITE 1805 ONE PENN CENTER, 1617 JOHN F KENNEDY BLVD","spans":[["SUITE","OccupancyType"],["1805","OccupancyIdentifier"],["ONE PENN CENTER","LandmarkName"],["1617","AddressNumber"],["JOHN F KENNEDY","StreetName"],["BLVD","StreetNamePostType"]]}
+{"text":"6411 SOUTH SIXTH STREET ROAD","spans":[["6411","AddressNumber"],["SOUTH","StreetNamePreDirectional"],["SIXTH STREET","StreetName"],["ROAD","StreetNamePostType"]]}
+{"text":"P O B 13147","spans":[["P O B","USPSBoxType"],["13147","USPSBoxID"]]}
+{"text":"55TH ST AND HOLMES AVENUE","spans":[["55TH","StreetName"],["ST","StreetNamePostType"],["HOLMES","StreetName"],["AVENUE","StreetNamePostType"]]}
+{"text":"2200 WELLS FARGO CENTER, 90 SOUTH SEVENTH STR","spans":[["2200","OccupancyIdentifier"],["WELLS FARGO CENTER","LandmarkName"],["90","AddressNumber"],["SOUTH","StreetNamePreDirectional"],["SEVENTH","StreetName"],["STR","StreetNamePostType"]]}
+{"text":"2306 J STREET SUITE 200, $","spans":[["2306","AddressNumber"],["J","StreetName"],["STREET","StreetNamePostType"],["SUITE","OccupancyType"],["200","OccupancyIdentifier"],["$","NotAddress"]]}
+{"text":"RM 3500 - 20 N WACKER DRIVE","spans":[["RM","OccupancyType"],["3500","OccupancyIdentifier"],["20","AddressNumber"],["N","StreetNamePreDirectional"],["WACKER","StreetName"],["DRIVE","StreetNamePostType"]]}
+{"text":"360 POST STREET, 8TH FLOOR, UNION SQUARE","spans":[["360","AddressNumber"],["POST","StreetName"],["STREET","StreetNamePostType"],["8TH","OccupancyIdentifier"],["FLOOR","OccupancyType"],["UNION SQUARE","LandmarkName"]]}
+{"text":"1950 EQUITABLE BLD, 100 PEACHTREE ST","spans":[["1950","OccupancyIdentifier"],["EQUITABLE BLD","LandmarkName"],["100","AddressNumber"],["PEACHTREE","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"PMB 3741 268 BUSH STREET","spans":[["PMB","OccupancyType"],["3741","OccupancyIdentifier"],["268","AddressNumber"],["BUSH","StreetName"],["STREET","StreetNamePostType"]]}
+{"text":"100 WASHINGTON AVE S SUITE 2200","spans":[["100","AddressNumber"],["WASHINGTON","StreetName"],["AVE","StreetNamePostType"],["S","StreetNamePostDirectional"],["SUITE","OccupancyType"],["2200","OccupancyIdentifier"]]}
+{"text":"12800 WEST LITTLE YORK","spans":[["12800","AddressNumber"],["WEST","StreetNamePreDirectional"],["LITTLE YORK","StreetName"]]}
+{"text":"16000 W NINE MILE ROAD SUITE 603","spans":[["16000","AddressNumber"],["W","StreetNamePreDirectional"],["NINE MILE","StreetName"],["ROAD","StreetNamePostType"],["SUITE","OccupancyType"],["603","OccupancyIdentifier"]]}
+{"text":"CITY LA","spans":[["CITY","PlaceName"],["LA","StateName"]]}
+{"text":"8410 W BRYN MAWR STE 700","spans":[["8410","AddressNumber"],["W","StreetNamePreDirectional"],["BRYN MAWR","StreetName"],["STE","OccupancyType"],["700","OccupancyIdentifier"]]}
+{"text":"8410 W. BRYN MAWR","spans":[["8410","AddressNumber"],["W.","StreetNamePreDirectional"],["BRYN MAWR","StreetName"]]}
+{"text":"RT 3 BOX A15","spans":[["RT","USPSBoxGroupType"],["3","USPSBoxGroupID"],["BOX","USPSBoxType"],["A15","USPSBoxID"]]}
+{"text":"RR #1 BOX 139","spans":[["RR","USPSBoxGroupType"],["#1","USPSBoxGroupID"],["BOX","USPSBoxType"],["139","USPSBoxID"]]}
+{"text":"PO BOX A-H","spans":[["PO BOX","USPSBoxType"],["A-H","USPSBoxID"]]}
+{"text":"PO BOX 36611 HDQ 4GA","spans":[["PO BOX","USPSBoxType"],["36611","USPSBoxID"],["HDQ 4GA","OccupancyIdentifier"]]}
+{"text":"800 MICHIGAN NATIONAL TOWER","spans":[["800","OccupancyIdentifier"],["MICHIGAN NATIONAL TOWER","LandmarkName"]]}
+{"text":"ONE METROTECH CENTER","spans":[["ONE","AddressNumber"],["METROTECH","StreetName"],["CENTER","StreetNamePostType"]]}
+{"text":"309 9TH AVE GENERAL DELIVERY","spans":[["309","AddressNumber"],["9TH","StreetName"],["AVE","StreetNamePostType"],["GENERAL DELIVERY","USPSBoxType"]]}
+{"text":"4341 STATE STREET ROAD","spans":[["4341","AddressNumber"],["STATE STREET","StreetName"],["ROAD","StreetNamePostType"]]}
+{"text":"963 AVE ROOSEVELT","spans":[["963","AddressNumber"],["AVE ROOSEVELT","StreetName"]]}
+{"text":"225 E BROAD ST/P O BOX 2550","spans":[["225","AddressNumber"],["E","StreetNamePreDirectional"],["BROAD","StreetName"],["ST","StreetNamePostType"],["P O BOX","USPSBoxType"],["2550","USPSBoxID"]]}
+{"text":"PO BOX 12727 1106 LACAVA STR","spans":[["PO BOX","USPSBoxType"],["12727","USPSBoxID"],["1106","AddressNumber"],["LACAVA","StreetName"],["STR","StreetNamePostType"]]}
+{"text":"15TH & M STREETS NW","spans":[["15TH","StreetName"],["M","StreetName"],["STREETS","StreetNamePostType"],["NW","StreetNamePostDirectional"]]}
+{"text":"2340 PORTER S W","spans":[["2340","AddressNumber"],["PORTER","StreetName"],["S W","StreetNamePostDirectional"]]}
+{"text":"1750 NEW YORK NW","spans":[["1750","AddressNumber"],["NEW YORK","StreetName"],["NW","StreetNamePostDirectional"]]}
+{"text":"WARRIOR DR SW PO BOX 5179","spans":[["WARRIOR","StreetName"],["DR","StreetNamePostType"],["SW","StreetNamePostDirectional"],["PO BOX","USPSBoxType"],["5179","USPSBoxID"]]}
+{"text":"%HENRY GARNETT ELEM SCHOOL, 320 CALVERT ST","spans":[["%HENRY GARNETT ELEM SCHOOL","Recipient"],["320","AddressNumber"],["CALVERT","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"PO OBX 298","spans":[["PO OBX","USPSBoxType"],["298","USPSBoxID"]]}
+{"text":"10 S. Dearborn St, IL 1-0520","spans":[["10","AddressNumber"],["S.","StreetNamePreDirectional"],["Dearborn","StreetName"],["St","StreetNamePostType"],["IL 1-0520","OccupancyIdentifier"]]}
+{"text":"AUSTIN POWDER COMPANY, 25800 SCIENCE PARK DRIVE","spans":[["AUSTIN POWDER COMPANY","Recipient"],["25800","AddressNumber"],["SCIENCE PARK","StreetName"],["DRIVE","StreetNamePostType"]]}
+{"text":"DISCOVERY DRIVE","spans":[["DISCOVERY","StreetName"],["DRIVE","StreetNamePostType"]]}
+{"text":"1100 CONNECTICUT AVE NW STE-1250","spans":[["1100","AddressNumber"],["CONNECTICUT","StreetName"],["AVE","StreetNamePostType"],["NW","StreetNamePostDirectional"],["STE","OccupancyType"],["1250","OccupancyIdentifier"]]}
+{"text":"RIVERFRONT PLAZA STATION, PO BOX 200596","spans":[["RIVERFRONT PLAZA STATION","LandmarkName"],["PO BOX","USPSBoxType"],["200596","USPSBoxID"]]}
+{"text":"85 LIVINGSTON AVE, CONELL FOLEY LLP","spans":[["85","AddressNumber"],["LIVINGSTON","StreetName"],["AVE","StreetNamePostType"],["CONELL FOLEY LLP","Recipient"]]}
+{"text":"32500 W EIGHT MILE ROAD","spans":[["32500","AddressNumber"],["W","StreetNamePreDirectional"],["EIGHT MILE","StreetName"],["ROAD","StreetNamePostType"]]}
+{"text":"PO BOX 2652, FRANKLIN STREET","spans":[["PO BOX","USPSBoxType"],["2652","USPSBoxID"],["FRANKLIN","StreetName"],["STREET","StreetNamePostType"]]}
+{"text":"1391 ALTOONA ROAD/PO BOX 3, CHINOOK INDIAN COUNTRY","spans":[["1391","AddressNumber"],["ALTOONA","StreetName"],["ROAD","StreetNamePostType"],["PO BOX","USPSBoxType"],["3","USPSBoxID"],["CHINOOK INDIAN COUNTRY","LandmarkName"]]}
+{"text":"650 SIGNAL HILL DRIVE EXTENSION","spans":[["650","AddressNumber"],["SIGNAL HILL DRIVE","StreetName"],["EXTENSION","StreetNamePostType"]]}
+{"text":"325 WASHINGTON AVENUE EXTENSION","spans":[["325","AddressNumber"],["WASHINGTON AVENUE","StreetName"],["EXTENSION","StreetNamePostType"]]}
+{"text":"5401 LENNOX AVE #40 B","spans":[["5401","AddressNumber"],["LENNOX","StreetName"],["AVE","StreetNamePostType"],["#40 B","OccupancyIdentifier"]]}
+{"text":"6528 E 101ST D-1 #304","spans":[["6528","AddressNumber"],["E","StreetNamePreDirectional"],["101ST","StreetName"],["D-1 #304","OccupancyIdentifier"]]}
+{"text":"COND EL AVELLANO CALLE CUEVILLS, APT 3A","spans":[["COND EL AVELLANO","LandmarkName"],["CALLE CUEVILLS","StreetName"],["APT","OccupancyType"],["3A","OccupancyIdentifier"]]}
+{"text":"N7317 COUNTY ROAD C","spans":[["N7317","AddressNumber"],["COUNTY ROAD","StreetNamePreType"],["C","StreetName"]]}
+{"text":"W8696 POWER HOUSE RD","spans":[["W8696","AddressNumber"],["POWER HOUSE","StreetName"],["RD","StreetNamePostType"]]}
+{"text":"20 SUNNYSIDE A156","spans":[["20","AddressNumber"],["SUNNYSIDE","StreetName"],["A156","OccupancyIdentifier"]]}
+{"text":"PO BOX 349000 K-287","spans":[["PO BOX","USPSBoxType"],["349000","USPSBoxID"],["K-287","OccupancyIdentifier"]]}
+{"text":"520 N COLUMBUS BLVD, RIVER PLACE 5TH FLOOR","spans":[["520","AddressNumber"],["N","StreetNamePreDirectional"],["COLUMBUS","StreetName"],["BLVD","StreetNamePostType"],["RIVER PLACE","LandmarkName"],["5TH","OccupancyIdentifier"],["FLOOR","OccupancyType"]]}
+{"text":"1105 WOODED ACRES SUITE 500","spans":[["1105","AddressNumber"],["WOODED","StreetName"],["ACRES","StreetNamePostType"],["SUITE","OccupancyType"],["500","OccupancyIdentifier"]]}
+{"text":"1750 PENNSYLVANIA AVE NW, US POST OFFICE BOX #27527","spans":[["1750","AddressNumber"],["PENNSYLVANIA","StreetName"],["AVE","StreetNamePostType"],["NW","StreetNamePostDirectional"],["US POST OFFICE BOX","USPSBoxType"],["#27527","USPSBoxID"]]}
+{"text":"8190-A BEECHMONT AVENUE - 103","spans":[["8190-A","AddressNumber"],["BEECHMONT","StreetName"],["AVENUE","StreetNamePostType"],["103","OccupancyIdentifier"]]}
+{"text":"10625 W NORTH AVENUE SUITE LL","spans":[["10625","AddressNumber"],["W","StreetNamePreDirectional"],["NORTH","StreetName"],["AVENUE","StreetNamePostType"],["SUITE","OccupancyType"],["LL","OccupancyIdentifier"]]}
+{"text":"2609 CANAL ST - LEGAL DEPT 3RD FL","spans":[["2609","AddressNumber"],["CANAL","StreetName"],["ST","StreetNamePostType"],["LEGAL DEPT","Recipient"],["3RD","OccupancyIdentifier"],["FL","OccupancyType"]]}
+{"text":"1370 ONTARIO STREET MEZZANINE","spans":[["1370","AddressNumber"],["ONTARIO","StreetName"],["STREET","StreetNamePostType"],["MEZZANINE","OccupancyType"]]}
+{"text":"SIXTH AND MARQUETTE, MAC N9305-16C","spans":[["SIXTH","StreetName"],["MARQUETTE","StreetName"],["MAC","OccupancyType"],["N9305-16C","OccupancyIdentifier"]]}
+{"text":"20 F STREET SUITE 300, NW","spans":[["20","AddressNumber"],["F","StreetName"],["STREET","StreetNamePostType"],["SUITE","OccupancyType"],["300","OccupancyIdentifier"],["NW","StreetNamePostDirectional"]]}
+{"text":"ONE H&R BLOCK WAY","spans":[["ONE","AddressNumber"],["H&R BLOCK","StreetName"],["WAY","StreetNamePostType"]]}
+{"text":"333 CONTINENTAL BLVD., M1-0806","spans":[["333","AddressNumber"],["CONTINENTAL","StreetName"],["BLVD.","StreetNamePostType"],["M1-0806","OccupancyIdentifier"]]}
+{"text":"11720 PLAZA AMERICA DRIVE, TOWER III","spans":[["11720","AddressNumber"],["PLAZA AMERICA","StreetName"],["DRIVE","StreetNamePostType"],["TOWER III","LandmarkName"]]}
+{"text":"210 HUDSON STREET, SUITE 300, HARBORSIDE 3","spans":[["210","AddressNumber"],["HUDSON","StreetName"],["STREET","StreetNamePostType"],["SUITE","OccupancyType"],["300","OccupancyIdentifier"],["HARBORSIDE 3","LandmarkName"]]}
+{"text":"19003 IH-10 WEST","spans":[["19003","AddressNumber"],["IH-10","StreetName"],["WEST","StreetNamePostDirectional"]]}
+{"text":"POSTAL BOX 1855","spans":[["POSTAL BOX","USPSBoxType"],["1855","USPSBoxID"]]}
+{"text":"413 NEW JERSEY AVENUE, SE, BASEMENT LEVEL","spans":[["413","AddressNumber"],["NEW JERSEY","StreetName"],["AVENUE","StreetNamePostType"],["SE","StreetNamePostDirectional"],["BASEMENT LEVEL","OccupancyType"]]}
+{"text":"1800 M ST NW, STE 500 S","spans":[["1800","AddressNumber"],["M","StreetName"],["ST","StreetNamePostType"],["NW","StreetNamePostDirectional"],["STE","OccupancyType"],["500 S","OccupancyIdentifier"]]}
+{"text":"500 CUMMINGS CENTER SUITE 4400, C/O RED CURVE SOLUTIONS","spans":[["500","AddressNumber"],["CUMMINGS","StreetName"],["CENTER","StreetNamePostType"],["SUITE","OccupancyType"],["4400","OccupancyIdentifier"],["C/O RED CURVE SOLUTIONS","Recipient"]]}
+{"text":"7TH ST","spans":[["7TH","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"PO BOX 77492 CAPITOL HILL","spans":[["PO BOX","USPSBoxType"],["77492","USPSBoxID"],["CAPITOL HILL","LandmarkName"]]}
+{"text":"570 N E 53RD","spans":[["570","AddressNumber"],["N E","StreetNamePreDirectional"],["53RD","StreetName"]]}
+{"text":"165 MADISON AVENUE 13TH FLOOR, LEGAL DIVISION","spans":[["165","AddressNumber"],["MADISON","StreetName"],["AVENUE","StreetNamePostType"],["13TH","OccupancyIdentifier"],["FLOOR","OccupancyType"],["LEGAL DIVISION","Recipient"]]}
+{"text":"GPO BOX 363549","spans":[["GPO BOX","USPSBoxType"],["363549","USPSBoxID"]]}
+{"text":"GPO BOX 2075","spans":[["GPO BOX","USPSBoxType"],["2075","USPSBoxID"]]}
+{"text":"GPO BOX 1512","spans":[["GPO BOX","USPSBoxType"],["1512","USPSBoxID"]]}
+{"text":"GPO BOX 3788","spans":[["GPO BOX","USPSBoxType"],["3788","USPSBoxID"]]}
+{"text":"G P O BOX 4561","spans":[["G P O BOX","USPSBoxType"],["4561","USPSBoxID"]]}
+{"text":"G P O BOX 3788","spans":[["G P O BOX","USPSBoxType"],["3788","USPSBoxID"]]}
+{"text":"AVENIDA CONSTITUCION BLDG 403, 3RD FLR PUERTA DE TIERRA","spans":[["AVENIDA CONSTITUCION","StreetName"],["BLDG","OccupancyType"],["403","OccupancyIdentifier"],["3RD","OccupancyIdentifier"],["FLR","OccupancyType"],["PUERTA DE TIERRA","LandmarkName"]]}
+{"text":"137 GUAJATACA CLLE, URB CROWN HILLS","spans":[["137","AddressNumber"],["GUAJATACA","StreetName"],["CLLE","StreetNamePostType"],["URB CROWN HILLS","LandmarkName"]]}
+{"text":"100 GRAND BLVD PASEOS STE 112-241","spans":[["100","AddressNumber"],["GRAND BLVD PASEOS","StreetName"],["STE","OccupancyType"],["112-241","OccupancyIdentifier"]]}
+{"text":"403 AVE CONSTITUCION","spans":[["403","AddressNumber"],["AVE CONSTITUCION","StreetName"]]}
+{"text":"CALLE GOLONDRINA #147, URB. VILLAS DE CANDELERO","spans":[["CALLE GOLONDRINA","StreetName"],["#147","AddressNumber"],["URB. VILLAS DE CANDELERO","LandmarkName"]]}
+{"text":"789 HUCAR STREET, URB. PURA BRISA","spans":[["789","AddressNumber"],["HUCAR","StreetName"],["STREET","StreetNamePostType"],["URB. PURA BRISA","LandmarkName"]]}
+{"text":"E11 CALLE 3, URB BONNEVILLE HEIGHTS","spans":[["E11","AddressNumber"],["CALLE","StreetNamePreType"],["3","StreetName"],["URB BONNEVILLE HEIGHTS","LandmarkName"]]}
+{"text":"11 CALLE ROSALES VILLAS DEL CAPITA","spans":[["11","AddressNumber"],["CALLE ROSALES","StreetName"],["VILLAS DEL CAPITA","LandmarkName"]]}
+{"text":"180 AVE HOSTOS SGB 4","spans":[["180","AddressNumber"],["AVE HOSTOS","StreetName"],["SGB 4","OccupancyIdentifier"]]}
+{"text":"URB AVENTURA, BOX 7","spans":[["URB AVENTURA","LandmarkName"],["BOX","USPSBoxType"],["7","USPSBoxID"]]}
+{"text":"URB COLINAS DE PARKVILLE, A1 CALLE FERNANDO ARANA","spans":[["URB COLINAS DE PARKVILLE","LandmarkName"],["A1","AddressNumber"],["CALLE FERNANDO ARANA","StreetName"]]}
+{"text":"506 HECTOR ALVARADO, URB ROOSEVELT","spans":[["506","AddressNumber"],["HECTOR ALVARADO","StreetName"],["URB ROOSEVELT","LandmarkName"]]}
+{"text":"URB SANTA ROSA, 57-22 CALLE BOUNDARY","spans":[["URB SANTA ROSA","LandmarkName"],["57-22","AddressNumber"],["CALLE BOUNDARY","StreetName"]]}
+{"text":"351 TETUAN ST STE 2A-0002","spans":[["351","AddressNumber"],["TETUAN","StreetName"],["ST","StreetNamePostType"],["STE","OccupancyType"],["2A-0002","OccupancyIdentifier"]]}
+{"text":"P O BOX 1184/OLD SAN JUAN STATION","spans":[["P O BOX","USPSBoxType"],["1184","USPSBoxID"],["OLD SAN JUAN STATION","LandmarkName"]]}
+{"text":"333 TEJAS ST SAN GERARDO","spans":[["333","AddressNumber"],["TEJAS","StreetName"],["ST","StreetNamePostType"],["SAN GERARDO","LandmarkName"]]}
+{"text":"BOX 1875 HATO REY STA","spans":[["BOX","USPSBoxType"],["1875","USPSBoxID"],["HATO REY STA","LandmarkName"]]}
+{"text":"PO BOX 364109, CAPARRA HEIGHTS","spans":[["PO BOX","USPSBoxType"],["364109","USPSBoxID"],["CAPARRA HEIGHTS","LandmarkName"]]}
+{"text":"HERCULES PLAZA 13TH & MARKET ST","spans":[["HERCULES PLAZA","LandmarkName"],["13TH","StreetName"],["MARKET","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"1 MARITIME PLAZA CLAY & FRONT ST","spans":[["1","AddressNumber"],["MARITIME","StreetName"],["PLAZA","StreetNamePostType"],["CLAY","StreetName"],["FRONT","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"FIFTH AVE & WOOD ST","spans":[["FIFTH","StreetName"],["AVE","StreetNamePostType"],["WOOD","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"ROUTE 10 & PHEASANT ROAD","spans":[["ROUTE","StreetNamePreType"],["10","StreetName"],["PHEASANT","StreetName"],["ROAD","StreetNamePostType"]]}
+{"text":"PO BOX 1308, 8TH & MAIN","spans":[["PO BOX","USPSBoxType"],["1308","USPSBoxID"],["8TH","StreetName"],["MAIN","StreetName"]]}
+{"text":"2700 CITY CENTER SQUARE, 12TH & BALTIMORE","spans":[["2700","OccupancyIdentifier"],["CITY CENTER SQUARE","LandmarkName"],["12TH","StreetName"],["BALTIMORE","StreetName"]]}
+{"text":"CONCORD PIKE & NEW MURPHY ROAD","spans":[["CONCORD","StreetName"],["PIKE","StreetNamePostType"],["NEW MURPHY","StreetName"],["ROAD","StreetNamePostType"]]}
+{"text":"NORWEST CENTER, SIXTH AND MARQUETTE","spans":[["NORWEST CENTER","LandmarkName"],["SIXTH","StreetName"],["MARQUETTE","StreetName"]]}
+{"text":"NORWEST CENTER SIXTH AND MARQUETTE","spans":[["NORWEST CENTER","LandmarkName"],["SIXTH","StreetName"],["MARQUETTE","StreetName"]]}
+{"text":"2200 NORWEST CENTER, SIXTH & MARQUETTE","spans":[["2200","OccupancyIdentifier"],["NORWEST CENTER","LandmarkName"],["SIXTH","StreetName"],["MARQUETTE","StreetName"]]}
+{"text":"3RD ST & DAKOTA AVE SOUTH","spans":[["3RD","StreetName"],["ST","StreetNamePostType"],["DAKOTA","StreetName"],["AVE","StreetNamePostType"],["SOUTH","StreetNamePostDirectional"]]}
+{"text":"17TH & FARNAM","spans":[["17TH","StreetName"],["FARNAM","StreetName"]]}
+{"text":"FIDELITY BLDG, SUITE 1305, BROAD & WALNUT ST","spans":[["FIDELITY BLDG","LandmarkName"],["SUITE","OccupancyType"],["1305","OccupancyIdentifier"],["BROAD","StreetName"],["WALNUT","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"PO BOX 428 MAIN & BROADWAY","spans":[["PO BOX","USPSBoxType"],["428","USPSBoxID"],["MAIN","StreetName"],["BROADWAY","StreetName"]]}
+{"text":"P.O. BOX 428, MAIN & BROADWAY","spans":[["P.O. BOX","USPSBoxType"],["428","USPSBoxID"],["MAIN","StreetName"],["BROADWAY","StreetName"]]}
+{"text":"COLUMBIA & PARK AVE. PO BOX 2093","spans":[["COLUMBIA","StreetName"],["PARK","StreetName"],["AVE.","StreetNamePostType"],["PO BOX","USPSBoxType"],["2093","USPSBoxID"]]}
+{"text":"19TH & MARKET STREETS","spans":[["19TH","StreetName"],["MARKET","StreetName"],["STREETS","StreetNamePostType"]]}
+{"text":"EAST BROAD & ELM STS","spans":[["EAST","StreetNamePreDirectional"],["BROAD","StreetName"],["ELM","StreetName"],["STS","StreetNamePostType"]]}
+{"text":"NORTH AVE & HUGUENOT SHEET","spans":[["NORTH","StreetName"],["AVE","StreetNamePostType"],["HUGUENOT","StreetName"],["SHEET","StreetNamePostType"]]}
+{"text":"20TH & NORTHAMPTON STREETS","spans":[["20TH","StreetName"],["NORTHAMPTON","StreetName"],["STREETS","StreetNamePostType"]]}
+{"text":"800 MINNESOTA WORLD TRADE CENTER, 5TH AND MINNESOTA STREETS, RM. 905","spans":[["800","OccupancyIdentifier"],["MINNESOTA WORLD TRADE CENTER","LandmarkName"],["5TH","StreetName"],["MINNESOTA","StreetName"],["STREETS","StreetNamePostType"],["RM.","OccupancyType"],["905","OccupancyIdentifier"]]}
+{"text":"600 PORTLAND BLDG 2ND & BROADWAY","spans":[["600","OccupancyIdentifier"],["PORTLAND BLDG","LandmarkName"],["2ND","StreetName"],["BROADWAY","StreetName"]]}
+{"text":"40 FIRST PLAZA 3D & TIJERAS AVENUE","spans":[["40","AddressNumber"],["FIRST","StreetName"],["PLAZA","StreetNamePostType"],["3D","StreetName"],["TIJERAS","StreetName"],["AVENUE","StreetNamePostType"]]}
+{"text":"4TH AND POLK - ONE MESA SQUARE","spans":[["4TH","StreetName"],["POLK","StreetName"],["ONE MESA SQUARE","LandmarkName"]]}
+{"text":"P O BOX 2057, 12TH & UNIVERSITY","spans":[["P O BOX","USPSBoxType"],["2057","USPSBoxID"],["12TH","StreetName"],["UNIVERSITY","StreetName"]]}
+{"text":"SUITE 106 14TH AND BROADWAY","spans":[["SUITE","OccupancyType"],["106","OccupancyIdentifier"],["14TH","StreetName"],["BROADWAY","StreetName"]]}
+{"text":"28TH STREET & HARBOR DRIVE, PO BOX 85278","spans":[["28TH","StreetName"],["STREET","StreetNamePostType"],["HARBOR","StreetName"],["DRIVE","StreetNamePostType"],["PO BOX","USPSBoxType"],["85278","USPSBoxID"]]}
+{"text":"12TH ST & 2ND AVE SOUTH","spans":[["12TH","StreetName"],["ST","StreetNamePostType"],["2ND","StreetName"],["AVE","StreetNamePostType"],["SOUTH","StreetNamePostDirectional"]]}
+{"text":"BROAD & WALNUT STS ROOM 1242, FIDELITY BANK","spans":[["BROAD","StreetName"],["WALNUT","StreetName"],["STS","StreetNamePostType"],["ROOM","OccupancyType"],["1242","OccupancyIdentifier"],["FIDELITY BANK","Recipient"]]}
+{"text":"7TH & THAYER STS","spans":[["7TH","StreetName"],["THAYER","StreetName"],["STS","StreetNamePostType"]]}
+{"text":"28TH STREET & HARBOR DRIVE, P O BOX 85278","spans":[["28TH","StreetName"],["STREET","StreetNamePostType"],["HARBOR","StreetName"],["DRIVE","StreetNamePostType"],["P O BOX","USPSBoxType"],["85278","USPSBoxID"]]}
+{"text":"WELSH & MCKEAN ROADS, P.O. BOX 844","spans":[["WELSH","StreetName"],["MCKEAN","StreetName"],["ROADS","StreetNamePostType"],["P.O. BOX","USPSBoxType"],["844","USPSBoxID"]]}
+{"text":"WEST AVENUE & CLAY STREET","spans":[["WEST","StreetName"],["AVENUE","StreetNamePostType"],["CLAY","StreetName"],["STREET","StreetNamePostType"]]}
+{"text":"WESTERN AVENUE & CLAY STREET","spans":[["WESTERN","StreetName"],["AVENUE","StreetNamePostType"],["CLAY","StreetName"],["STREET","StreetNamePostType"]]}
+{"text":"2322 KOPPERS BUILDING, 7TH AVE & GRANT ST","spans":[["2322","OccupancyIdentifier"],["KOPPERS BUILDING","LandmarkName"],["7TH","StreetName"],["AVE","StreetNamePostType"],["GRANT","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"PACKARD BLDG; 15TH & CHESTNUT, SUITE 1520","spans":[["PACKARD BLDG","LandmarkName"],["15TH","StreetName"],["CHESTNUT","StreetName"],["SUITE","OccupancyType"],["1520","OccupancyIdentifier"]]}
+{"text":"P.O. BOX 26010, 27TH FLOOR, 12TH & BALTIMORE","spans":[["P.O. BOX","USPSBoxType"],["26010","USPSBoxID"],["27TH","OccupancyIdentifier"],["FLOOR","OccupancyType"],["12TH","StreetName"],["BALTIMORE","StreetName"]]}
+{"text":"THIRD AND MAIN/PO BOX 622","spans":[["THIRD","StreetName"],["MAIN","StreetName"],["PO BOX","USPSBoxType"],["622","USPSBoxID"]]}
+{"text":"LAFAYETTE BUILDING, 5TH & CHESTNUT - SUITE 715","spans":[["LAFAYETTE BUILDING","LandmarkName"],["5TH","StreetName"],["CHESTNUT","StreetName"],["SUITE","OccupancyType"],["715","OccupancyIdentifier"]]}
+{"text":"900 MILAM BUILDING, EAST TRAVIS AT SOLEDAD","spans":[["900","OccupancyIdentifier"],["MILAM BUILDING","LandmarkName"],["EAST","StreetNamePreDirectional"],["TRAVIS","StreetName"],["SOLEDAD","StreetName"]]}
+{"text":"11TH & PACIFIC, P O BOX 1257","spans":[["11TH","StreetName"],["PACIFIC","StreetName"],["P O BOX","USPSBoxType"],["1257","USPSBoxID"]]}
+{"text":"1800 AMERICAN NATIONAL BANK BLDG, 5TH AND MINNESOTA STREETS, RM. 905","spans":[["1800","OccupancyIdentifier"],["AMERICAN NATIONAL BANK BLDG","LandmarkName"],["5TH","StreetName"],["MINNESOTA","StreetName"],["STREETS","StreetNamePostType"],["RM.","OccupancyType"],["905","OccupancyIdentifier"]]}
+{"text":"CONVENTION CENTER 5TH & MAIN ST","spans":[["CONVENTION CENTER","LandmarkName"],["5TH","StreetName"],["MAIN","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"THE CURTIS CENTER STE 860, 6TH & WALNUT STREETS","spans":[["THE CURTIS CENTER","LandmarkName"],["STE","OccupancyType"],["860","OccupancyIdentifier"],["6TH","StreetName"],["WALNUT","StreetName"],["STREETS","StreetNamePostType"]]}
+{"text":"6TH & WALNUT STREETS SUITE 860, CURTIS CENTER","spans":[["6TH","StreetName"],["WALNUT","StreetName"],["STREETS","StreetNamePostType"],["SUITE","OccupancyType"],["860","OccupancyIdentifier"],["CURTIS CENTER","LandmarkName"]]}
+{"text":"CURTIS CTR STE 126 6TH & WALNUT ST, FIFTH & CHESTNUT STREETS","spans":[["CURTIS CTR","LandmarkName"],["STE","OccupancyType"],["126","OccupancyIdentifier"],["6TH","StreetName"],["WALNUT","StreetName"],["ST","StreetNamePostType"],["FIFTH","StreetName"],["CHESTNUT","StreetName"],["STREETS","StreetNamePostType"]]}
+{"text":"MAIN & FRANKLIN STREETS","spans":[["MAIN","StreetName"],["FRANKLIN","StreetName"],["STREETS","StreetNamePostType"]]}
+{"text":"CORNER THACHER & WASHINGTON STS","spans":[["CORNER THACHER & WASHINGTON STS","LandmarkName"]]}
+{"text":"RT 1 BOX 208 GILPINS POINT RD","spans":[["RT","USPSBoxGroupType"],["1","USPSBoxGroupID"],["BOX","USPSBoxType"],["208","USPSBoxID"],["GILPINS POINT","StreetName"],["RD","StreetNamePostType"]]}
+{"text":"RT 1 BOX 87 OLSON RD","spans":[["RT","USPSBoxGroupType"],["1","USPSBoxGroupID"],["BOX","USPSBoxType"],["87","USPSBoxID"],["OLSON","StreetName"],["RD","StreetNamePostType"]]}
+{"text":"ROUTE #5 BOX 23I FOREST HILL","spans":[["ROUTE","USPSBoxGroupType"],["#5","USPSBoxGroupID"],["BOX","USPSBoxType"],["23I","USPSBoxID"],["FOREST HILL","LandmarkName"]]}
+{"text":"RT 3 BOX 3 RUSTIC RIDGE","spans":[["RT","USPSBoxGroupType"],["3","USPSBoxGroupID"],["BOX","USPSBoxType"],["3","USPSBoxID"],["RUSTIC RIDGE","LandmarkName"]]}
+{"text":"RR #1 BOX 1458 THOMAS RD","spans":[["RR","USPSBoxGroupType"],["#1","USPSBoxGroupID"],["BOX","USPSBoxType"],["1458","USPSBoxID"],["THOMAS","StreetName"],["RD","StreetNamePostType"]]}
+{"text":"PLEASANT VIEW FARM RT 3 BOX 142","spans":[["PLEASANT VIEW FARM","LandmarkName"],["RT","USPSBoxGroupType"],["3","USPSBoxGroupID"],["BOX","USPSBoxType"],["142","USPSBoxID"]]}
+{"text":"WOODLAND ROAD ROUTE 1 BOX 1002","spans":[["WOODLAND","StreetName"],["ROAD","StreetNamePostType"],["ROUTE","USPSBoxGroupType"],["1","USPSBoxGroupID"],["BOX","USPSBoxType"],["1002","USPSBoxID"]]}
+{"text":"59 ELK DRIVE, RFD 1 BOX 474","spans":[["59","AddressNumber"],["ELK","StreetName"],["DRIVE","StreetNamePostType"],["RFD","USPSBoxGroupType"],["1","USPSBoxGroupID"],["BOX","USPSBoxType"],["474","USPSBoxID"]]}
+{"text":"RURAL ROUTE #2 PLEASANT PLAIN RD, PO BOX 572","spans":[["RURAL ROUTE","USPSBoxGroupType"],["#2","USPSBoxGroupID"],["PLEASANT PLAIN","StreetName"],["RD","StreetNamePostType"],["PO BOX","USPSBoxType"],["572","USPSBoxID"]]}
+{"text":"312 STATE ROUTE AM, BOX 103B","spans":[["312","AddressNumber"],["STATE ROUTE","StreetNamePreType"],["AM","StreetName"],["BOX","USPSBoxType"],["103B","USPSBoxID"]]}
+{"text":"HCR STAR RTE #1, BOX 10","spans":[["HCR STAR RTE","USPSBoxGroupType"],["#1","USPSBoxGroupID"],["BOX","USPSBoxType"],["10","USPSBoxID"]]}
+{"text":"PMB 285 211 S STATE COLLEGE BLVD","spans":[["PMB","OccupancyType"],["285","OccupancyIdentifier"],["211","AddressNumber"],["S","StreetNamePreDirectional"],["STATE COLLEGE","StreetName"],["BLVD","StreetNamePostType"]]}
+{"text":"14006 PALAWAN WAY PH 19","spans":[["14006","AddressNumber"],["PALAWAN","StreetName"],["WAY","StreetNamePostType"],["PH","OccupancyType"],["19","OccupancyIdentifier"]]}
+{"text":"774 SOUTH 1650 EAST #C","spans":[["774","AddressNumber"],["SOUTH","StreetNamePreDirectional"],["1650","StreetName"],["EAST","StreetNamePostDirectional"],["#C","OccupancyIdentifier"]]}
+{"text":"22ND FLOOR, 3 GATEWAY CENTER","spans":[["22ND","OccupancyIdentifier"],["FLOOR","OccupancyType"],["3","AddressNumber"],["GATEWAY","StreetName"],["CENTER","StreetNamePostType"]]}
+{"text":"34 STRAUSS STREET, FRONT","spans":[["34","AddressNumber"],["STRAUSS","StreetName"],["STREET","StreetNamePostType"],["FRONT","OccupancyType"]]}
+{"text":"LOWER LEVEL NORTH B, 7602 PACIFIC ST","spans":[["LOWER LEVEL NORTH","OccupancyType"],["B","OccupancyIdentifier"],["7602","AddressNumber"],["PACIFIC","StreetName"],["ST","StreetNamePostType"]]}

@@ -63,7 +63,11 @@ export function words(text: string): Word[] {
 }
 
 /** Parts covering `text`, with each word's label and the text between words unlabeled. */
-export function toWordParts(text: string, ws: readonly Word[], labels: readonly Label[]): Part[] {
+export function toWordParts(
+  text: string,
+  ws: readonly Word[],
+  labels: readonly (Label | undefined)[],
+): Part[] {
   const parts: Part[] = [];
   let at = 0;
   let k = 0;
@@ -79,7 +83,9 @@ export function toWordParts(text: string, ws: readonly Word[], labels: readonly 
       j++;
     }
     if (ws[k]!.start > at) parts.push(text.slice(at, ws[k]!.start));
-    parts.push([text.slice(ws[k]!.start, ws[j]!.end), labels[k]!]);
+    const label = labels[k];
+    const written = text.slice(ws[k]!.start, ws[j]!.end);
+    parts.push(label ? [written, label] : written);
     at = ws[j]!.end;
     k = j + 1;
   }

@@ -9,9 +9,10 @@
  * `text` after the previous one, at word boundaries. `{"start", "end", "label"}` objects work too.
  * Text in no span is unlabeled. `id` is optional and defaults to `<dataset>:<line number>`.
  */
-import { isLabel } from "../labels.ts";
+import { isLabel, type Label } from "../labels.ts";
 import type { Example, Span } from "../types.ts";
 import { fromParts, type Part } from "./datasets.ts";
+import { labelAt, spansFromTokens, tokenize } from "../tokens.ts";
 import { resolveSpans } from "./gold.ts";
 
 /** Throws unless the spans are sorted, disjoint, non-empty, trimmed and use known labels. */
@@ -32,11 +33,35 @@ export function checkSpans(text: string, spans: readonly Span[]): void {
   }
 }
 
+/**
+ * Rejects gold that a parser which labels tokens can't output ("PO BOX12" with PO and BOX as two
+ * USPSBoxType spans), because it counts as an error however good the parser is.
+ */
+export function checkReachable(text: string, spans: readonly Span[]): void {
+  const tokens = tokenize(text);
+  const reached = spansFromTokens(
+    tokens,
+    tokens.map((t) => labelAt(spans, t)),
+  );
+  const show = (xs: readonly Span[]) =>
+    xs.map((s) => `${JSON.stringify(text.slice(s.start, s.end))} ${s.label}`);
+  const want = show(spans);
+  const got = show(reached);
+  const at = want.findIndex((w, i) => w !== got[i]);
+  if (at !== -1 || got.length !== want.length) {
+    const i = at === -1 ? want.length : at;
+    throw new Error(
+      `no token labeling gives span ${want[i] ?? "(none)"}; the closest gives ${got[i] ?? "(none)"}`,
+    );
+  }
+}
+
 /** Parts as text and spans, checked. */
 export function checked(parts: readonly Part[]): { text: string; spans: Span[] } {
   const out = fromParts(parts);
   if (!out.text.trim()) throw new Error("empty text");
   checkSpans(out.text, out.spans);
+  checkReachable(out.text, out.spans);
   return out;
 }
 
@@ -44,6 +69,19 @@ interface LabeledLine {
   id?: string;
   text: string;
   spans: ([string, string] | Span)[];
+}
+
+/** One line of a `datasets/<name>.jsonl` file, with `[text, label]` pairs when they are unambiguous. */
+export function formatLabeled(text: string, spans: readonly Span[]): string {
+  checkSpans(text, spans);
+  checkReachable(text, spans);
+  const pairs = spans.map((s): [string, Label] => [text.slice(s.start, s.end), s.label]);
+  const key = (xs: readonly Span[]) => xs.map((s) => `${s.start}:${s.end}`).join();
+  try {
+    if (key(resolveSpans(text, pairs)) === key(spans))
+      return JSON.stringify({ text, spans: pairs });
+  } catch {}
+  return JSON.stringify({ text, spans });
 }
 
 /** Examples of a `datasets/<name>.jsonl` file; throws on the first bad line, naming it. */
@@ -68,6 +106,7 @@ export function parseLabeled(src: string, dataset: string, file = `${dataset}.js
         throw new Error("spans mix [text, label] pairs and {start, end, label} objects");
       }
       checkSpans(o.text, spans);
+      checkReachable(o.text, spans);
       out.push({ id: o.id ?? `${dataset}:${n + 1}`, text: o.text, spans, source: dataset });
     } catch (e) {
       throw new Error(`${where}: ${e instanceof Error ? e.message : String(e)}`);

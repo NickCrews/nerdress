@@ -20,9 +20,11 @@ const ROUTES = {
   RTE: 2,
   Route: 5,
   RFD: 3,
+  "R.F.D.": 2,
+  "Rural Rt": 1,
   RD: 3,
 };
-const ALONE = new Set(["RR", "Rural Route", "RURAL ROUTE", "R.R.", "R R", "RFD"]);
+const ALONE = new Set(["RR", "Rural Route", "RURAL ROUTE", "R.R.", "R R", "RFD", "R.F.D."]);
 
 export default {
   description: "Rural routes: RR 2 Box 123, Rural Route 2, Box 123, Rt 1 Box 55, RFD 3 Box 12",
@@ -31,7 +33,8 @@ export default {
     const { rng } = ctx;
     const route = pickWeighted(rng, ROUTES);
     const id = String(rng() < 0.7 ? int(rng, 1, 9) : int(rng, 10, 40));
-    const line: Part[] = [[route, "USPSBoxGroupType"], " ", [id, "USPSBoxGroupID"]];
+    const hash = rng() < 0.08 ? "#" : "";
+    const line: Part[] = [[route, "USPSBoxGroupType"], " ", [hash + id, "USPSBoxGroupID"]];
     if (!ALONE.has(route) || rng() < 0.88) line.push(routeSeparator(rng), ...routeBox(rng));
     return withLocality(ctx, line, 0.8);
   },

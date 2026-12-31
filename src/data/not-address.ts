@@ -87,7 +87,7 @@ function recase(rng: Rng, s: string): string {
   return r < 0.15 ? s.toUpperCase() : r < 0.3 ? s.toLowerCase() : s;
 }
 
-function personName(rng: Rng): string {
+export function personName(rng: Rng): string {
   const first = pick(rng, FIRST_NAMES);
   const last = pick(rng, LAST_NAMES);
   const r = rng();

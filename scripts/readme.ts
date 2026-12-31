@@ -78,6 +78,14 @@ const DATASET_DOCS: Record<string, { source: string; example: string }> = {
     source: "Alaska campaign finance, rule- and hand-labeled",
     example: "3705 Arctic, PMB 1579, Anchorage, Alaska",
   },
+  fec: {
+    source: "Federal committee addresses, rule- and hand-labeled",
+    example: "Acme PAC, One Main Plz, 7th Floor, Troy, NY 121801234",
+  },
+  usaddress: {
+    source: "usaddress's hand-labeled training data",
+    example: "Broad & Walnut Sts, 3rd Floor, Philadelphia",
+  },
   embedded: {
     source: "synthetic: an address inside other text",
     example: "Mail to 12 Main St, thanks",
@@ -88,6 +96,8 @@ const DATASET_DOCS: Record<string, { source: string; example: string }> = {
   milepost: { source: "synthetic", example: "Mile 14.5 Parks Hwy, MP 82 Sterling Hwy" },
   "highway-contract": { source: "synthetic", example: "HC 60 Box 4321, HCR 1 Box 45" },
   "general-delivery": { source: "synthetic", example: "General Delivery, Kenai, AK 99611" },
+  intersection: { source: "synthetic", example: "5th Ave & Pine St, Seattle, WA 98101" },
+  "puerto-rico": { source: "synthetic", example: "Urb Las Lomas, 150 Calle A, San Juan, PR" },
   military: { source: "synthetic", example: "PSC 1234, Box 5678, APO AE 09204" },
 };
 

@@ -1,0 +1,57 @@
+{"text":"Fifty N. Front St., Memphis TN, TN 38103","spans":null}
+{"text":"West Route Box West # 4, Goshen, CT 06756","spans":null}
+{"text":"South Route Box South # 7, Bennington, VT 05201","spans":null}
+{"text":"Route 313 RR 313 Box, Arlington, VT 05250","spans":null}
+{"text":"1800 M Street, NW North Tower, Ste. 700, Washington, DC 20036","spans":[["1800","AddressNumber"],["M","StreetName"],["Street","StreetNamePostType"],["NW","StreetNamePostDirectional"],["North Tower","LandmarkName"],["Ste.","OccupancyType"],["700","OccupancyIdentifier"],["Washington","PlaceName"],["DC","StateName"],["20036","ZipCode"]]}
+{"text":"Route 7 RR 7 Box","spans":null}
+{"text":"48S 400E, Salt Lake City UT","spans":[["48S","AddressNumber"],["400E","StreetName"],["Salt Lake City","PlaceName"],["UT","StateName"]]}
+{"text":"8225 Troon Circle Austell, GA 30168","spans":[["8225","AddressNumber"],["Troon","StreetName"],["Circle","StreetNamePostType"],["Austell","PlaceName"],["GA","StateName"],["30168","ZipCode"]]}
+{"text":"1000 NATIONSBANK CENTER","spans":[["1000","OccupancyIdentifier"],["NATIONSBANK CENTER","LandmarkName"]]}
+{"text":"1700 WELLS FARGO TOWER","spans":[["1700","OccupancyIdentifier"],["WELLS FARGO TOWER","LandmarkName"]]}
+{"text":"480 WORLD TRADE CENTER","spans":[["480","OccupancyIdentifier"],["WORLD TRADE CENTER","LandmarkName"]]}
+{"text":"1000 CATHEDRAL PL 925 W GEORGIA ST","spans":[["1000","OccupancyIdentifier"],["CATHEDRAL PL","LandmarkName"],["925","AddressNumber"],["W","StreetNamePreDirectional"],["GEORGIA","StreetName"],["ST","StreetNamePostType"]]}
+{"text":"Mile K Beach Road # 1, Kenai, AK 99611","spans":[["Mile","AddressNumberPrefix"],["K","AddressNumber"],["Beach","StreetName"],["Road","StreetNamePostType"],["#","OccupancyType"],["1","OccupancyIdentifier"],["Kenai","PlaceName"],["AK","StateName"],["99611","ZipCode"]]}
+{"text":"Junction Highway 76 37 # 86, Cassville, MO 65625","spans":null}
+{"text":"Mi K Beach Road # 2, Kenai, AK 99611","spans":[["Mi","AddressNumberPrefix"],["K","AddressNumber"],["Beach","StreetName"],["Road","StreetNamePostType"],["#","OccupancyType"],["2","OccupancyIdentifier"],["Kenai","PlaceName"],["AK","StateName"],["99611","ZipCode"]]}
+{"text":"1601 Englewood Road Route 776, Englewood, FL 34223","spans":[["1601","AddressNumber"],["Englewood","StreetName"],["Road","StreetNamePostType"],["Route","StreetNamePreType"],["776","StreetName"],["Englewood","PlaceName"],["FL","StateName"],["34223","ZipCode"]]}
+{"text":"POB 19060","spans":[["POB","USPSBoxType"],["19060","USPSBoxID"]]}
+{"text":"1015 FINANCIAL CENTER 505 20TH ST N","spans":[["1015","OccupancyIdentifier"],["FINANCIAL CENTER","LandmarkName"],["505","AddressNumber"],["20TH","StreetName"],["ST","StreetNamePostType"],["N","StreetNamePostDirectional"]]}
+{"text":"1600 CRESTAR BANK BLDG","spans":[["1600","OccupancyIdentifier"],["CRESTAR BANK BLDG","LandmarkName"]]}
+{"text":"5668 E. State # B200","spans":[["5668","AddressNumber"],["E.","StreetNamePreDirectional"],["State","StreetName"],["#","OccupancyType"],["B200","OccupancyIdentifier"]]}
+{"text":"750 W. County Road 1220","spans":[["750","AddressNumber"],["W.","StreetNamePreDirectional"],["County Road","StreetNamePreType"],["1220","StreetName"]]}
+{"text":"1370 Ontario Street Mezzaine","spans":[["1370","AddressNumber"],["Ontario","StreetName"],["Street","StreetNamePostType"],["Mezzaine","OccupancyType"]]}
+{"text":"147th & Oak Park Ave","spans":[["147th","StreetName"],["Oak Park","StreetName"],["Ave","StreetNamePostType"]]}
+{"text":"333 Nroth Michigan","spans":[["333","AddressNumber"],["Nroth","StreetNamePreDirectional"],["Michigan","StreetName"]]}
+{"text":"5965 STATE RT. 140","spans":[["5965","AddressNumber"],["STATE RT.","StreetNamePreType"],["140","StreetName"]]}
+{"text":"333 North LaGrangeA!A\"aAa LaGrange Park","spans":null}
+{"text":"Anheuser Busch One Busch Place St Louis MO 63118","spans":[["Anheuser Busch","Recipient"],["One","AddressNumber"],["Busch","StreetName"],["Place","StreetNamePostType"],["St Louis","PlaceName"],["MO","StateName"],["63118","ZipCode"]]}
+{"text":"9837 SW 184TH ST NW Bld A FLR 3 STE 222","spans":[["9837","AddressNumber"],["SW","StreetNamePreDirectional"],["184TH","StreetName"],["ST","StreetNamePostType"],["NW","StreetNamePostDirectional"],["Bld","OccupancyType"],["A","OccupancyIdentifier"],["FLR","OccupancyType"],["3","OccupancyIdentifier"],["STE","OccupancyType"],["222","OccupancyIdentifier"]]}
+{"text":"9837 SW 184TH ST NW Bld-A FLR 3 STE 222","spans":[["9837","AddressNumber"],["SW","StreetNamePreDirectional"],["184TH","StreetName"],["ST","StreetNamePostType"],["NW","StreetNamePostDirectional"],["Bld-A","OccupancyIdentifier"],["FLR","OccupancyType"],["3","OccupancyIdentifier"],["STE","OccupancyType"],["222","OccupancyIdentifier"]]}
+{"text":"2 GALLERIA TOWER 13455","spans":null}
+{"text":"517 S DIXIE HWY E","spans":[["517","AddressNumber"],["S","StreetNamePreDirectional"],["DIXIE","StreetName"],["HWY","StreetNamePostType"],["E","StreetNamePostDirectional"]]}
+{"text":"5400 RENAISSANCE TOWER","spans":[["5400","OccupancyIdentifier"],["RENAISSANCE TOWER","LandmarkName"]]}
+{"text":"3 M Center 235-3A-09 St Paul MN 55144","spans":[["3","AddressNumber"],["M","StreetName"],["Center","StreetNamePostType"],["235-3A-09","OccupancyIdentifier"],["St Paul","PlaceName"],["MN","StateName"],["55144","ZipCode"]]}
+{"text":"north tower 3353 peachtree road p.o. box atlanta financial center","spans":[["north tower","LandmarkName"],["3353","AddressNumber"],["peachtree","StreetName"],["road","StreetNamePostType"],["p.o. box","USPSBoxType"],["atlanta financial center","LandmarkName"]]}
+{"text":"20825 state route 410 e. 216","spans":[["20825","AddressNumber"],["state route","StreetNamePreType"],["410","StreetName"],["e.","StreetNamePostDirectional"],["216","OccupancyIdentifier"]]}
+{"text":"5442 OLD WEST STATE ROUTE 21, IMPERIAL, MO 63052","spans":[["5442","AddressNumber"],["OLD","StreetNamePreModifier"],["WEST","StreetNamePreDirectional"],["STATE ROUTE","StreetNamePreType"],["21","StreetName"],["IMPERIAL","PlaceName"],["MO","StateName"],["63052","ZipCode"]]}
+{"text":"1 Cooper Plaza Rm 623 Dorrance Bldg Camden NJ 08103","spans":[["1","AddressNumber"],["Cooper","StreetName"],["Plaza","StreetNamePostType"],["Rm","OccupancyType"],["623","OccupancyIdentifier"],["Dorrance Bldg","LandmarkName"],["Camden","PlaceName"],["NJ","StateName"],["08103","ZipCode"]]}
+{"text":"6002 El Tordo Rancho Santa Fe CA 92067","spans":[["6002","AddressNumber"],["El Tordo","StreetName"],["Rancho Santa Fe","PlaceName"],["CA","StateName"],["92067","ZipCode"]]}
+{"text":"43 north 1250 west saint george ut 84770","spans":[["43","AddressNumber"],["north","StreetNamePreDirectional"],["1250","StreetName"],["west","StreetNamePostDirectional"],["saint george","PlaceName"],["ut","StateName"],["84770","ZipCode"]]}
+{"text":"ref no. 24385309 po box 41602 philadelphia pa 19101","spans":[["ref no. 24385309","NotAddress"],["po box","USPSBoxType"],["41602","USPSBoxID"],["philadelphia","PlaceName"],["pa","StateName"],["19101","ZipCode"]]}
+{"text":"dept 528 4th floor 300 east randolph st chicago il 60601","spans":[["dept","OccupancyType"],["528 4th","OccupancyIdentifier"],["floor","OccupancyType"],["300","AddressNumber"],["east","StreetNamePreDirectional"],["randolph","StreetName"],["st","StreetNamePostType"],["chicago","PlaceName"],["il","StateName"],["60601","ZipCode"]]}
+{"text":"474 silas deane highway wethersfield ct","spans":[["474","AddressNumber"],["silas deane","StreetName"],["highway","StreetNamePostType"],["wethersfield","PlaceName"],["ct","StateName"]]}
+{"text":"customer # 55-0037082 lock box 427 jamison pa 18929","spans":[["customer # 55-0037082","NotAddress"],["lock box","USPSBoxType"],["427","USPSBoxID"],["jamison","PlaceName"],["pa","StateName"],["18929","ZipCode"]]}
+{"text":"ref no 000000000590261 po box 41602 philadelphia pa 19101","spans":[["ref no 000000000590261","NotAddress"],["po box","USPSBoxType"],["41602","USPSBoxID"],["philadelphia","PlaceName"],["pa","StateName"],["19101","ZipCode"]]}
+{"text":"75 remittance dr. suite 1515 acct # 4398032 chicago il 60675","spans":[["75","AddressNumber"],["remittance","StreetName"],["dr.","StreetNamePostType"],["suite","OccupancyType"],["1515","OccupancyIdentifier"],["acct # 4398032","NotAddress"],["chicago","PlaceName"],["il","StateName"],["60675","ZipCode"]]}
+{"text":"re: acct # 50016 p.o. box 972651 dallas tx 75397","spans":[["re: acct # 50016","NotAddress"],["p.o. box","USPSBoxType"],["972651","USPSBoxID"],["dallas","PlaceName"],["tx","StateName"],["75397","ZipCode"]]}
+{"text":"client # 40006620 po box 740709 atlanta ga 30374","spans":[["client # 40006620","NotAddress"],["po box","USPSBoxType"],["740709","USPSBoxID"],["atlanta","PlaceName"],["ga","StateName"],["30374","ZipCode"]]}
+{"text":"re:acct # 056 552-9329 001 p.o. box 105068 atlanta ga 30348","spans":[["re:acct # 056 552-9329 001","NotAddress"],["p.o. box","USPSBoxType"],["105068","USPSBoxID"],["atlanta","PlaceName"],["ga","StateName"],["30348","ZipCode"]]}
+{"text":"client # 00046904 po box 841725 dallas tx 75284","spans":[["client # 00046904","NotAddress"],["po box","USPSBoxType"],["841725","USPSBoxID"],["dallas","PlaceName"],["tx","StateName"],["75284","ZipCode"]]}
+{"text":"1000 w temple st file 57130 ground lvl los angeles ca 90012","spans":[["1000","AddressNumber"],["w","StreetNamePreDirectional"],["temple","StreetName"],["st","StreetNamePostType"],["file","OccupancyType"],["57130","OccupancyIdentifier"],["ground lvl","OccupancyType"],["los angeles","PlaceName"],["ca","StateName"],["90012","ZipCode"]]}
+{"text":"customer # 55-0029084, lbx 427 jamison pa 18929","spans":[["customer # 55-0029084","NotAddress"],["lbx","USPSBoxType"],["427","USPSBoxID"],["jamison","PlaceName"],["pa","StateName"],["18929","ZipCode"]]}
+{"text":"18640 mack ave # 865 grosse pointe farms mi 48236-7700","spans":null}
+{"text":"wrs tn tower 10th floor 312 rosa l parks avenue nashville tn 37243","spans":[["wrs tn tower","LandmarkName"],["10th","OccupancyIdentifier"],["floor","OccupancyType"],["312","AddressNumber"],["rosa l parks","StreetName"],["avenue","StreetNamePostType"],["nashville","PlaceName"],["tn","StateName"],["37243","ZipCode"]]}
+{"text":"2471 S AND W FARM RD HICKORY 28602","spans":[["2471","AddressNumber"],["S AND W FARM","StreetName"],["RD","StreetNamePostType"],["HICKORY","PlaceName"],["28602","ZipCode"]]}
+{"text":"Mile K Beach Road# 1, Kenai, AK 99611","spans":[["Mile","AddressNumberPrefix"],["K","AddressNumber"],["Beach","StreetName"],["Road","StreetNamePostType"],["#","OccupancyType"],["1","OccupancyIdentifier"],["Kenai","PlaceName"],["AK","StateName"],["99611","ZipCode"]]}
+{"text":"Mi K Beach Road# 2, Kenai, AK 99611","spans":[["Mi","AddressNumberPrefix"],["K","AddressNumber"],["Beach","StreetName"],["Road","StreetNamePostType"],["#","OccupancyType"],["2","OccupancyIdentifier"],["Kenai","PlaceName"],["AK","StateName"],["99611","ZipCode"]]}
+{"text":"Box# 63, Cordova, AK 99574","spans":[["Box#","USPSBoxType"],["63","USPSBoxID"],["Cordova","PlaceName"],["AK","StateName"],["99574","ZipCode"]]}

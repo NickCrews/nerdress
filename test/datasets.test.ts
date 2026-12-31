@@ -11,9 +11,10 @@ import {
   type GeneratedDataset,
   type Part,
 } from "../src/data/datasets.ts";
-import { checked, parseLabeled } from "../src/data/labeled.ts";
+import { checked, formatLabeled, parseLabeled } from "../src/data/labeled.ts";
 import { blendedLines } from "../src/data/load.ts";
 import { seededRng } from "../src/data/noise.ts";
+import type { Span } from "../src/types.ts";
 import { datasetPath, manifestPath, ROOT } from "../src/data/paths.ts";
 
 const registry = listDatasets();
@@ -170,6 +171,39 @@ describe("parts", () => {
           ["12", "USPSBoxID"],
         ]),
       /whitespace/,
+    );
+  });
+});
+
+describe("formatLabeled", () => {
+  const roundTrip = (text: string, spans: Span[]) => {
+    const line = formatLabeled(text, spans);
+    assert.deepEqual(parseLabeled(line, "mine")[0]!.spans, spans);
+    return line;
+  };
+
+  it("writes pairs that parse back to the same spans", () => {
+    const line = roundTrip("12 Main", [
+      { start: 0, end: 2, label: "AddressNumber" },
+      { start: 3, end: 7, label: "StreetName" },
+    ]);
+    assert.match(line, /\["12","AddressNumber"\]/);
+  });
+
+  it("writes offsets when a pair would match an earlier word", () => {
+    const line = roundTrip("Main 5 Main", [{ start: 7, end: 11, label: "StreetName" }]);
+    assert.match(line, /"start":7/);
+  });
+
+  it("rejects labels no token parser can output", () => {
+    assert.throws(
+      () =>
+        formatLabeled("PO BOX 12", [
+          { start: 0, end: 2, label: "USPSBoxType" },
+          { start: 3, end: 6, label: "USPSBoxType" },
+          { start: 7, end: 9, label: "USPSBoxID" },
+        ]),
+      /no token labeling gives span "PO" USPSBoxType/,
     );
   });
 });

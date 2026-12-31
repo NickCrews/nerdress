@@ -25,7 +25,7 @@ const MAP: Record<string, Label | undefined> = {
   IntersectionSeparator: undefined,
 };
 
-function mapLabel(label: string, token: string): Label | undefined {
+export function mapLabel(label: string, token: string): Label | undefined {
   const mapped = Object.hasOwn(MAP, label) ? MAP[label] : isLabel(label) ? label : undefined;
   if (token === "#" && mapped === "OccupancyIdentifier") return "OccupancyType";
   if (token === "#" && mapped === "USPSBoxID") return "USPSBoxType";

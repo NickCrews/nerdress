@@ -1,6 +1,6 @@
 /**
  * PO boxes as people write them on forms: "PO Box 123", "P.O. Box 123", "POB 123", "Box 123",
- * "PO Drawer 5", sometimes after a street line ("12 Main St, PO Box 5"), usually followed by a
+ * "PO Drawer 5", "Lock Box 45", "Caller Service 1234", sometimes after a street line ("12 Main St, PO Box 5"), usually followed by a
  * real city, state and ZIP.
  */
 import { pickWeighted, type GeneratedDataset, type Part } from "../src/data/datasets.ts";
@@ -21,6 +21,12 @@ const BOX_TYPES = {
   "PO Drawer": 2,
   "P.O. Drawer": 1,
   Drawer: 1,
+  "Lock Box": 1.5,
+  Lockbox: 1,
+  "Caller Service": 1.5,
+  "Firm Caller": 0.5,
+  "PO Box No.": 1,
+  "P O Bx": 0.5,
 };
 
 export default {

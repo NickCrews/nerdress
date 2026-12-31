@@ -111,6 +111,46 @@ describe("refineRoad", () => {
     ]);
   });
 
+  it("labels a state name before a pre-type as part of it", () => {
+    assert.deepEqual(road("Illinois Route 31"), [
+      "StreetNamePreType",
+      "StreetNamePreType",
+      "StreetName",
+    ]);
+    assert.deepEqual(road("New Mexico Highway 5"), [
+      ...new Array(3).fill("StreetNamePreType"),
+      "StreetName",
+    ]);
+    assert.deepEqual(road("Illinois St"), ["StreetName", "StreetNamePostType"]);
+  });
+
+  it("labels a two-letter county road", () => {
+    for (const name of ["KK", "DB"]) {
+      assert.deepEqual(road(`County Road ${name}`), [
+        "StreetNamePreType",
+        "StreetNamePreType",
+        "StreetName",
+      ]);
+    }
+    assert.deepEqual(road("County Road Ln"), ["StreetName", "StreetName", "StreetNamePostType"]);
+  });
+
+  it("keeps No and # before a route number in the name", () => {
+    assert.deepEqual(road("State Highway No 33"), [
+      "StreetNamePreType",
+      "StreetNamePreType",
+      "StreetName",
+      "StreetName",
+    ]);
+    assert.deepEqual(road("Route # A"), ["StreetNamePreType", "StreetName", "StreetName"]);
+  });
+
+  it("labels a directional before a name spelled like a suffix", () => {
+    assert.deepEqual(road("N Wells"), ["StreetNamePreDirectional", "StreetName"]);
+    assert.deepEqual(road("N Str"), ["StreetName", "StreetNamePostType"]);
+    assert.deepEqual(road("E Ave"), ["StreetName", "StreetNamePostType"]);
+  });
+
   it("treats NE before a number as a directional, not Nebraska", () => {
     assert.deepEqual(road("NE 23"), ["StreetNamePreDirectional", "StreetName"]);
   });

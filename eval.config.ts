@@ -5,8 +5,8 @@ import type { Blend } from "./src/data/blend.ts";
  * of a blended split has the datasets in these proportions until one runs out. A dataset not
  * listed here gets weight 1. The libpostal and not-address weights are in proportion to how many
  * examples each has, so they all run out together; the synthetic address forms are each about
- * 0.5–2% of the blend, the Alaska voter-file addresses about 4% and the Alaska campaign finance
- * addresses about 1%.
+ * 0.5–2% of the blend, the Alaska voter-file addresses about 4%, the federal committee addresses
+ * about 3% and the Alaska campaign finance addresses about 1%.
  */
 export const DATASET_WEIGHTS: Record<string, number> = {
   openaddresses: 1,
@@ -21,10 +21,15 @@ export const DATASET_WEIGHTS: Record<string, number> = {
   "general-delivery": 0.012,
   milepost: 0.02,
   military: 0.012,
+  // Small, because the generators' guesses at these forms matter less than the real ones in `fec`.
+  intersection: 0.01,
+  "puerto-rico": 0.005,
   // Enough that the first 500,000 training examples (the full suite) use all of its train split.
   "ak-voterfile": 0.1,
   // Likewise: the full suite uses all of its train split.
   "ak-apoc": 0.025,
+  fec: 0.08,
+  usaddress: 0.008,
 };
 
 /**

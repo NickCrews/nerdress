@@ -31,6 +31,9 @@
  *   "SE Division St" as "S East Division St" ~4x as often as a literal "S West Temple St"
  *   occurs; `road:split-directional` counts both.
  * - A road of two directionals ("E North") is a pre-directional and a name.
+ * - A directional and one suffix-spelled word that isn't an everyday type ("N Wells", "S Lake")
+ *   is a pre-directional and a name; "N Street" and "North Rd" are a name and a type.
+ *   `road:directional-before-suffix-name` counts them.
  * - "Old" before a pre-typed road is StreetNamePreModifier ("Old Hwy 9"); elsewhere it's part
  *   of the name ("Old Mill Rd").
  * - A pre-type followed by a word rather than a number or letter is part of the name
@@ -137,9 +140,14 @@ const PRE_TYPE_QUALIFIERS: readonly (readonly string[])[] = [
   ...["county", "co", "cty", "c", "state", "st", "us", "private", "pvt", "twp", "township"].map(
     (w) => [w],
   ),
+  ["parish"],
+  // "Business Hwy 71", "Bus Loop 70"
+  ["business"],
+  ["bus"],
 ];
 const PRE_TYPE_CORES: ReadonlySet<string> = new Set([
   ...["road", "rd", "route", "rte", "rt", "highway", "hwy", "hywy", "interstate"],
+  ...["loop", "spur"],
 ]);
 /** Qualifiers after which "R" is a core word too ("C R 9", "CTY R 9"). */
 const COUNTY_QUALIFIERS: ReadonlySet<string> = new Set(["county", "co", "cty", "c"]);
@@ -175,6 +183,10 @@ const THOROUGHFARE_TYPES: ReadonlySet<string> = new Set([
   ...["boulevard", "ct", "court", "pl", "place", "pkwy", "parkway", "hwy", "highway", "cir"],
   ...["circle", "ter", "terrace", "way"],
 ]);
+
+/** True for a thoroughfare type or a truncation of one: "N Str" is North Street. */
+const isThoroughfare = (word: string): boolean =>
+  [...THOROUGHFARE_TYPES].some((s) => s === word || (s.length >= 4 && s.startsWith(word)));
 
 /** Roads that are data-entry placeholders, matched against the road's normalized words. */
 const PLACEHOLDER_ROAD =
@@ -226,6 +238,15 @@ export function norm(token: string): string {
   return token.toLowerCase().replace(/^[^\p{L}\p{N}#№]+|[^\p{L}\p{N}#№]+$/gu, "");
 }
 
+/** Wisconsin and Missouri letter their county and state roads: "County Road KK", "Route DB". */
+const isRoadLetters = (token: string): boolean => {
+  const t = norm(token);
+  return /^(([a-z])\2|[bcdfghjklmnpqrstvwxz]{2})$/.test(t) && !directional(t) && !isSuffix(t, []);
+};
+const LETTERED_ROADS: ReadonlySet<string> = new Set([
+  ...["road", "rd", "route", "rte", "rt", "highway", "hwy", "cth", "sth"],
+]);
+
 function isIdLike(token: string): boolean {
   return /^(\d+[a-z]?|[a-z]\d+[a-z]?|[a-z]|\d+-\d+)$/i.test(norm(token));
 }
@@ -267,6 +288,12 @@ function preTypeLength(t: readonly string[], start: number): number {
   }
   // "NE" is Nebraska's code but in a road it's the directional.
   const stateCode = STATE_CODES.has(first) && !directional(first) && endsToken(1);
+  // "Illinois Route 31", "New Mexico Highway 5"
+  for (const len of [1, 2]) {
+    if (!STATE_NAMES.has(t.slice(start, start + len).join(" "))) continue;
+    const rest = preTypeLength(t, start + len);
+    if (rest > 0) return rest + len;
+  }
   // State code before a pre-type: "VT Route 9", "LA HWY 9"
   if (stateCode && start + 1 < t.length && !STATE_CODES.has(t[start + 1]!)) {
     const rest = preTypeLength(t, start + 1);
@@ -298,7 +325,12 @@ function refinePreTypeRoad(tokens: readonly string[], t: readonly string[]): Lab
     }
     const name = end - (start + len);
     const nameTokens = tokens.slice(start + len, end);
-    if (name < 1 || name > 2 || !nameTokens.every(isIdLike)) continue;
+    // "State Highway No 33", "Route # A"
+    const numbered = name === 2 && /^(#|no|nbr)$/.test(norm(nameTokens[0]!));
+    const lettered =
+      name === 1 && LETTERED_ROADS.has(t[start + len - 1]!) && isRoadLetters(nameTokens[0]!);
+    const ids = numbered ? nameTokens.slice(1) : nameTokens;
+    if (name < 1 || name > 2 || !(lettered || ids.every(isIdLike))) continue;
     // "Sth" is Wisconsin's numbered state trunk highway, or libpostal's "South" ("Sth W Dr").
     if (len === 1 && directional(t[start]!) && !nameTokens.some((tok) => /\d/.test(tok))) continue;
     if (dirEnd === 1) labels[0] = "StreetNamePreDirectional";
@@ -334,6 +366,14 @@ export function refineRoad(tokens: readonly string[], notes: string[]): Label[] 
 
   if (n === 2 && directional(t[0]!) && directional(t[1]!)) {
     notes.push("road:directional-or-name");
+    const labels: Label[] = ["StreetNamePreDirectional", "StreetName"];
+    noteDirectional(labels);
+    return labels;
+  }
+
+  // "N Wells", "S Lake": Wells and Lake are USPS suffixes, but a street isn't named "N".
+  if (n === 2 && directional(t[0]!) && isSuffix(t[1]!, []) && !isThoroughfare(t[1]!)) {
+    notes.push("road:directional-before-suffix-name");
     const labels: Label[] = ["StreetNamePreDirectional", "StreetName"];
     noteDirectional(labels);
     return labels;

@@ -15,6 +15,7 @@ const ROUTES = {
   "Star Route": 6,
   "Star Rt": 2,
   "STAR ROUTE": 2,
+  SR: 2,
 };
 
 export default {
@@ -24,9 +25,13 @@ export default {
     const { rng } = ctx;
     const route = pickWeighted(rng, ROUTES);
     const line: Part[] = [[route, "USPSBoxGroupType"]];
-    if (!route.toLowerCase().startsWith("star") || rng() < 0.5) {
+    // "SR 12 Box 5" would read as a state route, so SR never gets a number.
+    const star = route.toLowerCase().startsWith("star");
+    if (route !== "SR" && (!star || rng() < 0.5)) {
       const id = String(rng() < 0.5 ? int(rng, 1, 9) : int(rng, 10, 99));
-      line.push(" ", [id, "USPSBoxGroupID"]);
+      // "HC-60": the hyphen goes with the number, as the tokenizer splits it.
+      if (route.startsWith("HC") && rng() < 0.08) line.push([`-${id}`, "USPSBoxGroupID"]);
+      else line.push(" ", [id, "USPSBoxGroupID"]);
     }
     line.push(routeSeparator(rng), ...routeBox(rng));
     return withLocality(ctx, line, 0.8, { state: ALASKA, preferState: 0.4 });

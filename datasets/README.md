@@ -20,7 +20,9 @@ Text in no span, such as separators, is unlabeled:
 ```
 
 `{"start", "end", "label"}` spans (character offsets, end exclusive) work too, and `id` is
-optional. The build checks every line and stops at the first bad one, naming it. Examples are
+optional. The build checks every line and stops at the first bad one, naming it. Bad
+includes labels no parser of tokens (`src/tokens.ts`) can output, such as two neighboring spans with
+the same label and no comma between them. Examples are
 used as written, without formatting noise, and split 90/5/5 into train, dev and test by a hash of
 the address. Tagged `labeled`.
 
@@ -52,16 +54,20 @@ export default {
 
 Forms of address that people put on forms and that libpostal's data barely has:
 
-| dataset            | example                                 |
-| ------------------ | --------------------------------------- |
-| `po-box`           | PO Box 123, P.O. Box, POB, Box, Drawer  |
-| `rural-route`      | RR 2 Box 123, Rural Route 2, RFD 3      |
-| `highway-contract` | HC 60 Box 4321, HCR 1 Box 45            |
-| `general-delivery` | General Delivery, Kenai, AK 99611       |
-| `milepost`         | Mile 14.5 Parks Hwy, MP 82 Sterling Hwy |
-| `military`         | PSC 1234, Box 5678, APO AE 09204        |
+| dataset            | example                                  |
+| ------------------ | ---------------------------------------- |
+| `po-box`           | PO Box 123, P.O. Box, POB, Box, Drawer   |
+| `rural-route`      | RR 2 Box 123, Rural Route 2, RFD 3       |
+| `highway-contract` | HC 60 Box 4321, HCR 1 Box 45             |
+| `general-delivery` | General Delivery, Kenai, AK 99611        |
+| `milepost`         | Mile 14.5 Parks Hwy, MP 82 Sterling Hwy  |
+| `military`         | PSC 1234, Box 5678, APO AE 09204         |
+| `intersection`     | 5th Ave & Pine St; Corner of Oak and Elm |
+| `puerto-rico`      | Urb Las Lomas, 150 Calle A, San Juan     |
 
-And two labeled datasets of real addresses, `ak-voterfile` and `ak-apoc` (below).
+And four labeled datasets of real addresses, `ak-voterfile`, `ak-apoc`, `fec` and `usaddress`
+(below). Prefer real text to a new generator: a generator's mix of forms is a guess, and its test
+split only measures how well a parser learned that guess.
 
 ## `ak-voterfile.jsonl`: Alaska voter-file addresses
 
@@ -142,6 +148,52 @@ Labeling conventions beyond `ak-voterfile`'s:
 - `Northern Lights`, Anchorage's Northern Lights Blvd written without its type, is the name.
 - A road that ends in a word that is also a USPS type but usually part of a name, with no other
   type (`Crooked Tree`, `Wood Hall`, `Lake Otis`), is all StreetName.
+
+## `fec.jsonl`: federal committee addresses
+
+Real addresses from the Federal Election Commission's committee master files, 1981-82 to 2025-26:
+the name, two street lines, city, state and ZIP that each political committee registered with. They
+cover every state and are mostly offices: suites, floors, mail codes, named buildings, house numbers
+in words (`ONE PPG PLACE`), unhyphenated nine-digit ZIPs, rural routes and intersections.
+
+- Rows whose street lines and city differ only in digits or case are one shape, and the first is
+  kept.
+- About half have the committee's name in front as Recipient, and a quarter have line breaks between
+  fields instead of commas. A candidate's committee is often at the candidate's home, so those never
+  have the name. Treasurers' names are left out.
+- 1% of the other committees' names are also added alone, as NotAddress.
+- Street lines are labeled by `scripts/fec/rules.ts`, which builds on `ak-apoc`'s rules, or by
+  `scripts/fec/hand.jsonl` (about 290 lines labeled by an LLM: the most frequent of what the rules
+  don't cover, and the intersections and Puerto Rico lines). The other lines, about 7%, are left out.
+- Hand-labeled lines, rural routes, intersections and Puerto Rico are all kept, and a hash picks from
+  the rest up to 15,000. Nothing is picked by whether a parser gets it wrong, so the `source=fec` slice
+  is close to an error rate on this kind of address.
+
+To rebuild, put the `cm.txt` of each `https://www.fec.gov/files/bulk-downloads/<year>/cm<yy>.zip` in
+one directory as `cm<yy>.txt`, then:
+
+```sh
+node scripts/fec/build.ts --committees <directory>
+```
+
+Labeling conventions beyond the above: a number before a named building with no designator is its suite
+(`3400 CHASE TOWER` → OccupancyIdentifier, LandmarkName); `ONE LIBERTY PLAZA` is a house number and
+street, unless another numbered street follows; a department (`LEGAL DEPARTMENT`) is Recipient.
+
+## `usaddress.jsonl`: usaddress's training data
+
+The strings [usaddress](https://github.com/datamade/usaddress) was trained on, labeled by hand by its
+contributors, from the 0.5.16 source release (`labeled.xml`, `us50_messiest_manual_label.xml` and
+`multi_word_state_addresses.xml`). `scripts/usaddress/build.ts` maps its labels to this repo's, splits
+streets with the same rules as the libpostal data, and moves the words it labels differently or
+inconsistently (floors, `#`, box and route words, directions after a street). 48 lines were relabeled
+and 9 dropped as unreadable or wrong, in `scripts/usaddress/hand.jsonl`. Lines that differ only in
+digits or case count as one. The usaddress reference parser has seen these strings, so its score on
+them is optimistic.
+
+```sh
+node scripts/usaddress/build.ts --training usaddress-0.5.16/training
+```
 
 ## Training on another blend
 

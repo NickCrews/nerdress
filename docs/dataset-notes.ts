@@ -53,7 +53,7 @@ export const DATASET_GROUPS: DatasetGroup[] = [
     weaknesses: [
       "The spellings and how often each appears are guesses written into the generator, not measured from real data.",
       "Numbers are random, so every example looks plausible but none is a real address.",
-      "Dev and test are generated the same way as train, so scores on them measure fit to the templates. ak-voterfile and ak-apoc are the check against real text.",
+      "Dev and test are generated the same way as train, so scores on them measure fit to the templates. The real addresses below are the check.",
     ],
     datasets: [
       "po-box",
@@ -62,19 +62,21 @@ export const DATASET_GROUPS: DatasetGroup[] = [
       "general-delivery",
       "milepost",
       "military",
+      "intersection",
+      "puerto-rico",
     ],
   },
   {
-    title: "Real addresses from Alaska",
+    title: "Real addresses as people wrote them",
     id: "labeled",
     intro:
-      "Hand-curated datasets of real addresses as people and clerks wrote them, labeled to the " +
+      "Datasets of real addresses as people and clerks wrote them, labeled to the " +
       "conventions in datasets/README.md. Examples are used as written, without formatting noise.",
     weaknesses: [
-      "Labeled by rules and by an LLM, not checked line by line by a person, so expect some wrong labels.",
-      "Chosen for unusual shapes, one example per shape, so how often a shape appears says nothing about how often it occurs in the source.",
+      "Labeled by rules and by an LLM (usaddress by its own annotators), not checked line by line for this repo, so expect some wrong labels.",
+      "Mostly one example per shape, so how often a shape appears says nothing about how often it occurs in the source.",
     ],
-    datasets: ["ak-voterfile", "ak-apoc"],
+    datasets: ["ak-voterfile", "ak-apoc", "fec", "usaddress"],
   },
 ];
 
@@ -173,5 +175,33 @@ export const DATASET_NOTES: Record<string, DatasetNotes> = {
       "Shapes neither the rules nor the hand-labeled lines cover (about 12%) are left out.",
       "Each row is rendered one way (address, city, state zip, with the state's full name), not as the separate boxes it was typed into.",
     ],
+  },
+  fec: {
+    what: "Addresses of political committees registered with the Federal Election Commission, 1981 to 2026, from every state, about half with the committee's name in front.",
+    why: "Real business mail: organization names, suites, floors, mail codes, named buildings, house numbers in words (One Main Plaza), nine-digit ZIPs with no hyphen, rural routes, intersections and lines split by line breaks.",
+    weaknesses: [
+      "Offices and PO boxes are much more common than homes, and most text is uppercase.",
+      "Lines neither the rules nor the hand labels cover (about 7%) are left out, so the strangest ones are missing.",
+      "The fields are joined with commas or line breaks by the build, not by the filer.",
+      "Rare forms are kept in full and the rest sampled, so shares of forms are not the source's.",
+    ],
+  },
+  usaddress: {
+    what: "The hand-labeled training strings of the usaddress parser, relabeled to this repo's conventions.",
+    why: "Labeled by other people from other sources, so it doesn't share this repo's assumptions: intersections, landmarks, building names, bare units and names in front of addresses.",
+    weaknesses: [
+      "Small: dev and test have about 70 examples each.",
+      "The usaddress reference parser was trained on these strings, so its score on this slice is optimistic.",
+    ],
+  },
+  intersection: {
+    what: "Two streets in place of a house number: 5th Ave & Pine St, 3rd and Main, Corner of Oak and Elm.",
+    why: "The real datasets have only about 150 of them.",
+    weaknesses: ["The two streets are random, so they rarely cross in real life."],
+  },
+  "puerto-rico": {
+    what: "Puerto Rico addresses: Urb Las Lomas, 150 Calle A, San Juan, PR 00926.",
+    why: "They name the urbanización or condominium and put the street type first. The real datasets have only about 100.",
+    weaknesses: ["Neighborhood and street names come from short fixed lists."],
   },
 };

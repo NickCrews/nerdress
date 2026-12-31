@@ -163,14 +163,16 @@ in `data/manifest.json`. A training or eval set is a blend: the datasets interle
 when the split is loaded (`src/data/blend.ts`), so every prefix of a blended split has the same
 mix. Default weights are `DATASET_WEIGHTS` in `eval.config.ts`.
 
-| dataset                                     | tag           | what                                                       |
-| ------------------------------------------- | ------------- | ---------------------------------------------------------- |
-| `openaddresses`, `osm`, `ways`, `places`    | `libpostal`   | libpostal's US training lines, relabeled (`src/data/`)     |
-| `junk`, `embedded`                          | `not-address` | text that is not an address, alone or around one           |
-| `po-box`, `rural-route`, `highway-contract` | `synthetic`   | PO Box 12; RR 2 Box 123; HC 60 Box 4321                    |
-| `general-delivery`, `milepost`, `military`  | `synthetic`   | General Delivery; Mile 14.5 Parks Hwy; PSC 3 Box 12 APO AE |
-| `datasets/<name>.jsonl`                     | `labeled`     | your own hand-labeled examples                             |
-| `datasets/<name>.ts`                        | `synthetic`   | your own generator                                         |
+| dataset                                       | tag           | what                                                       |
+| --------------------------------------------- | ------------- | ---------------------------------------------------------- |
+| `openaddresses`, `osm`, `ways`, `places`      | `libpostal`   | libpostal's US training lines, relabeled (`src/data/`)     |
+| `junk`, `embedded`                            | `not-address` | text that is not an address, alone or around one           |
+| `po-box`, `rural-route`, `highway-contract`   | `synthetic`   | PO Box 12; RR 2 Box 123; HC 60 Box 4321                    |
+| `general-delivery`, `milepost`, `military`    | `synthetic`   | General Delivery; Mile 14.5 Parks Hwy; PSC 3 Box 12 APO AE |
+| `intersection`, `puerto-rico`                 | `synthetic`   | 5th Ave & Pine St; Urb Las Lomas, 150 Calle A              |
+| `ak-voterfile`, `ak-apoc`, `fec`, `usaddress` | `labeled`     | real addresses (`datasets/README.md`)                      |
+| `datasets/<name>.jsonl`                       | `labeled`     | your own hand-labeled examples                             |
+| `datasets/<name>.ts`                          | `synthetic`   | your own generator                                         |
 
 The synthetic datasets cover physical and mailing address forms that libpostal's data barely has:
 PO boxes, rural and highway contract routes (`USPSBoxGroupType`, `USPSBoxGroupID`), general

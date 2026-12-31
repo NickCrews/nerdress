@@ -48,3 +48,20 @@ export function withLocality(
   const state = opts.state && ctx.rng() < (opts.preferState ?? 1) ? opts.state : undefined;
   return [...line, ...ctx.locality(state ? { state } : undefined)];
 }
+
+function only(parts: readonly Part[], keep: (label: string) => boolean): Part[] {
+  const kept = parts.filter((p) => typeof p !== "string" && keep(p[1]));
+  return kept.flatMap((p, i) => (i ? [" ", p] : [p]));
+}
+
+export const streetName = (ctx: GenerateContext) =>
+  only(ctx.street(), (l) => l.startsWith("StreetName"));
+
+/** Split at commas but not line breaks, because that's all a token-level parser can output. */
+export function recipient(lines: readonly string[], sep: string): Part[] {
+  return lines
+    .join(sep)
+    .split(/([,;]\s*)/)
+    .filter(Boolean)
+    .map((s, i) => (i % 2 ? s : [s, "Recipient"]));
+}
