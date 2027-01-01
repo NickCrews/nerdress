@@ -12,4 +12,3 @@
 {"id":"places:12","text":"Wade Hampton, South Carolina","spans":[{"start":0,"end":12,"label":"PlaceName"},{"start":14,"end":28,"label":"StateName"}],"source":"places","notes":["dropped:suburb","dropped:state_district"]}
 {"id":"places:13","text":"Kent Gardens, VA","spans":[{"start":0,"end":12,"label":"PlaceName"},{"start":14,"end":16,"label":"StateName"}],"source":"places","notes":["dropped:state_district"]}
 {"id":"places:14","text":"highland-prk, ga","spans":[{"start":0,"end":12,"label":"PlaceName"},{"start":14,"end":16,"label":"StateName"}],"source":"places","noise":["lowercase"]}
-{"id":"places:15","text":"Dudley, MA","spans":[{"start":0,"end":6,"label":"PlaceName"},{"start":8,"end":10,"label":"StateName"}],"source":"places"}

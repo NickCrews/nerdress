@@ -1,14 +1,14 @@
 {
   "datasets": {
     "openaddresses": {
-      "train": 167,
+      "train": 164,
       "dev": 44,
       "test": 44
     },
     "osm": {
-      "train": 127,
-      "dev": 34,
-      "test": 34
+      "train": 125,
+      "dev": 33,
+      "test": 33
     },
     "ways": {
       "train": 28,
@@ -16,9 +16,9 @@
       "test": 7
     },
     "places": {
-      "train": 15,
-      "dev": 4,
-      "test": 4
+      "train": 14,
+      "dev": 3,
+      "test": 3
     },
     "junk": {
       "train": 4,
@@ -41,12 +41,12 @@
       "test": 4
     },
     "fec": {
-      "train": 13,
-      "dev": 3,
-      "test": 3
+      "train": 21,
+      "dev": 5,
+      "test": 5
     },
     "general-delivery": {
-      "train": 2,
+      "train": 1,
       "dev": 0,
       "test": 0
     },
@@ -66,7 +66,7 @@
       "test": 0
     },
     "military": {
-      "train": 2,
+      "train": 1,
       "dev": 0,
       "test": 0
     },

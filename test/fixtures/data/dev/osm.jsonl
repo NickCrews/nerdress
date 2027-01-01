@@ -31,4 +31,3 @@
 {"id":"osm:970","text":"Fulkerson, VA","spans":[{"start":0,"end":9,"label":"PlaceName"},{"start":11,"end":13,"label":"StateName"}],"source":"osm"}
 {"id":"osm:1007","text":"1534 Ppolar Level Road Floor 2","spans":[{"start":0,"end":4,"label":"AddressNumber"},{"start":5,"end":17,"label":"StreetName"},{"start":18,"end":22,"label":"StreetNamePostType"},{"start":23,"end":28,"label":"OccupancyType"},{"start":29,"end":30,"label":"OccupancyIdentifier"}],"source":"osm","noise":["typo"]}
 {"id":"osm:1047","text":"SCHOOL IN LWR, N. J.","spans":[{"start":0,"end":9,"label":"NotAddress"},{"start":10,"end":13,"label":"PlaceName"},{"start":15,"end":20,"label":"StateName"}],"source":"osm","noise":["uppercase"]}
-{"id":"osm:1048","text":"P.O. Box Num B N. Y","spans":[{"start":0,"end":12,"label":"USPSBoxType"},{"start":13,"end":14,"label":"USPSBoxID"},{"start":15,"end":19,"label":"StateName"}],"source":"osm","notes":["dropped:suburb","dropped:city_district"]}
