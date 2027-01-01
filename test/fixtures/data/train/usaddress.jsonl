@@ -1,0 +1,1 @@
+{"id":"usaddress:1","text":"8128 S. DR MARTIN LUTHER KING JR Drive","spans":[{"start":0,"end":4,"label":"AddressNumber"},{"start":5,"end":7,"label":"StreetNamePreDirectional"},{"start":8,"end":32,"label":"StreetName"},{"start":33,"end":38,"label":"StreetNamePostType"}],"source":"usaddress"}

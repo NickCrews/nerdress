@@ -1,0 +1,800 @@
+{
+  "runId": "2026-12-31T23-57-54__crf__full-test",
+  "timestamp": "2026-12-31T23:57:54.565Z",
+  "impl": "crf",
+  "suite": "full",
+  "config": {
+    "split": "test",
+    "trainExamples": 500000,
+    "evalExamples": 20000,
+    "seed": 1,
+    "latency": {
+      "warmupPasses": 3,
+      "calls": 300000
+    },
+    "throughput": {
+      "seconds": 3,
+      "repeats": 5,
+      "threads": [
+        1,
+        4
+      ]
+    },
+    "determinism": true,
+    "learningCurve": [
+      5000,
+      50000
+    ]
+  },
+  "git": {
+    "sha": "c97f7e42aae29a625270e12d2c41059f49a1d3d4",
+    "dirty": false
+  },
+  "implHash": "e5c623f86b340ea9",
+  "data": {
+    "trainHash": "af8923065e714355",
+    "evalHash": "7550f19b04fcf473",
+    "trainWeights": {
+      "openaddresses": 1,
+      "osm": 0.76,
+      "ways": 0.17,
+      "places": 0.09,
+      "junk": 0.027,
+      "embedded": 0.039,
+      "ak-apoc": 0.025,
+      "ak-voterfile": 0.1,
+      "fec": 0.08,
+      "general-delivery": 0.012,
+      "highway-contract": 0.015,
+      "intersection": 0.01,
+      "milepost": 0.02,
+      "military": 0.012,
+      "po-box": 0.04,
+      "puerto-rico": 0.005,
+      "rural-route": 0.02,
+      "usaddress": 0.008
+    }
+  },
+  "machine": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.60GHz",
+    "cores": 4,
+    "memoryGB": 16,
+    "os": "linux 6.18.44-fc-v5796",
+    "node": "v22.24.0",
+    "load": 1.03
+  },
+  "metrics": {
+    "training": {
+      "measured": {
+        "at": "2026-12-31T23:39:51.967Z",
+        "git": {
+          "sha": "8ad374b9e23315700d97b061c1f7a6e381cb6794",
+          "dirty": false
+        },
+        "machine": {
+          "cpu": "Intel(R) Xeon(R) Processor @ 2.60GHz",
+          "cores": 4,
+          "memoryGB": 16,
+          "os": "linux 6.18.44-fc-v5796",
+          "node": "v22.24.0",
+          "load": 1
+        }
+      },
+      "seconds": 478.8522852119999,
+      "examplesPerSec": 1044.1633368808868,
+      "tokensPerSec": 6298.261683485062,
+      "peakRssMB": 860.515625,
+      "peakRssOverBaselineMB": 223.40234375,
+      "baselineRssMB": 607.953125,
+      "peakHeapOverBaselineMB": 220.10651779174805,
+      "modelBytes": 373728,
+      "info": {
+        "trainer": "crf",
+        "trainedFeatures": 191188,
+        "features": 25857,
+        "weights": 80573
+      },
+      "cached": true
+    },
+    "code": {
+      "bytes": 52558,
+      "lines": 1489,
+      "files": 10
+    },
+    "accuracy": {
+      "examples": 20000,
+      "exactMatch": 0.9871,
+      "tokenAccuracy": 0.9961165684884931,
+      "spanF1": 0.995859223277461,
+      "tokens": 122057,
+      "span": {
+        "precision": 0.9954976326261873,
+        "recall": 0.9962210767024534,
+        "f1": 0.995859223277461
+      },
+      "coarse": {
+        "exactMatch": 0.9898,
+        "tokenAccuracy": 0.9969030862629755,
+        "spanF1": 0.9959774228900473
+      },
+      "perLabel": {
+        "Recipient": {
+          "precision": 0.9676258992805755,
+          "recall": 0.9572953736654805,
+          "f1": 0.9624329159212881,
+          "gold": 281,
+          "predicted": 278
+        },
+        "AddressNumberPrefix": {
+          "precision": 0.9902439024390244,
+          "recall": 0.9902439024390244,
+          "f1": 0.9902439024390244,
+          "gold": 205,
+          "predicted": 205
+        },
+        "AddressNumber": {
+          "precision": 0.9972397476340694,
+          "recall": 0.9977118510336122,
+          "f1": 0.9974757434724304,
+          "gold": 12674,
+          "predicted": 12680
+        },
+        "AddressNumberSuffix": {
+          "precision": 0.9245283018867925,
+          "recall": 0.9074074074074074,
+          "f1": 0.9158878504672898,
+          "gold": 54,
+          "predicted": 53
+        },
+        "StreetNamePreModifier": {
+          "precision": 1,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "gold": 4,
+          "predicted": 3
+        },
+        "StreetNamePreDirectional": {
+          "precision": 0.9971114962449451,
+          "recall": 0.9982648930017352,
+          "f1": 0.9976878612716763,
+          "gold": 3458,
+          "predicted": 3462
+        },
+        "StreetNamePreType": {
+          "precision": 0.9753363228699552,
+          "recall": 0.9908883826879271,
+          "f1": 0.983050847457627,
+          "gold": 439,
+          "predicted": 446
+        },
+        "StreetName": {
+          "precision": 0.9901369151904483,
+          "recall": 0.9910372150418912,
+          "f1": 0.9905868605556998,
+          "gold": 15397,
+          "predicted": 15411
+        },
+        "StreetNamePostType": {
+          "precision": 0.9961045399815851,
+          "recall": 0.9978006385242993,
+          "f1": 0.9969518678670163,
+          "gold": 14095,
+          "predicted": 14119
+        },
+        "StreetNamePostDirectional": {
+          "precision": 0.9819819819819819,
+          "recall": 0.9869215291750503,
+          "f1": 0.9844455594581033,
+          "gold": 994,
+          "predicted": 999
+        },
+        "OccupancyType": {
+          "precision": 0.9957067371202114,
+          "recall": 0.9970238095238095,
+          "f1": 0.9963648380700595,
+          "gold": 3024,
+          "predicted": 3028
+        },
+        "OccupancyIdentifier": {
+          "precision": 0.9930218446601942,
+          "recall": 0.9939265107804434,
+          "f1": 0.9934739717711337,
+          "gold": 3293,
+          "predicted": 3296
+        },
+        "LandmarkName": {
+          "precision": 0.8,
+          "recall": 0.8461538461538461,
+          "f1": 0.8224299065420562,
+          "gold": 104,
+          "predicted": 110
+        },
+        "USPSBoxGroupType": {
+          "precision": 0.9975369458128078,
+          "recall": 0.9975369458128078,
+          "f1": 0.9975369458128078,
+          "gold": 406,
+          "predicted": 406
+        },
+        "USPSBoxGroupID": {
+          "precision": 0.9974937343358395,
+          "recall": 0.9974937343358395,
+          "f1": 0.9974937343358395,
+          "gold": 399,
+          "predicted": 399
+        },
+        "USPSBoxType": {
+          "precision": 0.9992354740061162,
+          "recall": 1,
+          "f1": 0.9996175908221797,
+          "gold": 1307,
+          "predicted": 1308
+        },
+        "USPSBoxID": {
+          "precision": 0.9991728701406121,
+          "recall": 1,
+          "f1": 0.9995862639635912,
+          "gold": 1208,
+          "predicted": 1209
+        },
+        "PlaceName": {
+          "precision": 0.9956868148325645,
+          "recall": 0.9959851390220518,
+          "f1": 0.9958359545849435,
+          "gold": 16688,
+          "predicted": 16693
+        },
+        "StateName": {
+          "precision": 0.9989488653929388,
+          "recall": 0.999443241571296,
+          "f1": 0.9991959923310038,
+          "gold": 16165,
+          "predicted": 16173
+        },
+        "ZipCode": {
+          "precision": 0.9998064640990904,
+          "recall": 0.9996130030959752,
+          "f1": 0.9997097242380262,
+          "gold": 10336,
+          "predicted": 10334
+        },
+        "CountryName": {
+          "precision": 1,
+          "recall": 0.999247554552295,
+          "f1": 0.9996236356793377,
+          "gold": 1329,
+          "predicted": 1328
+        },
+        "NotAddress": {
+          "precision": 0.988050784167289,
+          "recall": 0.984375,
+          "f1": 0.9862094670145359,
+          "gold": 1344,
+          "predicted": 1339
+        }
+      },
+      "confusions": [
+        {
+          "gold": "StreetName",
+          "predicted": "StreetNamePostType",
+          "count": 31
+        },
+        {
+          "gold": "PlaceName",
+          "predicted": "StreetName",
+          "count": 30
+        },
+        {
+          "gold": "StreetName",
+          "predicted": "LandmarkName",
+          "count": 29
+        },
+        {
+          "gold": "StreetName",
+          "predicted": "AddressNumber",
+          "count": 21
+        },
+        {
+          "gold": "StreetName",
+          "predicted": "PlaceName",
+          "count": 18
+        },
+        {
+          "gold": "LandmarkName",
+          "predicted": "StreetName",
+          "count": 17
+        },
+        {
+          "gold": "PlaceName",
+          "predicted": "StateName",
+          "count": 16
+        },
+        {
+          "gold": "PlaceName",
+          "predicted": "StreetNamePostDirectional",
+          "count": 15
+        },
+        {
+          "gold": "StreetName",
+          "predicted": "StreetNamePreType",
+          "count": 14
+        },
+        {
+          "gold": "StreetNamePostType",
+          "predicted": "StreetName",
+          "count": 14
+        },
+        {
+          "gold": "NotAddress",
+          "predicted": "StreetName",
+          "count": 14
+        },
+        {
+          "gold": "Recipient",
+          "predicted": "LandmarkName",
+          "count": 13
+        },
+        {
+          "gold": "StreetName",
+          "predicted": "NotAddress",
+          "count": 11
+        },
+        {
+          "gold": "LandmarkName",
+          "predicted": "StreetNamePostType",
+          "count": 9
+        },
+        {
+          "gold": "NotAddress",
+          "predicted": "AddressNumber",
+          "count": 8
+        },
+        {
+          "gold": "StreetName",
+          "predicted": "AddressNumberSuffix",
+          "count": 8
+        },
+        {
+          "gold": "AddressNumber",
+          "predicted": "OccupancyIdentifier",
+          "count": 7
+        },
+        {
+          "gold": "StreetNamePostDirectional",
+          "predicted": "PlaceName",
+          "count": 7
+        },
+        {
+          "gold": "PlaceName",
+          "predicted": "StreetNamePostType",
+          "count": 7
+        },
+        {
+          "gold": "NotAddress",
+          "predicted": "StreetNamePostType",
+          "count": 7
+        }
+      ],
+      "slices": {
+        "source=openaddresses": {
+          "examples": 8223,
+          "exactMatch": 0.9905144107989785,
+          "tokenAccuracy": 0.9971773624468235,
+          "spanF1": 0.9969072994630888
+        },
+        "source=osm": {
+          "examples": 6250,
+          "exactMatch": 0.99424,
+          "tokenAccuracy": 0.9985650891504796,
+          "spanF1": 0.9982808384461302
+        },
+        "source=ways": {
+          "examples": 1398,
+          "exactMatch": 0.9828326180257511,
+          "tokenAccuracy": 0.9946387883661707,
+          "spanF1": 0.9928273561301084
+        },
+        "source=places": {
+          "examples": 740,
+          "exactMatch": 0.9837837837837838,
+          "tokenAccuracy": 0.990177736202058,
+          "spanF1": 0.9891443167305236
+        },
+        "source=ak-apoc": {
+          "examples": 205,
+          "exactMatch": 0.9024390243902439,
+          "tokenAccuracy": 0.9819763828464885,
+          "spanF1": 0.9809622706818969
+        },
+        "source=ak-voterfile": {
+          "examples": 822,
+          "exactMatch": 0.9464720194647201,
+          "tokenAccuracy": 0.9844692400482509,
+          "spanF1": 0.9867050554661699
+        },
+        "source=fec": {
+          "examples": 657,
+          "exactMatch": 0.9756468797564688,
+          "tokenAccuracy": 0.995083912527547,
+          "spanF1": 0.9940649616920254
+        },
+        "source=general-delivery": {
+          "examples": 98,
+          "exactMatch": 1,
+          "tokenAccuracy": 1,
+          "spanF1": 1
+        },
+        "source=highway-contract": {
+          "examples": 123,
+          "exactMatch": 1,
+          "tokenAccuracy": 1,
+          "spanF1": 1
+        },
+        "source=intersection": {
+          "examples": 82,
+          "exactMatch": 0.9024390243902439,
+          "tokenAccuracy": 0.979253112033195,
+          "spanF1": 0.972972972972973
+        },
+        "source=milepost": {
+          "examples": 164,
+          "exactMatch": 1,
+          "tokenAccuracy": 1,
+          "spanF1": 1
+        },
+        "source=military": {
+          "examples": 98,
+          "exactMatch": 1,
+          "tokenAccuracy": 1,
+          "spanF1": 1
+        },
+        "source=po-box": {
+          "examples": 328,
+          "exactMatch": 0.9969512195121951,
+          "tokenAccuracy": 0.9984455958549223,
+          "spanF1": 0.9986254295532646
+        },
+        "source=puerto-rico": {
+          "examples": 41,
+          "exactMatch": 1,
+          "tokenAccuracy": 1,
+          "spanF1": 1
+        },
+        "source=rural-route": {
+          "examples": 164,
+          "exactMatch": 0.9939024390243902,
+          "tokenAccuracy": 0.9972067039106145,
+          "spanF1": 0.9984639016897082
+        },
+        "source=usaddress": {
+          "examples": 65,
+          "exactMatch": 0.8615384615384616,
+          "tokenAccuracy": 0.9502262443438914,
+          "spanF1": 0.9585635359116021
+        },
+        "street-address": {
+          "examples": 12652,
+          "exactMatch": 0.9891716724628518,
+          "tokenAccuracy": 0.9972880732679866,
+          "spanF1": 0.997004948061736
+        },
+        "no-street": {
+          "examples": 3761,
+          "exactMatch": 0.9883009837809094,
+          "tokenAccuracy": 0.9936668327047605,
+          "spanF1": 0.9931062449310624
+        },
+        "unit": {
+          "examples": 2986,
+          "exactMatch": 0.985264567983925,
+          "tokenAccuracy": 0.9969477454012697,
+          "spanF1": 0.9965524422129155
+        },
+        "po-box": {
+          "examples": 1204,
+          "exactMatch": 0.9925249169435216,
+          "tokenAccuracy": 0.9971058115304469,
+          "spanF1": 0.9981484119071358
+        },
+        "box-route": {
+          "examples": 406,
+          "exactMatch": 0.9975369458128078,
+          "tokenAccuracy": 0.9989165763813651,
+          "spanF1": 0.9994097973637616
+        },
+        "general-delivery": {
+          "examples": 99,
+          "exactMatch": 1,
+          "tokenAccuracy": 1,
+          "spanF1": 1
+        },
+        "milepost": {
+          "examples": 205,
+          "exactMatch": 0.9902439024390244,
+          "tokenAccuracy": 0.9957716701902748,
+          "spanF1": 0.9967767929089444
+        },
+        "pre-type": {
+          "examples": 439,
+          "exactMatch": 0.9863325740318907,
+          "tokenAccuracy": 0.9968954812004139,
+          "spanF1": 0.9954695222405272
+        },
+        "post-directional": {
+          "examples": 993,
+          "exactMatch": 0.9828801611278952,
+          "tokenAccuracy": 0.9965758115326667,
+          "spanF1": 0.9958307597282272
+        },
+        "not-address": {
+          "examples": 1244,
+          "exactMatch": 0.9823151125401929,
+          "tokenAccuracy": 0.9927961579509071,
+          "spanF1": 0.99203187250996
+        },
+        "junk-only": {
+          "examples": 260,
+          "exactMatch": 0.9923076923076923,
+          "tokenAccuracy": 0.9914893617021276,
+          "spanF1": 0.985663082437276
+        },
+        "embedded": {
+          "examples": 320,
+          "exactMatch": 0.975,
+          "tokenAccuracy": 0.9950477538026176,
+          "spanF1": 0.9942341438957133
+        },
+        "no-commas": {
+          "examples": 2791,
+          "exactMatch": 0.9835184521676819,
+          "tokenAccuracy": 0.9921184825913736,
+          "spanF1": 0.9926075949367088
+        },
+        "all-caps": {
+          "examples": 5381,
+          "exactMatch": 0.9810444155361457,
+          "tokenAccuracy": 0.9939215798185035,
+          "spanF1": 0.9941465164435604
+        },
+        "tokens<=3": {
+          "examples": 3021,
+          "exactMatch": 0.9930486593843099,
+          "tokenAccuracy": 0.9960218796618597,
+          "spanF1": 0.9960120338627301
+        },
+        "tokens>=10": {
+          "examples": 1331,
+          "exactMatch": 0.9646882043576258,
+          "tokenAccuracy": 0.9931620527119431,
+          "spanF1": 0.9926724733858702
+        },
+        "gold=clean": {
+          "examples": 17937,
+          "exactMatch": 0.9880693538495846,
+          "tokenAccuracy": 0.9962518393751215,
+          "spanF1": 0.9961022276889435
+        },
+        "gold=heuristic": {
+          "examples": 2063,
+          "exactMatch": 0.9786718371303926,
+          "tokenAccuracy": 0.9950728363324765,
+          "spanF1": 0.9939723236267934
+        },
+        "noise=none": {
+          "examples": 14766,
+          "exactMatch": 0.9868617093322498,
+          "tokenAccuracy": 0.9959320144887155,
+          "spanF1": 0.9956996097794059
+        },
+        "noise=unit-first": {
+          "examples": 283,
+          "exactMatch": 0.9893992932862191,
+          "tokenAccuracy": 0.9972401103955841,
+          "spanF1": 0.9969104016477858
+        },
+        "noise=unit-joined": {
+          "examples": 352,
+          "exactMatch": 1,
+          "tokenAccuracy": 1,
+          "spanF1": 1
+        },
+        "noise=box-joined": {
+          "examples": 115,
+          "exactMatch": 1,
+          "tokenAccuracy": 1,
+          "spanF1": 1
+        },
+        "noise=drop-zip": {
+          "examples": 349,
+          "exactMatch": 0.994269340974212,
+          "tokenAccuracy": 0.9990286546867412,
+          "spanF1": 0.998300283286119
+        },
+        "noise=drop-state": {
+          "examples": 452,
+          "exactMatch": 0.9734513274336283,
+          "tokenAccuracy": 0.9912929908576404,
+          "spanF1": 0.9906019812039624
+        },
+        "noise=zip-before-state": {
+          "examples": 240,
+          "exactMatch": 0.9958333333333333,
+          "tokenAccuracy": 0.9993777224642191,
+          "spanF1": 0.9989274222381123
+        },
+        "noise=state-zip-joined": {
+          "examples": 156,
+          "exactMatch": 1,
+          "tokenAccuracy": 1,
+          "spanF1": 1
+        },
+        "noise=newline": {
+          "examples": 593,
+          "exactMatch": 0.9881956155143339,
+          "tokenAccuracy": 0.9974974974974975,
+          "spanF1": 0.9966574625781137
+        },
+        "noise=extra-punct": {
+          "examples": 416,
+          "exactMatch": 0.9975961538461539,
+          "tokenAccuracy": 0.9992679355783309,
+          "spanF1": 0.9995838535164377
+        },
+        "noise=dot-joined": {
+          "examples": 131,
+          "exactMatch": 0.9923664122137404,
+          "tokenAccuracy": 0.9988331388564761,
+          "spanF1": 0.9974619289340102
+        },
+        "noise=comma-joined": {
+          "examples": 507,
+          "exactMatch": 0.9940828402366864,
+          "tokenAccuracy": 0.9990303813833226,
+          "spanF1": 0.9982840800762631
+        },
+        "noise=typo": {
+          "examples": 1343,
+          "exactMatch": 0.9821295606850335,
+          "tokenAccuracy": 0.9941639177873636,
+          "spanF1": 0.9943891673524351
+        },
+        "noise=lowercase": {
+          "examples": 704,
+          "exactMatch": 0.984375,
+          "tokenAccuracy": 0.9953190440995319,
+          "spanF1": 0.9950092685013546
+        },
+        "noise=uppercase": {
+          "examples": 432,
+          "exactMatch": 0.9814814814814815,
+          "tokenAccuracy": 0.9951787866613098,
+          "spanF1": 0.9936245572609209
+        }
+      },
+      "invalidPredictions": 0,
+      "abstention": {
+        "junkExamples": 260,
+        "junkAbstained": 0.9923076923076923,
+        "addressExamples": 19740,
+        "addressAbstained": 0.00030395136778115504
+      },
+      "riskCoverage": {
+        "exactAtCoverage": [
+          {
+            "coverage": 1,
+            "exactMatch": 0.9871
+          },
+          {
+            "coverage": 0.9,
+            "exactMatch": 0.9993888888888889
+          },
+          {
+            "coverage": 0.8,
+            "exactMatch": 0.9996875
+          },
+          {
+            "coverage": 0.5,
+            "exactMatch": 0.9999
+          }
+        ],
+        "aurc": 0.00042208832675601633,
+        "atTarget": {
+          "target": 0.99,
+          "threshold": 0.5185709118326371,
+          "coverage": 0.99515
+        }
+      },
+      "parseErrors": 0
+    },
+    "memory": {
+      "modelBytes": 373728,
+      "modelGzipBytes": 267471,
+      "loadMs": 6.1469199997372925,
+      "firstParseMs": 1.6351020000874996,
+      "modelHeapMB": 0.10680389404296875,
+      "modelRssMB": 0.48828125,
+      "peakRssMB": 150.1171875,
+      "peakRssOverBaselineMB": 15.54296875,
+      "baselineRssMB": 134.42578125,
+      "peakHeapOverBaselineMB": 17.48181915283203
+    },
+    "bundle": {
+      "entry": "impls/crf/load.ts",
+      "includesTraining": false,
+      "bytes": 20791,
+      "gzipBytes": 8274,
+      "inputs": {
+        "impls/crf/features.ts": 7058,
+        "src/data/street-suffixes.ts": 4428,
+        "impls/crf/model.ts": 2202,
+        "impls/crf/forward-backward.ts": 1695,
+        "src/labels.ts": 1591,
+        "src/data/refine.ts": 1581,
+        "impls/crf/viterbi.ts": 1000,
+        "impls/crf/table.ts": 676,
+        "src/tokens.ts": 505,
+        "impls/crf/load.ts": 35
+      }
+    },
+    "latency": {
+      "calls": 300000,
+      "meanUs": 30.435262260000588,
+      "p50Us": 29,
+      "p90Us": 47.35,
+      "p99Us": 72.381,
+      "p999Us": 105.214,
+      "maxUs": 2139.02,
+      "usPerToken": 5.066126616286136
+    },
+    "throughput": {
+      "1": {
+        "threads": 1,
+        "callsPerSec": 33156.09248574965,
+        "tokensPerSec": 199188.5412173896,
+        "runs": [
+          33152.99482193694,
+          32960.23256599389,
+          33738.8224755346,
+          33404.33660207873,
+          33156.09248574965
+        ]
+      },
+      "4": {
+        "threads": 4,
+        "callsPerSec": 131842.25223547395,
+        "tokensPerSec": 792055.5145298333,
+        "runs": [
+          131273.36232347562,
+          130983.95073706083,
+          133455.32175629886,
+          133491.68548453937,
+          131842.25223547395
+        ]
+      }
+    },
+    "determinism": {
+      "identical": true,
+      "hashes": [
+        "1cb0b4be2268bc35",
+        "1cb0b4be2268bc35"
+      ]
+    },
+    "learningCurve": [
+      {
+        "trainExamples": 5000,
+        "exactMatch": 0.93835,
+        "tokenAccuracy": 0.9798946393897933
+      },
+      {
+        "trainExamples": 50000,
+        "exactMatch": 0.97285,
+        "tokenAccuracy": 0.9919545785985237
+      },
+      {
+        "trainExamples": 500000,
+        "exactMatch": 0.9871,
+        "tokenAccuracy": 0.9961165684884931
+      }
+    ]
+  }
+}

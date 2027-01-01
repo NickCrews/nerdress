@@ -1,0 +1,1 @@
+{"id":"intersection:0","text":"FAITH & HOVSIONS CHOICE, San Luis Obispo","spans":[{"start":0,"end":5,"label":"StreetName"},{"start":8,"end":23,"label":"StreetName"},{"start":25,"end":40,"label":"PlaceName"}],"source":"intersection","noise":["drop-zip","drop-state","typo"]}

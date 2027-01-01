@@ -5,21 +5,21 @@ The name is NER (named-entity recognition) + address.
 US address parsing, ready for production:
 
 - **Run anywhere:** Pure javascript/typescript, no dependencies
-- **Accurate:** <!-- gen:exact-match -->98.87%<!-- /gen --> of held-out test addresses parsed exactly
-  right, <!-- gen:token-accuracy -->99.66%<!-- /gen --> of words labeled right.
-- **Small and fast:** ~<!-- gen:package-gzip -->293 KB<!-- /gen --> gzipped including the model,
-  ~<!-- gen:throughput -->50k<!-- /gen --> addresses/sec per thread, nothing to download or set up.
+- **Accurate:** <!-- gen:exact-match -->98.71%<!-- /gen --> of held-out test addresses parsed exactly
+  right, <!-- gen:token-accuracy -->99.61%<!-- /gen --> of words labeled right.
+- **Small and fast:** ~<!-- gen:package-gzip -->302 KB<!-- /gen --> gzipped including the model,
+  ~<!-- gen:throughput -->33k<!-- /gen --> addresses/sec per thread, nothing to download or set up.
 - **Comprehensive:** Any US physical or mailing address: street addresses, PO boxes, rural and highway contract routes, general
   delivery, mileposts and military mail.
 - **Says how sure it is:** `confidence` is the probability that every span is right. Accept
   confident parses and send the rest for review; the 90% most confident test parses are
-  exactly right <!-- gen:exact-at-90 -->99.92%<!-- /gen --> of the time.
+  exactly right <!-- gen:exact-at-90 -->99.94%<!-- /gen --> of the time.
 - **Recognizes non-addresses:** junk is labeled `NotAddress` instead of being forced into a parse.
 - **Tolerates typos:** a misspelt word keeps its label ("vermn" is still the state);
-  of test addresses with a typo, <!-- gen:typo-exact-match -->98.05%<!-- /gen --> are parsed exactly right.
+  of test addresses with a typo, <!-- gen:typo-exact-match -->98.21%<!-- /gen --> are parsed exactly right.
 
 Accuracy is on <!-- gen:eval-examples -->20,000<!-- /gen --> held-out test examples, and speed on
-one thread of a <!-- gen:machine -->4-core Intel(R) Xeon(R) Processor @ 2.30GHz, Node v26.13.0<!-- /gen --> (run <!-- gen:run -->`2026-11-10T16-15-34__crf__full-test`<!-- /gen -->).
+one thread of a <!-- gen:machine -->4-core Intel(R) Xeon(R) Processor @ 2.60GHz, Node v22.24.0<!-- /gen --> (run <!-- gen:run -->`2026-12-31T23-57-54__crf__full-test`<!-- /gen -->).
 
 ```js
 import { parse } from "nerdress";
@@ -97,23 +97,27 @@ The data is a custom blend from several different sources:
 
 <!-- gen:datasets -->
 
-| dataset            | share | training examples | source                                          | example                                  |
-| ------------------ | ----: | ----------------: | ----------------------------------------------- | ---------------------------------------- |
-| `openaddresses`    | 43.0% |           215,068 | libpostal: OpenAddresses government data        | 123 Main St, Springfield, IL 62704       |
-| `osm`              | 32.7% |           163,452 | libpostal: OpenStreetMap addresses              | 45 Oak Ave Apt 2, Portland, OR 97214     |
-| `ways`             |  7.3% |            36,561 | libpostal: OpenStreetMap street and its place   | Sled Ct, Palm Coast, Florida             |
-| `ak-voterfile`     |  4.3% |            21,483 | Alaska voter file, hand- and rule-labeled       | HOUSE #6, KASIGLUK, AK 99609             |
-| `places`           |  3.9% |            19,356 | libpostal: OpenStreetMap place names            | Willistown, Chester County, PA           |
-| `embedded`         |  1.7% |             8,387 | synthetic: an address inside other text         | Mail to 12 Main St, thanks               |
-| `junk`             |  1.2% |             5,806 | synthetic: text with no address                 | N/A; same as above; 555-0123             |
-| `ak-apoc`          |  0.9% |             4,297 | Alaska campaign finance, rule- and hand-labeled | 3705 Arctic, PMB 1579, Anchorage, Alaska |
-| `po-box`           |  1.7% |             8,602 | synthetic                                       | PO Box 123, P.O. Box, POB, Drawer        |
-| `milepost`         |  0.9% |             4,301 | synthetic                                       | Mile 14.5 Parks Hwy, MP 82 Sterling Hwy  |
-| `rural-route`      |  0.9% |             4,301 | synthetic                                       | RR 2 Box 123, Rural Route 2, RFD 3       |
-| `highway-contract` |  0.6% |             3,226 | synthetic                                       | HC 60 Box 4321, HCR 1 Box 45             |
-| `general-delivery` |  0.5% |             2,580 | synthetic                                       | General Delivery, Kenai, AK 99611        |
-| `military`         |  0.5% |             2,580 | synthetic                                       | PSC 1234, Box 5678, APO AE 09204         |
-| **total**          |  100% |       **500,000** |                                                 |                                          |
+| dataset            | share | training examples | source                                              | example                                               |
+| ------------------ | ----: | ----------------: | --------------------------------------------------- | ----------------------------------------------------- |
+| `openaddresses`    | 41.4% |           207,068 | libpostal: OpenAddresses government data            | 123 Main St, Springfield, IL 62704                    |
+| `osm`              | 31.5% |           157,372 | libpostal: OpenStreetMap addresses                  | 45 Oak Ave Apt 2, Portland, OR 97214                  |
+| `ways`             |  7.0% |            35,201 | libpostal: OpenStreetMap street and its place       | Sled Ct, Palm Coast, Florida                          |
+| `ak-voterfile`     |  4.1% |            20,706 | Alaska voter file, hand- and rule-labeled           | HOUSE #6, KASIGLUK, AK 99609                          |
+| `places`           |  3.7% |            18,636 | libpostal: OpenStreetMap place names                | Willistown, Chester County, PA                        |
+| `fec`              |  2.8% |            13,975 | Federal committee addresses, rule- and hand-labeled | Acme PAC, One Main Plz, 7th Floor, Troy, NY 121801234 |
+| `embedded`         |  1.6% |             8,075 | synthetic: an address inside other text             | Mail to 12 Main St, thanks                            |
+| `junk`             |  1.1% |             5,590 | synthetic: text with no address                     | N/A; same as above; 555-0123                          |
+| `ak-apoc`          |  0.9% |             4,297 | Alaska campaign finance, rule- and hand-labeled     | 3705 Arctic, PMB 1579, Anchorage, Alaska              |
+| `usaddress`        |  0.3% |             1,337 | usaddress's hand-labeled training data              | Broad & Walnut Sts, 3rd Floor, Philadelphia           |
+| `po-box`           |  1.7% |             8,282 | synthetic                                           | PO Box 123, P.O. Box, POB, Drawer                     |
+| `milepost`         |  0.8% |             4,141 | synthetic                                           | Mile 14.5 Parks Hwy, MP 82 Sterling Hwy               |
+| `rural-route`      |  0.8% |             4,141 | synthetic                                           | RR 2 Box 123, Rural Route 2, RFD 3                    |
+| `highway-contract` |  0.6% |             3,106 | synthetic                                           | HC 60 Box 4321, HCR 1 Box 45                          |
+| `general-delivery` |  0.5% |             2,484 | synthetic                                           | General Delivery, Kenai, AK 99611                     |
+| `military`         |  0.5% |             2,484 | synthetic                                           | PSC 1234, Box 5678, APO AE 09204                      |
+| `intersection`     |  0.4% |             2,070 | synthetic                                           | 5th Ave & Pine St, Seattle, WA 98101                  |
+| `puerto-rico`      |  0.2% |             1,035 | synthetic                                           | Urb Las Lomas, 150 Calle A, San Juan, PR              |
+| **total**          |  100% |       **500,000** |                                                     |                                                       |
 
 <!-- /gen -->
 
