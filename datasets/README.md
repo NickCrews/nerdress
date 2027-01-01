@@ -69,6 +69,11 @@ And four labeled datasets of real addresses, `ak-voterfile`, `ak-apoc`, `fec` an
 (below). Prefer real text to a new generator: a generator's mix of forms is a guess, and its test
 split only measures how well a parser learned that guess.
 
+An LLM has reviewed the labels of these four, without being told which labeling was the dataset's:
+every line that a model trained without it parsed differently (3,497), and 650 of the rest at random.
+About 1,000 labels were corrected. Most of what it looked at was picked by disagreement with this
+repo's own parser, so mistakes that the parser also makes are the likeliest to be left.
+
 ## `ak-voterfile.jsonl`: Alaska voter-file addresses
 
 Real residence and mailing addresses from the State of Alaska's public voter file (the
@@ -163,11 +168,14 @@ in words (`ONE PPG PLACE`), unhyphenated nine-digit ZIPs, rural routes and inter
   have the name. Treasurers' names are left out.
 - 1% of the other committees' names are also added alone, as NotAddress.
 - Street lines are labeled by `scripts/fec/rules.ts`, which builds on `ak-apoc`'s rules, or by
-  `scripts/fec/hand.jsonl` (about 290 lines labeled by an LLM: the most frequent of what the rules
-  don't cover, and the intersections and Puerto Rico lines). The other lines, about 7%, are left out.
+  `scripts/fec/hand.jsonl` (about 5,500 lines labeled by an LLM: every line the rules don't cover, and
+  the intersections and Puerto Rico lines). Foreign addresses are left out, and so are the 0.05% of
+  rows where one word holds both a box number and a house number (`PO BOX 1099/401 E SIOUX`), which
+  no labeling of whole words gets right.
+- A row with an empty street, city, state or ZIP is kept as it is.
 - Hand-labeled lines, rural routes, intersections and Puerto Rico are all kept, and a hash picks from
-  the rest up to 15,000. Nothing is picked by whether a parser gets it wrong, so the `source=fec` slice
-  is close to an error rate on this kind of address.
+  the rest up to 25,000. The hand-labeled lines are about 22% of the dataset and 5% of the rows in the
+  source, so the `source=fec` slice is harder than this kind of address usually is.
 
 To rebuild, put the `cm.txt` of each `https://www.fec.gov/files/bulk-downloads/<year>/cm<yy>.zip` in
 one directory as `cm<yy>.txt`, then:
@@ -186,7 +194,7 @@ The strings [usaddress](https://github.com/datamade/usaddress) was trained on, l
 contributors, from the 0.5.16 source release (`labeled.xml`, `us50_messiest_manual_label.xml` and
 `multi_word_state_addresses.xml`). `scripts/usaddress/build.ts` maps its labels to this repo's, splits
 streets with the same rules as the libpostal data, and moves the words it labels differently or
-inconsistently (floors, `#`, box and route words, directions after a street). 48 lines were relabeled
+inconsistently (floors, `#`, box and route words, directions after a street). 98 lines were relabeled
 and 9 dropped as unreadable or wrong, in `scripts/usaddress/hand.jsonl`. Lines that differ only in
 digits or case count as one. The usaddress reference parser has seen these strings, so its score on
 them is optimistic.

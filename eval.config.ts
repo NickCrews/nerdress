@@ -28,7 +28,7 @@ export const DATASET_WEIGHTS: Record<string, number> = {
   "ak-voterfile": 0.1,
   // Likewise: the full suite uses all of its train split.
   "ak-apoc": 0.025,
-  fec: 0.08,
+  fec: 0.13,
   usaddress: 0.008,
 };
 

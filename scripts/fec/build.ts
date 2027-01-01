@@ -15,7 +15,7 @@ import { STATE_CODES } from "../../src/data/refine.ts";
 import type { Label } from "../../src/labels.ts";
 import { labelAt, spansFromTokens, tokenize } from "../../src/tokens.ts";
 import type { Span } from "../../src/types.ts";
-import { labelCity, toWordParts, words } from "../ak-apoc/rules.ts";
+import { labelCity, labelZip, toWordParts, words } from "../ak-apoc/rules.ts";
 import { labelLine } from "./rules.ts";
 
 const { values } = parseArgs({
@@ -24,7 +24,7 @@ const { values } = parseArgs({
     hand: { type: "string", default: "scripts/fec/hand.jsonl" },
     out: { type: "string", default: "datasets/fec.jsonl" },
     residue: { type: "string", default: "data/raw/fec-residue.jsonl" },
-    count: { type: "string", default: "15000" },
+    count: { type: "string", default: "25000" },
   },
 });
 
@@ -70,11 +70,17 @@ function readRows(): Row[] {
   );
 }
 
-/** Labels written by hand for the street lines (joined with ", ") that the rules don't cover. */
+/** Lines that differ only in digits or case have their labels at the same offsets. */
+const mask = (s: string) => s.toUpperCase().replace(/\d/g, "9");
+
+/**
+ * Labels written by hand for what the rules don't cover: a row's street lines joined with ", ", or
+ * "CITY " and its city.
+ */
 const hand = new Map<string, Span[]>();
 if (existsSync(values.hand)) {
   for (const ex of parseLabeled(readFileSync(values.hand, "utf8"), "fec", values.hand))
-    hand.set(ex.text, ex.spans);
+    hand.set(mask(ex.text), ex.spans);
 }
 
 function partsOf(text: string, spans: readonly Span[]): Part[] {
@@ -91,7 +97,7 @@ function partsOf(text: string, spans: readonly Span[]): Part[] {
 
 /** Lines no rule covers, rural routes, intersections and Puerto Rico. */
 const isRare = (street: string, state: string, parts: readonly Part[]) =>
-  hand.has(street) ||
+  hand.has(mask(street)) ||
   state === "PR" ||
   parts.some((p) =>
     typeof p === "string" ? /^ (and|&|at) $/i.test(p) : p[1] === "USPSBoxGroupType",
@@ -99,7 +105,7 @@ const isRare = (street: string, state: string, parts: readonly Part[]) =>
 
 function streetParts(lines: readonly string[]): Part[] | undefined {
   const joined = lines.join(", ");
-  const spans = hand.get(joined);
+  const spans = hand.get(mask(joined));
   if (spans) return partsOf(joined, spans);
   const parts: Part[] = [];
   const numbered = joined
@@ -117,17 +123,15 @@ function streetParts(lines: readonly string[]): Part[] | undefined {
 
 const byShape = new Map<string, { text: string; parts: Part[]; rare: boolean }>();
 const names = new Map<string, Part[]>();
-const residue = new Map<string, number>();
-const stats = { rows: 0, incomplete: 0, unlabeled: 0, shapes: 0, kept: 0 };
+const residue = new Map<string, { text: string; n: number; context: string }>();
+const stats = { rows: 0, skipped: 0, unlabeled: 0, shapes: 0, kept: 0 };
 for (const row of readRows()) {
   stats.rows++;
-  if (
-    !row.lines.length ||
-    !row.city ||
-    !STATE_CODES.has(row.state.toLowerCase()) ||
-    !/^\d{5}(\d{4})?$/.test(row.zip)
-  ) {
-    stats.incomplete++;
+  // "ZZ" is a foreign address. A row can lack any other field, as a form can.
+  const state = STATE_CODES.has(row.state.toLowerCase()) ? row.state : "";
+  const zip = labelZip(row.zip, state) === "ZipCode" ? row.zip : "";
+  if (row.state === "ZZ" || !(row.lines.length || row.city)) {
+    stats.skipped++;
     continue;
   }
   // A name typed into an address field, with no address, is NotAddress like the ones in `junk`.
@@ -146,11 +150,24 @@ for (const row of readRows()) {
   const shape = `${street}|${row.city}`.toUpperCase().replace(/\d/g, "9");
   if (byShape.has(shape)) continue;
   const parts = streetParts(row.lines);
-  const city = labelCity(row.city, row.state);
+  const byHand = hand.get(mask(`CITY ${row.city}`));
+  const city = !row.city
+    ? []
+    : byHand
+      ? partsOf(
+          row.city,
+          byHand.map((s) => ({ ...s, start: s.start - 5, end: s.end - 5 })),
+        )
+      : labelCity(row.city, row.state);
   if (!parts || !city) {
     stats.unlabeled++;
     const key = parts ? `CITY ${row.city}` : street;
-    residue.set(key, (residue.get(key) ?? 0) + 1);
+    const seen = residue.get(mask(key));
+    if (seen) seen.n++;
+    else {
+      const context = [row.name, street, `${row.city} ${row.state} ${row.zip}`].join(" | ");
+      residue.set(mask(key), { text: key, n: 1, context });
+    }
     continue;
   }
   const h = hashUnit(shape);
@@ -170,7 +187,15 @@ for (const row of readRows()) {
     );
   }
   for (const p of parts) all.push(p === ", " ? sep : p);
-  all.push(sep, ...city, ", ", [row.state, "StateName"], " ", [row.zip, "ZipCode"]);
+  const last: Part[] = state ? [[state, "StateName"]] : [];
+  if (zip) last.push(...(state ? [" "] : []), [zip, "ZipCode"]);
+  for (const field of [city, last]) {
+    if (field.length)
+      all.push(
+        ...(all.length && all.at(-1) !== sep ? [field === last ? ", " : sep] : []),
+        ...field,
+      );
+  }
   byShape.set(shape, {
     text: fromParts(all).text,
     parts: all,
@@ -198,9 +223,9 @@ stats.kept = out.length;
 writeFileSync(values.out, out.join("\n") + "\n");
 writeFileSync(
   values.residue,
-  [...residue]
-    .sort((a, b) => b[1] - a[1])
-    .map(([text, n]) => JSON.stringify({ text, n }))
+  [...residue.values()]
+    .sort((a, b) => b.n - a.n)
+    .map((r) => JSON.stringify(r))
     .join("\n") + "\n",
 );
 console.log(stats);

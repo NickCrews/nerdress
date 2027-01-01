@@ -11,7 +11,7 @@
 {"text":"60 East Walton Street, 60611","spans":[["60","AddressNumber"],["East","StreetNamePreDirectional"],["Walton","StreetName"],["Street","StreetNamePostType"],["60611","ZipCode"]]}
 {"text":"1 Avila Beach Drive, Avila Beach","spans":[["1","AddressNumber"],["Avila Beach","StreetName"],["Drive","StreetNamePostType"],["Avila Beach","PlaceName"]]}
 {"text":"Main, Ashland, NH 03217","spans":[["Main","StreetName"],["Ashland","PlaceName"],["NH","StateName"],["03217","ZipCode"]]}
-{"text":"State Highway No 33, Hightstown, NJ 08520","spans":[["State Highway","StreetNamePreType"],["No 33","StreetName"],["Hightstown","PlaceName"],["NJ","StateName"],["08520","ZipCode"]]}
+{"text":"State Highway No 33, Hightstown, NJ 08520","spans":[["State Highway No","StreetNamePreType"],["33","StreetName"],["Hightstown","PlaceName"],["NJ","StateName"],["08520","ZipCode"]]}
 {"text":"5801 North Highway 763, Columbia, MO 65202","spans":[["5801","AddressNumber"],["North","StreetNamePreDirectional"],["Highway","StreetNamePreType"],["763","StreetName"],["Columbia","PlaceName"],["MO","StateName"],["65202","ZipCode"]]}
 {"text":"Union Station, Washington, DC 20001","spans":[["Union Station","LandmarkName"],["Washington","PlaceName"],["DC","StateName"],["20001","ZipCode"]]}
 {"text":"Anchor Point, AK 99556","spans":[["Anchor Point","PlaceName"],["AK","StateName"],["99556","ZipCode"]]}
@@ -21,7 +21,7 @@
 {"text":"4805 Southwest 229th, Aloha, OR 97007","spans":[["4805","AddressNumber"],["Southwest","StreetNamePreDirectional"],["229th","StreetName"],["Aloha","PlaceName"],["OR","StateName"],["97007","ZipCode"]]}
 {"text":"1328 West McDermott Suite 200, Allen, TX 75013","spans":[["1328","AddressNumber"],["West","StreetNamePreDirectional"],["McDermott","StreetName"],["Suite","OccupancyType"],["200","OccupancyIdentifier"],["Allen","PlaceName"],["TX","StateName"],["75013","ZipCode"]]}
 {"text":"Drum Point Road, Deale, MD 20751","spans":[["Drum Point","StreetName"],["Road","StreetNamePostType"],["Deale","PlaceName"],["MD","StateName"],["20751","ZipCode"]]}
-{"text":"Lawson, Urbana, AR 71768","spans":[["Lawson","StreetName"],["Urbana","PlaceName"],["AR","StateName"],["71768","ZipCode"]]}
+{"text":"Lawson, Urbana, AR 71768","spans":[["Lawson","PlaceName"],["Urbana","PlaceName"],["AR","StateName"],["71768","ZipCode"]]}
 {"text":"8483 Al Highway 157, Moulton, AL 35650","spans":[["8483","AddressNumber"],["Al Highway","StreetNamePreType"],["157","StreetName"],["Moulton","PlaceName"],["AL","StateName"],["35650","ZipCode"]]}
 {"text":"3904 Route # A, Arlington, VT 05250","spans":[["3904","AddressNumber"],["Route","StreetNamePreType"],["# A","StreetName"],["Arlington","PlaceName"],["VT","StateName"],["05250","ZipCode"]]}
 {"text":"88175 US Highway 278, Altoona, AL 35952","spans":[["88175","AddressNumber"],["US Highway","StreetNamePreType"],["278","StreetName"],["Altoona","PlaceName"],["AL","StateName"],["35952","ZipCode"]]}
@@ -46,7 +46,7 @@
 {"text":"1341 State Road 75, Penasco, NM 87553","spans":[["1341","AddressNumber"],["State Road","StreetNamePreType"],["75","StreetName"],["Penasco","PlaceName"],["NM","StateName"],["87553","ZipCode"]]}
 {"text":"Queen Elizabeth Avenue, Manteo, NC 27954","spans":[["Queen Elizabeth","StreetName"],["Avenue","StreetNamePostType"],["Manteo","PlaceName"],["NC","StateName"],["27954","ZipCode"]]}
 {"text":"West Fork Pls Mdw Village, Big Sky, MT 59716","spans":[["West Fork Pls Mdw Village","LandmarkName"],["Big Sky","PlaceName"],["MT","StateName"],["59716","ZipCode"]]}
-{"text":"254 U.S. Highway No 202, Pluckemin, NJ 07978","spans":[["254","AddressNumber"],["U.S. Highway","StreetNamePreType"],["No 202","StreetName"],["Pluckemin","PlaceName"],["NJ","StateName"],["07978","ZipCode"]]}
+{"text":"254 U.S. Highway No 202, Pluckemin, NJ 07978","spans":[["254","AddressNumber"],["U.S. Highway No","StreetNamePreType"],["202","StreetName"],["Pluckemin","PlaceName"],["NJ","StateName"],["07978","ZipCode"]]}
 {"text":"2010 N Central Park","spans":[["2010","AddressNumber"],["N","StreetNamePreDirectional"],["Central","StreetName"],["Park","StreetNamePostType"]]}
 {"text":"500 South Central","spans":[["500","AddressNumber"],["South","StreetNamePreDirectional"],["Central","StreetName"]]}
 {"text":"6330 S Stony Island","spans":[["6330","AddressNumber"],["S","StreetNamePreDirectional"],["Stony","StreetName"],["Island","StreetNamePostType"]]}
@@ -520,7 +520,7 @@
 {"text":"190 East Price Street, CA","spans":[["190","AddressNumber"],["East","StreetNamePreDirectional"],["Price","StreetName"],["Street","StreetNamePostType"],["CA","StateName"]]}
 {"text":"Tranquil House Inn, Manteo, NC 27954","spans":[["Tranquil House Inn","LandmarkName"],["Manteo","PlaceName"],["NC","StateName"],["27954","ZipCode"]]}
 {"text":"Mile K Beach Road # 1, Kenai, AK 99611","spans":[["Mile","AddressNumberPrefix"],["K","AddressNumber"],["Beach","StreetName"],["Road","StreetNamePostType"],["#","OccupancyType"],["1","OccupancyIdentifier"],["Kenai","PlaceName"],["AK","StateName"],["99611","ZipCode"]]}
-{"text":"Alvy Prk And Hghwy # 54, Owensboro, KY 42301","spans":[["Alvy","StreetName"],["Prk","StreetNamePostType"],["Hghwy # 54","StreetName"],["Owensboro","PlaceName"],["KY","StateName"],["42301","ZipCode"]]}
+{"text":"Alvy Prk And Hghwy # 54, Owensboro, KY 42301","spans":[["Alvy","StreetName"],["Prk","StreetNamePostType"],["Hghwy #","StreetNamePreType"],["54","StreetName"],["Owensboro","PlaceName"],["KY","StateName"],["42301","ZipCode"]]}
 {"text":"Mi K Beach Road # 2, Kenai, AK 99611","spans":[["Mi","AddressNumberPrefix"],["K","AddressNumber"],["Beach","StreetName"],["Road","StreetNamePostType"],["#","OccupancyType"],["2","OccupancyIdentifier"],["Kenai","PlaceName"],["AK","StateName"],["99611","ZipCode"]]}
 {"text":"Junction Highway 76 37 & 86, Cassville, MO 65625","spans":[["Highway","StreetNamePreType"],["76 37","StreetName"],["86","StreetName"],["Cassville","PlaceName"],["MO","StateName"],["65625","ZipCode"]]}
 {"text":"1601 Englewood Road Route 776, Englewood, FL 34223","spans":[["1601","AddressNumber"],["Englewood","StreetName"],["Road","StreetNamePostType"],["Route","StreetNamePreType"],["776","StreetName"],["Englewood","PlaceName"],["FL","StateName"],["34223","ZipCode"]]}
@@ -528,7 +528,7 @@
 {"text":"3665 Chesnut Drive, C-5","spans":[["3665","AddressNumber"],["Chesnut","StreetName"],["Drive","StreetNamePostType"],["C-5","OccupancyIdentifier"]]}
 {"text":"POB 19060","spans":[["POB","USPSBoxType"],["19060","USPSBoxID"]]}
 {"text":"ONE NORTH JEFFERSON AVE","spans":[["ONE","AddressNumber"],["NORTH","StreetNamePreDirectional"],["JEFFERSON","StreetName"],["AVE","StreetNamePostType"]]}
-{"text":"# 2 TURNER RD","spans":[["#","AddressNumberPrefix"],["2","AddressNumber"],["TURNER","StreetName"],["RD","StreetNamePostType"]]}
+{"text":"# 2 TURNER RD","spans":[["#","OccupancyType"],["2","OccupancyIdentifier"],["TURNER","StreetName"],["RD","StreetNamePostType"]]}
 {"text":"Wrigley Field","spans":[["Wrigley Field","LandmarkName"]]}
 {"text":"1015 FINANCIAL CENTER 505 20TH ST N","spans":[["1015","OccupancyIdentifier"],["FINANCIAL CENTER","LandmarkName"],["505","AddressNumber"],["20TH","StreetName"],["ST","StreetNamePostType"],["N","StreetNamePostDirectional"]]}
 {"text":"11484 WASHINGTON PLAZA WEST","spans":[["11484","AddressNumber"],["WASHINGTON","StreetName"],["PLAZA","StreetNamePostType"],["WEST","StreetNamePostDirectional"]]}
@@ -551,7 +551,7 @@
 {"text":"720 1/2 Clark Street, Evanston, 60201","spans":[["720","AddressNumber"],["1/2","AddressNumberSuffix"],["Clark","StreetName"],["Street","StreetNamePostType"],["Evanston","PlaceName"],["60201","ZipCode"]]}
 {"text":"Bristol Harbor, Bristol, RI 02809","spans":[["Bristol Harbor","LandmarkName"],["Bristol","PlaceName"],["RI","StateName"],["02809","ZipCode"]]}
 {"text":"Meriden Square, Meriden, CT 06450","spans":[["Meriden Square","LandmarkName"],["Meriden","PlaceName"],["CT","StateName"],["06450","ZipCode"]]}
-{"text":"Hghwy 54 And East Hckry, Nevada, MO 64772","spans":[["Hghwy 54","StreetName"],["East","StreetNamePreDirectional"],["Hckry","StreetName"],["Nevada","PlaceName"],["MO","StateName"],["64772","ZipCode"]]}
+{"text":"Hghwy 54 And East Hckry, Nevada, MO 64772","spans":[["Hghwy","StreetNamePreType"],["54","StreetName"],["East","StreetNamePreDirectional"],["Hckry","StreetName"],["Nevada","PlaceName"],["MO","StateName"],["64772","ZipCode"]]}
 {"text":"6189 US Highway 18 And 15, Dodgeville, WI 53533","spans":[["6189","AddressNumber"],["US Highway","StreetNamePreType"],["18","StreetName"],["15","StreetName"],["Dodgeville","PlaceName"],["WI","StateName"],["53533","ZipCode"]]}
 {"text":"6078 Paysphere Circle Chicago, IL 60674 According to Internet: 1 Iron Mountain Cutoff Road Farmington, MO 63640","spans":[["6078","AddressNumber"],["Paysphere","StreetName"],["Circle","StreetNamePostType"],["Chicago","PlaceName"],["IL","StateName"],["60674","ZipCode"],["According to Internet:","NotAddress"],["1","AddressNumber"],["Iron Mountain Cutoff","StreetName"],["Road","StreetNamePostType"],["Farmington","PlaceName"],["MO","StateName"],["63640","ZipCode"]]}
 {"text":"2641 Orchard Knob SE","spans":[["2641","AddressNumber"],["Orchard Knob","StreetName"],["SE","StreetNamePostDirectional"]]}
@@ -561,7 +561,7 @@
 {"text":"2372 Stone Mountain Lithonia Road Suite D","spans":[["2372","AddressNumber"],["Stone Mountain Lithonia","StreetName"],["Road","StreetNamePostType"],["Suite","OccupancyType"],["D","OccupancyIdentifier"]]}
 {"text":"1400 Buford Hwy Bldg C-2","spans":[["1400","AddressNumber"],["Buford","StreetName"],["Hwy","StreetNamePostType"],["Bldg","OccupancyType"],["C-2","OccupancyIdentifier"]]}
 {"text":"3719 Old Alabama","spans":[["3719","AddressNumber"],["Old Alabama","StreetName"]]}
-{"text":"28 Lullwater, NE","spans":[["28","AddressNumber"],["Lullwater","StreetName"],["NE","StateName"]]}
+{"text":"28 Lullwater, NE","spans":[["28","AddressNumber"],["Lullwater","StreetName"],["NE","StreetNamePostDirectional"]]}
 {"text":"231 Saint Nicholas Circle","spans":[["231","AddressNumber"],["Saint Nicholas","StreetName"],["Circle","StreetNamePostType"]]}
 {"text":"4310 Kingston Gate CV","spans":[["4310","AddressNumber"],["Kingston Gate","StreetName"],["CV","StreetNamePostType"]]}
 {"text":"413 Rue Antoinette","spans":[["413","AddressNumber"],["Rue Antoinette","StreetName"]]}
@@ -578,7 +578,7 @@
 {"text":"33O NORTH WABASH","spans":[["33O","AddressNumber"],["NORTH","StreetNamePreDirectional"],["WABASH","StreetName"]]}
 {"text":"4800 Fair Elms","spans":[["4800","AddressNumber"],["Fair Elms","StreetName"]]}
 {"text":"110 West Edwards P.O. Box 5000","spans":[["110","AddressNumber"],["West","StreetNamePreDirectional"],["Edwards","StreetName"],["P.O. Box","USPSBoxType"],["5000","USPSBoxID"]]}
-{"text":"222 Merchandis Mart Plazaz","spans":[["222","AddressNumber"],["Merchandis Mart Plazaz","StreetName"]]}
+{"text":"222 Merchandis Mart Plazaz","spans":[["222","AddressNumber"],["Merchandis Mart","StreetName"],["Plazaz","StreetNamePostType"]]}
 {"text":"5536 West 103 Place","spans":[["5536","AddressNumber"],["West","StreetNamePreDirectional"],["103","StreetName"],["Place","StreetNamePostType"]]}
 {"text":"750 W. County Road 1220","spans":[["750","AddressNumber"],["W.","StreetNamePreDirectional"],["County Road","StreetNamePreType"],["1220","StreetName"]]}
 {"text":"3218 W. Irving Pk. Rd.","spans":[["3218","AddressNumber"],["W.","StreetNamePreDirectional"],["Irving Pk.","StreetName"],["Rd.","StreetNamePostType"]]}
@@ -589,10 +589,10 @@
 {"text":"1 S. Wacker Drive, FL 37","spans":[["1","AddressNumber"],["S.","StreetNamePreDirectional"],["Wacker","StreetName"],["Drive","StreetNamePostType"],["FL","OccupancyType"],["37","OccupancyIdentifier"]]}
 {"text":"79th St. & Joliet Rd.","spans":[["79th","StreetName"],["St.","StreetNamePostType"],["Joliet","StreetName"],["Rd.","StreetNamePostType"]]}
 {"text":"147th & Oak Park Ave","spans":[["147th","StreetName"],["Oak Park","StreetName"],["Ave","StreetNamePostType"]]}
-{"text":"1888692 2150 East Rd","spans":[["1888692","AddressNumber"],["2150 East","StreetName"],["Rd","StreetNamePostType"]]}
+{"text":"1888692 2150 East Rd","spans":[["1888692","NotAddress"],["2150","AddressNumber"],["East","StreetName"],["Rd","StreetNamePostType"]]}
 {"text":"333 Nroth Michigan","spans":[["333","AddressNumber"],["Nroth","StreetNamePreDirectional"],["Michigan","StreetName"]]}
 {"text":"8517 So Nashville","spans":[["8517","AddressNumber"],["So","StreetNamePreDirectional"],["Nashville","StreetName"]]}
-{"text":"6510 N. Central Parkl","spans":[["6510","AddressNumber"],["N.","StreetNamePreDirectional"],["Central Parkl","StreetName"]]}
+{"text":"6510 N. Central Parkl","spans":[["6510","AddressNumber"],["N.","StreetNamePreDirectional"],["Central","StreetName"],["Parkl","StreetNamePostType"]]}
 {"text":"2928 N. 2900 E. Road","spans":[["2928","AddressNumber"],["N.","StreetNamePreDirectional"],["2900 E.","StreetName"],["Road","StreetNamePostType"]]}
 {"text":"1112 So. Washington","spans":[["1112","AddressNumber"],["So.","StreetNamePreDirectional"],["Washington","StreetName"]]}
 {"text":"15641 E. Seven Oaks","spans":[["15641","AddressNumber"],["E.","StreetNamePreDirectional"],["Seven Oaks","StreetName"]]}
@@ -613,7 +613,7 @@
 {"text":"225 W. RANDOLPH RM. 27B","spans":[["225","AddressNumber"],["W.","StreetNamePreDirectional"],["RANDOLPH","StreetName"],["RM.","OccupancyType"],["27B","OccupancyIdentifier"]]}
 {"text":"43 Little Cahill","spans":[["43","AddressNumber"],["Little Cahill","StreetName"]]}
 {"text":"1604 W. FARWELL 1A","spans":[["1604","AddressNumber"],["W.","StreetNamePreDirectional"],["FARWELL","StreetName"],["1A","OccupancyIdentifier"]]}
-{"text":"Rts 1 & 24 East","spans":[["Rts 1","StreetName"],["24","StreetName"],["East","StreetNamePostDirectional"]]}
+{"text":"Rts 1 & 24 East","spans":[["Rts","StreetNamePreType"],["1","StreetName"],["24","StreetName"],["East","StreetNamePostDirectional"]]}
 {"text":"18847 E. 1400 N. Road","spans":[["18847","AddressNumber"],["E.","StreetNamePreDirectional"],["1400 N.","StreetName"],["Road","StreetNamePostType"]]}
 {"text":"1713 West U.S. Hwy 50","spans":[["1713","AddressNumber"],["West","StreetNamePreDirectional"],["U.S. Hwy","StreetNamePreType"],["50","StreetName"]]}
 {"text":"202 E Street","spans":[["202","AddressNumber"],["E","StreetName"],["Street","StreetNamePostType"]]}
@@ -631,7 +631,7 @@
 {"text":"4224 A Lincolnshire","spans":[["4224","AddressNumber"],["A","AddressNumberSuffix"],["Lincolnshire","StreetName"]]}
 {"text":"30 Cour Caravelle","spans":[["30","AddressNumber"],["Cour Caravelle","StreetName"]]}
 {"text":"850 S Illinois Route 31","spans":[["850","AddressNumber"],["S","StreetNamePreDirectional"],["Illinois Route","StreetNamePreType"],["31","StreetName"]]}
-{"text":"15 W 400 North Frontage Rd","spans":[["15","AddressNumber"],["W","StreetNamePreDirectional"],["400 North Frontage","StreetName"],["Rd","StreetNamePostType"]]}
+{"text":"15 W 400 North Frontage Rd","spans":[["15 W 400","AddressNumber"],["North Frontage","StreetName"],["Rd","StreetNamePostType"]]}
 {"text":"Rob Nash & Jean Parker","spans":[["Rob Nash & Jean Parker","NotAddress"]]}
 {"text":"31290 N. U.S. Hwy. 45","spans":[["31290","AddressNumber"],["N.","StreetNamePreDirectional"],["U.S. Hwy.","StreetNamePreType"],["45","StreetName"]]}
 {"text":"439 B- West Grant","spans":[["439","AddressNumber"],["B-","AddressNumberSuffix"],["West","StreetNamePreDirectional"],["Grant","StreetName"]]}
@@ -654,9 +654,9 @@
 {"text":"11221 South Ave O","spans":[["11221","AddressNumber"],["South","StreetNamePreDirectional"],["Ave","StreetNamePreType"],["O","StreetName"]]}
 {"text":"CORNER OF FIRST AND ALBEMARLE STREETS","spans":[["FIRST","StreetName"],["ALBEMARLE","StreetName"],["STREETS","StreetNamePostType"]]}
 {"text":"2045 N HWY 360 STE 250","spans":[["2045","AddressNumber"],["N","StreetNamePreDirectional"],["HWY","StreetNamePreType"],["360","StreetName"],["STE","OccupancyType"],["250","OccupancyIdentifier"]]}
-{"text":"4400 EAST WEST HIGHWAY, # 718","spans":[["4400","AddressNumber"],["EAST","StreetNamePreDirectional"],["WEST","StreetName"],["HIGHWAY","StreetNamePostType"],["#","OccupancyType"],["718","OccupancyIdentifier"]]}
+{"text":"4400 EAST WEST HIGHWAY, # 718","spans":[["4400","AddressNumber"],["EAST WEST","StreetName"],["HIGHWAY","StreetNamePostType"],["#","OccupancyType"],["718","OccupancyIdentifier"]]}
 {"text":"400 INTERSTATE NORTH PKWY STE 700","spans":[["400","AddressNumber"],["INTERSTATE NORTH","StreetName"],["PKWY","StreetNamePostType"],["STE","OccupancyType"],["700","OccupancyIdentifier"]]}
-{"text":"12001 N HOUSTON ROSSLYN","spans":[["12001","AddressNumber"],["N","StreetNamePreDirectional"],["HOUSTON","StreetName"],["ROSSLYN","PlaceName"]]}
+{"text":"12001 N HOUSTON ROSSLYN","spans":[["12001","AddressNumber"],["N","StreetNamePreDirectional"],["HOUSTON ROSSLYN","StreetName"]]}
 {"text":"109-A WIMBLEDON SQUARE","spans":[["109-A","AddressNumber"],["WIMBLEDON","StreetName"],["SQUARE","StreetNamePostType"]]}
 {"text":"2780 WATERFRONT PKWY EAST DR STE 200","spans":[["2780","AddressNumber"],["WATERFRONT PKWY EAST","StreetName"],["DR","StreetNamePostType"],["STE","OccupancyType"],["200","OccupancyIdentifier"]]}
 {"text":"1750 TYSONS BLVD FOURTH FL","spans":[["1750","AddressNumber"],["TYSONS","StreetName"],["BLVD","StreetNamePostType"],["FOURTH","OccupancyIdentifier"],["FL","OccupancyType"]]}
@@ -673,7 +673,7 @@
 {"text":"4004 OCEAN FRONT APT 410","spans":[["4004","AddressNumber"],["OCEAN FRONT","StreetName"],["APT","OccupancyType"],["410","OccupancyIdentifier"]]}
 {"text":"3101 VIRGINIA BEACH BLVD UNIT 101-102","spans":[["3101","AddressNumber"],["VIRGINIA BEACH","StreetName"],["BLVD","StreetNamePostType"],["UNIT","OccupancyType"],["101-102","OccupancyIdentifier"]]}
 {"text":"5555 SAN FELIPE","spans":[["5555","AddressNumber"],["SAN FELIPE","StreetName"]]}
-{"text":"1821 AVON ST EXT STE 200","spans":[["1821","AddressNumber"],["AVON","StreetName"],["ST","StreetNamePostType"],["STE","OccupancyType"],["200","OccupancyIdentifier"]]}
+{"text":"1821 AVON ST EXT STE 200","spans":[["1821","AddressNumber"],["AVON ST","StreetName"],["EXT","StreetNamePostType"],["STE","OccupancyType"],["200","OccupancyIdentifier"]]}
 {"text":"7 N. Wells Chicago","spans":[["7","AddressNumber"],["N.","StreetNamePreDirectional"],["Wells","StreetName"],["Chicago","PlaceName"]]}
 {"text":"1350 N Wells Chicago, Illinois 60610","spans":[["1350","AddressNumber"],["N","StreetNamePreDirectional"],["Wells","StreetName"],["Chicago","PlaceName"],["Illinois","StateName"],["60610","ZipCode"]]}
 {"text":"168 Wolf Road Albany New York 12205","spans":[["168","AddressNumber"],["Wolf","StreetName"],["Road","StreetNamePostType"],["Albany","PlaceName"],["New York","StateName"],["12205","ZipCode"]]}
@@ -682,7 +682,7 @@
 {"text":"10 Flint Road, Amherst, New York, 14226","spans":[["10","AddressNumber"],["Flint","StreetName"],["Road","StreetNamePostType"],["Amherst","PlaceName"],["New York","StateName"],["14226","ZipCode"]]}
 {"text":"5609-5615 West Race Avenue, IL","spans":[["5609-5615","AddressNumber"],["West","StreetNamePreDirectional"],["Race","StreetName"],["Avenue","StreetNamePostType"],["IL","StateName"]]}
 {"text":"6 West South Water Market, Chicago, IL 60608","spans":[["6","AddressNumber"],["West","StreetNamePreDirectional"],["South Water Market","StreetName"],["Chicago","PlaceName"],["IL","StateName"],["60608","ZipCode"]]}
-{"text":"Crsrds Highway 139 A, Cadiz, KY 42211","spans":[["Highway","StreetNamePreType"],["139 A","StreetName"],["Cadiz","PlaceName"],["KY","StateName"],["42211","ZipCode"]]}
+{"text":"Crsrds Highway 139 A, Cadiz, KY 42211","spans":[["Crsrds","LandmarkName"],["Highway","StreetNamePreType"],["139 A","StreetName"],["Cadiz","PlaceName"],["KY","StateName"],["42211","ZipCode"]]}
 {"text":"1011 Avn Of Th Amrcs, New York, NY 10018","spans":[["1011","AddressNumber"],["Avn Of Th Amrcs","StreetName"],["New York","PlaceName"],["NY","StateName"],["10018","ZipCode"]]}
 {"text":"313-317 Broadway, Madison, IN 47250","spans":[["313-317","AddressNumber"],["Broadway","StreetName"],["Madison","PlaceName"],["IN","StateName"],["47250","ZipCode"]]}
 {"text":"435 16th St, Marion, IA, 52302","spans":[["435","AddressNumber"],["16th","StreetName"],["St","StreetNamePostType"],["Marion","PlaceName"],["IA","StateName"],["52302","ZipCode"]]}
@@ -773,7 +773,7 @@
 {"text":"1691 Timberlake Run Cedar Rapids IA 52403","spans":[["1691","AddressNumber"],["Timberlake","StreetName"],["Run","StreetNamePostType"],["Cedar Rapids","PlaceName"],["IA","StateName"],["52403","ZipCode"]]}
 {"text":"176 Sedgeford SE Cedar Rapids IA 52403","spans":[["176","AddressNumber"],["Sedgeford","StreetName"],["SE","StreetNamePostDirectional"],["Cedar Rapids","PlaceName"],["IA","StateName"],["52403","ZipCode"]]}
 {"text":"2910 Meadow Glen St Marion IA 52302","spans":[["2910","AddressNumber"],["Meadow Glen","StreetName"],["St","StreetNamePostType"],["Marion","PlaceName"],["IA","StateName"],["52302","ZipCode"]]}
-{"text":"4174 C Avenue Ext Alburnett IA 52202","spans":[["4174","AddressNumber"],["C","StreetName"],["Avenue","StreetNamePostType"],["Alburnett","PlaceName"],["IA","StateName"],["52202","ZipCode"]]}
+{"text":"4174 C Avenue Ext Alburnett IA 52202","spans":[["4174","AddressNumber"],["C Avenue","StreetName"],["Ext","StreetNamePostType"],["Alburnett","PlaceName"],["IA","StateName"],["52202","ZipCode"]]}
 {"text":"3524 Timber Ridge Trl Cedar Rapids IA 52411","spans":[["3524","AddressNumber"],["Timber Ridge","StreetName"],["Trl","StreetNamePostType"],["Cedar Rapids","PlaceName"],["IA","StateName"],["52411","ZipCode"]]}
 {"text":"836 Majestic Ridge Ln Mount Vernon IA 52314","spans":[["836","AddressNumber"],["Majestic Ridge","StreetName"],["Ln","StreetNamePostType"],["Mount Vernon","PlaceName"],["IA","StateName"],["52314","ZipCode"]]}
 {"text":"306 N Ave NW Cedar Rapids IA 52405","spans":[["306","AddressNumber"],["N","StreetName"],["Ave","StreetNamePostType"],["NW","StreetNamePostDirectional"],["Cedar Rapids","PlaceName"],["IA","StateName"],["52405","ZipCode"]]}
@@ -816,7 +816,7 @@
 {"text":"RFD 2 BOX 5729, ME","spans":[["RFD","USPSBoxGroupType"],["2","USPSBoxGroupID"],["BOX","USPSBoxType"],["5729","USPSBoxID"],["ME","StateName"]]}
 {"text":"Budd Insurance Agency Coldwater MI 49036","spans":[["Budd Insurance Agency","Recipient"],["Coldwater","PlaceName"],["MI","StateName"],["49036","ZipCode"]]}
 {"text":"1089 SUNSET STRIP","spans":[["1089","AddressNumber"],["SUNSET STRIP","StreetName"]]}
-{"text":"17380 N HIGHWAY A1A ALT","spans":[["17380","AddressNumber"],["N","StreetNamePreDirectional"],["HIGHWAY","StreetNamePreType"],["A1A","StreetName"]]}
+{"text":"17380 N HIGHWAY A1A ALT","spans":[["17380","AddressNumber"],["N","StreetNamePreDirectional"],["HIGHWAY","StreetNamePreType"],["A1A ALT","StreetName"]]}
 {"text":"14100 BEN C PRATT 6 MILE CYPRESS PKWY","spans":[["14100","AddressNumber"],["BEN C PRATT 6 MILE CYPRESS","StreetName"],["PKWY","StreetNamePostType"]]}
 {"text":"8750 N CENTRAL EXPY","spans":[["8750","AddressNumber"],["N","StreetNamePreDirectional"],["CENTRAL","StreetName"],["EXPY","StreetNamePostType"]]}
 {"text":"2153 WEALTHY S E E GRAND RAPIDS, MI 49506-0000","spans":[["2153","AddressNumber"],["WEALTHY","StreetName"],["S E","StreetNamePostDirectional"],["E GRAND RAPIDS","PlaceName"],["MI","StateName"],["49506-0000","ZipCode"]]}
@@ -833,7 +833,7 @@
 {"text":"16510 strong box, San Antonio, Texas 78247","spans":[["16510","AddressNumber"],["strong box","StreetName"],["San Antonio","PlaceName"],["Texas","StateName"],["78247","ZipCode"]]}
 {"text":"P O Box 98 St Joseph MI 49085-0098","spans":[["P O Box","USPSBoxType"],["98","USPSBoxID"],["St Joseph","PlaceName"],["MI","StateName"],["49085-0098","ZipCode"]]}
 {"text":"5400 RENAISSANCE TOWER","spans":[["5400","OccupancyIdentifier"],["RENAISSANCE TOWER","LandmarkName"]]}
-{"text":"34 Southwest Tualatin Valley Hwy east portland oregon","spans":[["34","AddressNumber"],["Southwest","StreetNamePreDirectional"],["Tualatin Valley","StreetName"],["Hwy","StreetNamePostType"],["east portland","PlaceName"],["oregon","StateName"]]}
+{"text":"34 Southwest Tualatin Valley Hwy east portland oregon","spans":[["34","AddressNumber"],["Southwest","StreetNamePreDirectional"],["Tualatin Valley","StreetName"],["Hwy","StreetNamePostType"],["east","StreetNamePostDirectional"],["portland","PlaceName"],["oregon","StateName"]]}
 {"text":"1755 FLOWERS CROSSING DR N E GRAND RAPIDS, MI 49525-9540","spans":[["1755","AddressNumber"],["FLOWERS CROSSING","StreetName"],["DR","StreetNamePostType"],["N E","StreetNamePostDirectional"],["GRAND RAPIDS","PlaceName"],["MI","StateName"],["49525-9540","ZipCode"]]}
 {"text":"500 N CASSADY AVE # A PMB 9230","spans":[["500","AddressNumber"],["N","StreetNamePreDirectional"],["CASSADY","StreetName"],["AVE","StreetNamePostType"],["#","OccupancyType"],["A","OccupancyIdentifier"],["PMB","OccupancyType"],["9230","OccupancyIdentifier"]]}
 {"text":"641 s st NW, washington, DC","spans":[["641","AddressNumber"],["s","StreetName"],["st","StreetNamePostType"],["NW","StreetNamePostDirectional"],["washington","PlaceName"],["DC","StateName"]]}
@@ -842,7 +842,7 @@
 {"text":"6th and Main Street","spans":[["6th","StreetName"],["Main","StreetName"],["Street","StreetNamePostType"]]}
 {"text":"P O BOX 88 ST JOSEPH, MI 49085-0000","spans":[["P O BOX","USPSBoxType"],["88","USPSBoxID"],["ST JOSEPH","PlaceName"],["MI","StateName"],["49085-0000","ZipCode"]]}
 {"text":"113 BARKSDALE PROFESSIONAL CTR NEWARK DE 197113258","spans":[["113","AddressNumber"],["BARKSDALE PROFESSIONAL","StreetName"],["CTR","StreetNamePostType"],["NEWARK","PlaceName"],["DE","StateName"],["197113258","ZipCode"]]}
-{"text":"9832 COSTA DEL SOL BLVDDR","spans":[["9832","AddressNumber"],["COSTA DEL SOL BLVDDR","StreetName"]]}
+{"text":"9832 COSTA DEL SOL BLVDDR","spans":[["9832","AddressNumber"],["COSTA DEL SOL","StreetName"],["BLVDDR","StreetNamePostType"]]}
 {"text":"1180 P DE LEON BLVD","spans":[["1180","AddressNumber"],["P DE LEON","StreetName"],["BLVD","StreetNamePostType"]]}
 {"text":"601 SLIGH BLVD N E GRAND RAPIDS, MI 49505-0000","spans":[["601","AddressNumber"],["SLIGH","StreetName"],["BLVD","StreetNamePostType"],["N E","StreetNamePostDirectional"],["GRAND RAPIDS","PlaceName"],["MI","StateName"],["49505-0000","ZipCode"]]}
 {"text":"Newsday 30-83 29th Strt # E2 Astoria NY","spans":[["Newsday","Recipient"],["30-83","AddressNumber"],["29th","StreetName"],["Strt","StreetNamePostType"],["#","OccupancyType"],["E2","OccupancyIdentifier"],["Astoria","PlaceName"],["NY","StateName"]]}
@@ -864,7 +864,7 @@
 {"text":"3 M Center 235-3A-09 St Paul MN 55144","spans":[["3","AddressNumber"],["M","StreetName"],["Center","StreetNamePostType"],["235-3A-09","OccupancyIdentifier"],["St Paul","PlaceName"],["MN","StateName"],["55144","ZipCode"]]}
 {"text":"137 Raymond's Grant Trace St. Simons Island GA 31522","spans":[["137","AddressNumber"],["Raymond's Grant","StreetName"],["Trace","StreetNamePostType"],["St. Simons Island","PlaceName"],["GA","StateName"],["31522","ZipCode"]]}
 {"text":"2422 51St St No St Petersburg FL 337103541","spans":[["2422","AddressNumber"],["51St","StreetName"],["St","StreetNamePostType"],["No","StreetNamePostDirectional"],["St Petersburg","PlaceName"],["FL","StateName"],["337103541","ZipCode"]]}
-{"text":"4315 Tenth Street East Beach St. Simons Island GA 31522","spans":[["4315","AddressNumber"],["Tenth","StreetName"],["Street","StreetNamePostType"],["East Beach","NotAddress"],["St. Simons Island","PlaceName"],["GA","StateName"],["31522","ZipCode"]]}
+{"text":"4315 Tenth Street East Beach St. Simons Island GA 31522","spans":[["4315","AddressNumber"],["Tenth","StreetName"],["Street","StreetNamePostType"],["East Beach","LandmarkName"],["St. Simons Island","PlaceName"],["GA","StateName"],["31522","ZipCode"]]}
 {"text":"1470 Wood Ave., 500 North Breakers Saint Simons Island Georgia 31522","spans":[["1470","AddressNumber"],["Wood","StreetName"],["Ave.","StreetNamePostType"],["500","OccupancyIdentifier"],["North Breakers","LandmarkName"],["Saint Simons Island","PlaceName"],["Georgia","StateName"],["31522","ZipCode"]]}
 {"text":"3M General Offices St. Paul Minnesota 55144","spans":[["3M General Offices","Recipient"],["St. Paul","PlaceName"],["Minnesota","StateName"],["55144","ZipCode"]]}
 {"text":"Post Office 20387 St. Simons Island GA 31522","spans":[["Post Office","USPSBoxType"],["20387","USPSBoxID"],["St. Simons Island","PlaceName"],["GA","StateName"],["31522","ZipCode"]]}
@@ -887,8 +887,8 @@
 {"text":"1775 spectrum dr suite 100 attn: roger lane","spans":[["1775","AddressNumber"],["spectrum","StreetName"],["dr","StreetNamePostType"],["suite","OccupancyType"],["100","OccupancyIdentifier"],["attn: roger lane","Recipient"]]}
 {"text":"2100 roswell rd. suite 200c pmb 214","spans":[["2100","AddressNumber"],["roswell","StreetName"],["rd.","StreetNamePostType"],["suite","OccupancyType"],["200c","OccupancyIdentifier"],["pmb","OccupancyType"],["214","OccupancyIdentifier"]]}
 {"text":"suite 200 bldg. 17","spans":[["suite","OccupancyType"],["200","OccupancyIdentifier"],["bldg.","OccupancyType"],["17","OccupancyIdentifier"]]}
-{"text":"1 johnson & johnson plaza tower, 4th floor","spans":[["1 johnson & johnson plaza tower","LandmarkName"],["4th","OccupancyIdentifier"],["floor","OccupancyType"]]}
-{"text":"3474 scenic hwy 98","spans":[["3474","AddressNumber"],["scenic hwy 98","StreetName"]]}
+{"text":"1 johnson & johnson plaza tower, 4th floor","spans":[["1","AddressNumber"],["johnson & johnson","StreetName"],["plaza","StreetNamePostType"],["tower","LandmarkName"],["4th","OccupancyIdentifier"],["floor","OccupancyType"]]}
+{"text":"3474 scenic hwy 98","spans":[["3474","AddressNumber"],["scenic hwy","StreetNamePreType"],["98","StreetName"]]}
 {"text":"3340 peachtree road, tower place ste 1685","spans":[["3340","AddressNumber"],["peachtree","StreetName"],["road","StreetNamePostType"],["tower place","LandmarkName"],["ste","OccupancyType"],["1685","OccupancyIdentifier"]]}
 {"text":"8125 royal st. georges ln.","spans":[["8125","AddressNumber"],["royal st. georges","StreetName"],["ln.","StreetNamePostType"]]}
 {"text":"303 peachtree st., ne ste.5300","spans":[["303","AddressNumber"],["peachtree","StreetName"],["st.","StreetNamePostType"],["ne","StreetNamePostDirectional"],["ste.","OccupancyType"],["5300","OccupancyIdentifier"]]}
@@ -935,7 +935,7 @@
 {"text":"Reception And Medical Center P.O. Box 628 Hwy 231 Lake Butler, FL 32054-0628","spans":[["Reception And Medical Center","Recipient"],["P.O. Box","USPSBoxType"],["628","USPSBoxID"],["Hwy","StreetNamePreType"],["231","StreetName"],["Lake Butler","PlaceName"],["FL","StateName"],["32054-0628","ZipCode"]]}
 {"text":"1100 Hwy 1807 Venus, TX 76084","spans":[["1100","AddressNumber"],["Hwy","StreetNamePreType"],["1807","StreetName"],["Venus","PlaceName"],["TX","StateName"],["76084","ZipCode"]]}
 {"text":"28402 CR 561, Tavares, FL 32778","spans":[["28402","AddressNumber"],["CR","StreetNamePreType"],["561","StreetName"],["Tavares","PlaceName"],["FL","StateName"],["32778","ZipCode"]]}
-{"text":"1480 W CITY HIGHWAY 16 WEST SALEM WI 54669","spans":[["1480","AddressNumber"],["W","StreetNamePreDirectional"],["CITY HIGHWAY 16","StreetName"],["WEST SALEM","PlaceName"],["WI","StateName"],["54669","ZipCode"]]}
+{"text":"1480 W CITY HIGHWAY 16 WEST SALEM WI 54669","spans":[["1480","AddressNumber"],["W","StreetNamePreDirectional"],["CITY HIGHWAY","StreetNamePreType"],["16","StreetName"],["WEST SALEM","PlaceName"],["WI","StateName"],["54669","ZipCode"]]}
 {"text":"N79W5406 Bywater Ln Cedarburg, WI 53012","spans":[["N79W5406","AddressNumber"],["Bywater","StreetName"],["Ln","StreetNamePostType"],["Cedarburg","PlaceName"],["WI","StateName"],["53012","ZipCode"]]}
 {"text":"W148 N9748 Tree Tops Dr Germantown, WI 53022","spans":[["W148 N9748","AddressNumber"],["Tree Tops","StreetName"],["Dr","StreetNamePostType"],["Germantown","PlaceName"],["WI","StateName"],["53022","ZipCode"]]}
 {"text":"904 Marquette Ave Sault Ste. Marie, MI 49783","spans":[["904","AddressNumber"],["Marquette","StreetName"],["Ave","StreetNamePostType"],["Sault Ste. Marie","PlaceName"],["MI","StateName"],["49783","ZipCode"]]}
@@ -953,7 +953,7 @@
 {"text":"Clo DTZ\n\n Jola Kupferer\n 77 W WACKER DR\n SU£TE 1800\n CHICAGO IL 60601-1714","spans":[["Clo DTZ\n\n Jola Kupferer","Recipient"],["77","AddressNumber"],["W","StreetNamePreDirectional"],["WACKER","StreetName"],["DR","StreetNamePostType"],["SU£TE","OccupancyType"],["1800","OccupancyIdentifier"],["CHICAGO","PlaceName"],["IL","StateName"],["60601-1714","ZipCode"]]}
 {"text":"MARCOS PLACONA\n\n TWILIO 645 HARRISON ST\n\n 645 HARRISON STREET\n SAN FRANCISCO CA 94107","spans":[["MARCOS PLACONA\n\n TWILIO","Recipient"],["645","AddressNumber"],["HARRISON","StreetName"],["ST","StreetNamePostType"],["645","AddressNumber"],["HARRISON","StreetName"],["STREET","StreetNamePostType"],["SAN FRANCISCO","PlaceName"],["CA","StateName"],["94107","ZipCode"]]}
 {"text":"DTZ EQUIS\n 77W Wacker Drive Suite 1800\n\n Attn: Kent Meihofer c/o Gregory Rackow\n\n Chicago, IL 60601 USA","spans":[["DTZ EQUIS","Recipient"],["77W","AddressNumber"],["Wacker","StreetName"],["Drive","StreetNamePostType"],["Suite","OccupancyType"],["1800","OccupancyIdentifier"],["Attn: Kent Meihofer c/o Gregory Rackow","Recipient"],["Chicago","PlaceName"],["IL","StateName"],["60601","ZipCode"],["USA","CountryName"]]}
-{"text":"ATTN. JOWENA MIGUEL/ LIZ\n NASTY GAL\n 523W 6TH ST. & 330\n\n LOS ANGELES CA 90014","spans":[["ATTN. JOWENA MIGUEL/ LIZ\n NASTY GAL","Recipient"],["523W","AddressNumber"],["6TH","StreetName"],["ST.","StreetNamePostType"],["330","StreetName"],["LOS ANGELES","PlaceName"],["CA","StateName"],["90014","ZipCode"]]}
+{"text":"ATTN. JOWENA MIGUEL/ LIZ\n NASTY GAL\n 523W 6TH ST. & 330\n\n LOS ANGELES CA 90014","spans":[["ATTN. JOWENA MIGUEL/ LIZ\n NASTY GAL","Recipient"],["523W","AddressNumber"],["6TH","StreetName"],["ST.","StreetNamePostType"],["330","OccupancyIdentifier"],["LOS ANGELES","PlaceName"],["CA","StateName"],["90014","ZipCode"]]}
 {"text":"MARK ACKERLEY\n 460 BRYANT ST STE 100\n\n SAN FRANCISCO CA 94107-1303","spans":[["MARK ACKERLEY","Recipient"],["460","AddressNumber"],["BRYANT","StreetName"],["ST","StreetNamePostType"],["STE","OccupancyType"],["100","OccupancyIdentifier"],["SAN FRANCISCO","PlaceName"],["CA","StateName"],["94107-1303","ZipCode"]]}
 {"text":"BruceT Hopple\n cio DTZ\n 77 West Wucke! Drive. Ste 1900","spans":[["BruceT Hopple\n cio DTZ","Recipient"],["77","AddressNumber"],["West","StreetNamePreDirectional"],["Wucke!","StreetName"],["Drive.","StreetNamePostType"],["Ste","OccupancyType"],["1900","OccupancyIdentifier"]]}
 {"text":"US LEGAL SUPPORT INC\n US LEGAL SUPPORT INC\n 353 N SAM HOUSTON PKWY E\n\n STE 1200\n\n HOUSTON TX 77060","spans":[["US LEGAL SUPPORT INC\n US LEGAL SUPPORT INC","Recipient"],["353","AddressNumber"],["N","StreetNamePreDirectional"],["SAM HOUSTON","StreetName"],["PKWY","StreetNamePostType"],["E","StreetNamePostDirectional"],["STE","OccupancyType"],["1200","OccupancyIdentifier"],["HOUSTON","PlaceName"],["TX","StateName"],["77060","ZipCode"]]}
@@ -964,9 +964,9 @@
 {"text":"100 Gold Street, Room 5-O8, New York, New York","spans":[["100","AddressNumber"],["Gold","StreetName"],["Street","StreetNamePostType"],["Room","OccupancyType"],["5-O8","OccupancyIdentifier"],["New York","PlaceName"],["New York","StateName"]]}
 {"text":"253 Broadway, 2nd Floor, New York, N.Y","spans":[["253","AddressNumber"],["Broadway","StreetName"],["2nd","OccupancyIdentifier"],["Floor","OccupancyType"],["New York","PlaceName"],["N.Y","StateName"]]}
 {"text":"120-55 Queens Boulevard, 2nd Floor, Kew Gardens, N.Y. 11424.","spans":[["120-55","AddressNumber"],["Queens","StreetName"],["Boulevard","StreetNamePostType"],["2nd","OccupancyIdentifier"],["Floor","OccupancyType"],["Kew Gardens","PlaceName"],["N.Y.","StateName"],["11424.","ZipCode"]]}
-{"text":"160 Water Street, 12th Floor Executive Conference Room, New York, NY 10038.","spans":[["160","AddressNumber"],["Water","StreetName"],["Street","StreetNamePostType"],["12th","OccupancyIdentifier"],["Floor Executive Conference Room","OccupancyType"],["New York","PlaceName"],["NY","StateName"],["10038.","ZipCode"]]}
-{"text":"1901 Country Road 183 Carbon TX 76435","spans":[["1901","AddressNumber"],["Country Road 183","StreetName"],["Carbon","PlaceName"],["TX","StateName"],["76435","ZipCode"]]}
-{"text":"14442 Country Road 546 Nevada TX 75173","spans":[["14442","AddressNumber"],["Country Road 546","StreetName"],["Nevada","PlaceName"],["TX","StateName"],["75173","ZipCode"]]}
+{"text":"160 Water Street, 12th Floor Executive Conference Room, New York, NY 10038.","spans":[["160","AddressNumber"],["Water","StreetName"],["Street","StreetNamePostType"],["12th","OccupancyIdentifier"],["Floor","OccupancyType"],["Executive Conference","LandmarkName"],["Room","OccupancyType"],["New York","PlaceName"],["NY","StateName"],["10038.","ZipCode"]]}
+{"text":"1901 Country Road 183 Carbon TX 76435","spans":[["1901","AddressNumber"],["Country Road","StreetNamePreType"],["183","StreetName"],["Carbon","PlaceName"],["TX","StateName"],["76435","ZipCode"]]}
+{"text":"14442 Country Road 546 Nevada TX 75173","spans":[["14442","AddressNumber"],["Country Road","StreetNamePreType"],["546","StreetName"],["Nevada","PlaceName"],["TX","StateName"],["75173","ZipCode"]]}
 {"text":"115 Business Loop 70 w, Mizzou North, Rm 501\n Sponsored Programs Administration\n Columbia MO 65211","spans":[["115","AddressNumber"],["Business Loop","StreetNamePreType"],["70","StreetName"],["w","StreetNamePostDirectional"],["Mizzou North","LandmarkName"],["Rm","OccupancyType"],["501","OccupancyIdentifier"],["Sponsored Programs Administration","Recipient"],["Columbia","PlaceName"],["MO","StateName"],["65211","ZipCode"]]}
 {"text":"105-25 Horace Harding Expy N, Corona, NY","spans":[["105-25","AddressNumber"],["Horace Harding","StreetName"],["Expy","StreetNamePostType"],["N","StreetNamePostDirectional"],["Corona","PlaceName"],["NY","StateName"]]}
 {"text":"2110 SAINT JOHN W ST","spans":[["2110","AddressNumber"],["SAINT JOHN W","StreetName"],["ST","StreetNamePostType"]]}
@@ -991,7 +991,7 @@
 {"text":"12345 CLEVELAND BOULEVARD # 26, CLEVELAND OH 12345-6789","spans":[["12345","AddressNumber"],["CLEVELAND","StreetName"],["BOULEVARD","StreetNamePostType"],["#","OccupancyType"],["26","OccupancyIdentifier"],["CLEVELAND","PlaceName"],["OH","StateName"],["12345-6789","ZipCode"]]}
 {"text":"12345 TAMPA ROAD # 26, TAMPA FL 12345-6789","spans":[["12345","AddressNumber"],["TAMPA","StreetName"],["ROAD","StreetNamePostType"],["#","OccupancyType"],["26","OccupancyIdentifier"],["TAMPA","PlaceName"],["FL","StateName"],["12345-6789","ZipCode"]]}
 {"text":"12345 CLEVELAND ROAD # 26, CLEVELAND OH 12345-6789","spans":[["12345","AddressNumber"],["CLEVELAND","StreetName"],["ROAD","StreetNamePostType"],["#","OccupancyType"],["26","OccupancyIdentifier"],["CLEVELAND","PlaceName"],["OH","StateName"],["12345-6789","ZipCode"]]}
-{"text":"P.O. Box 48, Substation # 1; Galveston, TX 77555","spans":[["P.O. Box","USPSBoxType"],["48","USPSBoxID"],["Substation #","OccupancyType"],["1","OccupancyIdentifier"],["Galveston","PlaceName"],["TX","StateName"],["77555","ZipCode"]]}
+{"text":"P.O. Box 48, Substation # 1; Galveston, TX 77555","spans":[["P.O. Box","USPSBoxType"],["48","USPSBoxID"],["Substation","LandmarkName"],["#","OccupancyType"],["1","OccupancyIdentifier"],["Galveston","PlaceName"],["TX","StateName"],["77555","ZipCode"]]}
 {"text":"M & E Bank Building, Fake City, UT, 12345","spans":[["M & E Bank Building","LandmarkName"],["Fake City","PlaceName"],["UT","StateName"],["12345","ZipCode"]]}
 {"text":"lockbox 9351 po box 8500 philadelphia pa 19178","spans":[["lockbox","USPSBoxType"],["9351","USPSBoxID"],["po box","USPSBoxType"],["8500","USPSBoxID"],["philadelphia","PlaceName"],["pa","StateName"],["19178","ZipCode"]]}
 {"text":"100 alabama avenue nw ft payne al 35967","spans":[["100","AddressNumber"],["alabama","StreetName"],["avenue","StreetNamePostType"],["nw","StreetNamePostDirectional"],["ft payne","PlaceName"],["al","StateName"],["35967","ZipCode"]]}
@@ -1000,7 +1000,7 @@
 {"text":"b\"tag's flowers & gifts llc 204 gault ave. n. fort payne al 35968\"","spans":[["b\"tag's flowers & gifts llc","Recipient"],["204","AddressNumber"],["gault","StreetName"],["ave.","StreetNamePostType"],["n.","StreetNamePostDirectional"],["fort payne","PlaceName"],["al","StateName"],["35968\"","ZipCode"]]}
 {"text":"1 dna way msc 24 ca s san fran 94080-4918","spans":[["1","AddressNumber"],["dna","StreetName"],["way","StreetNamePostType"],["msc","OccupancyType"],["24","OccupancyIdentifier"],["ca","StateName"],["s san fran","PlaceName"],["94080-4918","ZipCode"]]}
 {"text":"1155 reliable parkway client code 28502 chicago il 60686","spans":[["1155","AddressNumber"],["reliable","StreetName"],["parkway","StreetNamePostType"],["client code","OccupancyType"],["28502","OccupancyIdentifier"],["chicago","PlaceName"],["il","StateName"],["60686","ZipCode"]]}
-{"text":"attn dept # 528, 4th floor 300 east randolph st chicago il 60601","spans":[["attn dept # 528","Recipient"],["4th","OccupancyIdentifier"],["floor","OccupancyType"],["300","AddressNumber"],["east","StreetNamePreDirectional"],["randolph","StreetName"],["st","StreetNamePostType"],["chicago","PlaceName"],["il","StateName"],["60601","ZipCode"]]}
+{"text":"attn dept # 528, 4th floor 300 east randolph st chicago il 60601","spans":[["attn","Recipient"],["dept #","OccupancyType"],["528","OccupancyIdentifier"],["4th","OccupancyIdentifier"],["floor","OccupancyType"],["300","AddressNumber"],["east","StreetNamePreDirectional"],["randolph","StreetName"],["st","StreetNamePostType"],["chicago","PlaceName"],["il","StateName"],["60601","ZipCode"]]}
 {"text":"department # 0524 p o box 120524 dallas tx 75312","spans":[["department #","OccupancyType"],["0524","OccupancyIdentifier"],["p o box","USPSBoxType"],["120524","USPSBoxID"],["dallas","PlaceName"],["tx","StateName"],["75312","ZipCode"]]}
 {"text":"rr # 1 box 103 a rio il 61472","spans":[["rr #","USPSBoxGroupType"],["1","USPSBoxGroupID"],["box","USPSBoxType"],["103 a","USPSBoxID"],["rio","PlaceName"],["il","StateName"],["61472","ZipCode"]]}
 {"text":"43 north 1250 west saint george ut 84770","spans":[["43","AddressNumber"],["north","StreetNamePreDirectional"],["1250","StreetName"],["west","StreetNamePostDirectional"],["saint george","PlaceName"],["ut","StateName"],["84770","ZipCode"]]}
@@ -1016,7 +1016,7 @@
 {"text":"rural route 1 box 1 louisville il 62858","spans":[["rural route","USPSBoxGroupType"],["1","USPSBoxGroupID"],["box","USPSBoxType"],["1","USPSBoxID"],["louisville","PlaceName"],["il","StateName"],["62858","ZipCode"]]}
 {"text":"10 birchwood park dr s cherry hill nj 08003-1128","spans":[["10","AddressNumber"],["birchwood park","StreetName"],["dr","StreetNamePostType"],["s","StreetNamePostDirectional"],["cherry hill","PlaceName"],["nj","StateName"],["08003-1128","ZipCode"]]}
 {"text":"9503 e. rush st. south el monte ca 91733","spans":[["9503","AddressNumber"],["e.","StreetNamePreDirectional"],["rush","StreetName"],["st.","StreetNamePostType"],["south el monte","PlaceName"],["ca","StateName"],["91733","ZipCode"]]}
-{"text":"401 church street, 14th flr, l & c twr div of fiscal services-fee section nashville tn 37243","spans":[["401","AddressNumber"],["church","StreetName"],["street","StreetNamePostType"],["14th","OccupancyIdentifier"],["flr","OccupancyType"],["l & c twr div of fiscal services-fee section","Recipient"],["nashville","PlaceName"],["tn","StateName"],["37243","ZipCode"]]}
+{"text":"401 church street, 14th flr, l & c twr div of fiscal services-fee section nashville tn 37243","spans":[["401","AddressNumber"],["church","StreetName"],["street","StreetNamePostType"],["14th","OccupancyIdentifier"],["flr","OccupancyType"],["l & c twr","LandmarkName"],["div of fiscal services-fee section","Recipient"],["nashville","PlaceName"],["tn","StateName"],["37243","ZipCode"]]}
 {"text":"po box 4869 dept 541 houston tx 77210","spans":[["po box","USPSBoxType"],["4869","USPSBoxID"],["dept","OccupancyType"],["541","OccupancyIdentifier"],["houston","PlaceName"],["tx","StateName"],["77210","ZipCode"]]}
 {"text":"364 golfview rd n palm beach fl 33406","spans":[["364","AddressNumber"],["golfview","StreetName"],["rd","StreetNamePostType"],["n palm beach","PlaceName"],["fl","StateName"],["33406","ZipCode"]]}
 {"text":"427 n tatnall st # 50430 wilmington de 19801-2230","spans":[["427","AddressNumber"],["n","StreetNamePreDirectional"],["tatnall","StreetName"],["st","StreetNamePostType"],["#","OccupancyType"],["50430","OccupancyIdentifier"],["wilmington","PlaceName"],["de","StateName"],["19801-2230","ZipCode"]]}
@@ -1037,8 +1037,8 @@
 {"text":"dept 34179 po box 39000 san francisco, ca 94139","spans":[["dept","OccupancyType"],["34179","OccupancyIdentifier"],["po box","USPSBoxType"],["39000","USPSBoxID"],["san francisco","PlaceName"],["ca","StateName"],["94139","ZipCode"]]}
 {"text":"213 grand avenue sw ft payne al 35967","spans":[["213","AddressNumber"],["grand","StreetName"],["avenue","StreetNamePostType"],["sw","StreetNamePostDirectional"],["ft payne","PlaceName"],["al","StateName"],["35967","ZipCode"]]}
 {"text":"715 spencer dr. west palm beach fl 33409","spans":[["715","AddressNumber"],["spencer","StreetName"],["dr.","StreetNamePostType"],["west palm beach","PlaceName"],["fl","StateName"],["33409","ZipCode"]]}
-{"text":"p o box 419267 dept 472 806009965 kansas city mo 64141","spans":[["p o box","USPSBoxType"],["419267","USPSBoxID"],["dept","OccupancyType"],["472 806009965","OccupancyIdentifier"],["kansas city","PlaceName"],["mo","StateName"],["64141","ZipCode"]]}
-{"text":"portofino n 507 2600 n flagler dr west palm beach fl 33407","spans":[["portofino","LandmarkName"],["n 507","OccupancyIdentifier"],["2600","AddressNumber"],["n","StreetNamePreDirectional"],["flagler","StreetName"],["dr","StreetNamePostType"],["west palm beach","PlaceName"],["fl","StateName"],["33407","ZipCode"]]}
+{"text":"p o box 419267 dept 472 806009965 kansas city mo 64141","spans":[["p o box","USPSBoxType"],["419267","USPSBoxID"],["dept","OccupancyType"],["472","OccupancyIdentifier"],["806009965","NotAddress"],["kansas city","PlaceName"],["mo","StateName"],["64141","ZipCode"]]}
+{"text":"portofino n 507 2600 n flagler dr west palm beach fl 33407","spans":[["portofino n","LandmarkName"],["507","OccupancyIdentifier"],["2600","AddressNumber"],["n","StreetNamePreDirectional"],["flagler","StreetName"],["dr","StreetNamePostType"],["west palm beach","PlaceName"],["fl","StateName"],["33407","ZipCode"]]}
 {"text":"654 n 800 e # 213 spanish fork ut 84660-1651","spans":[["654","AddressNumber"],["n","StreetNamePreDirectional"],["800","StreetName"],["e","StreetNamePostDirectional"],["#","OccupancyType"],["213","OccupancyIdentifier"],["spanish fork","PlaceName"],["ut","StateName"],["84660-1651","ZipCode"]]}
 {"text":"3000 scott plantation dr s mobile al 36695-9444","spans":[["3000","AddressNumber"],["scott plantation","StreetName"],["dr","StreetNamePostType"],["s","StreetNamePostDirectional"],["mobile","PlaceName"],["al","StateName"],["36695-9444","ZipCode"]]}
 {"text":"rr # 1 box 242 granville il 61326","spans":[["rr #","USPSBoxGroupType"],["1","USPSBoxGroupID"],["box","USPSBoxType"],["242","USPSBoxID"],["granville","PlaceName"],["il","StateName"],["61326","ZipCode"]]}
@@ -1060,7 +1060,7 @@
 {"text":"2855 old hwy 5, ste 110 burns prof. blg. blue ridge ga 30513","spans":[["2855","AddressNumber"],["old","StreetNamePreModifier"],["hwy","StreetNamePreType"],["5","StreetName"],["ste","OccupancyType"],["110","OccupancyIdentifier"],["burns prof. blg.","LandmarkName"],["blue ridge","PlaceName"],["ga","StateName"],["30513","ZipCode"]]}
 {"text":"1906 college heights blvd # 41066 bowling green ky 42101-1066","spans":[["1906","AddressNumber"],["college heights","StreetName"],["blvd","StreetNamePostType"],["#","OccupancyType"],["41066","OccupancyIdentifier"],["bowling green","PlaceName"],["ky","StateName"],["42101-1066","ZipCode"]]}
 {"text":"558 e castle pines pkwy # 173 castle pines co 80108-4608","spans":[["558","AddressNumber"],["e","StreetNamePreDirectional"],["castle pines","StreetName"],["pkwy","StreetNamePostType"],["#","OccupancyType"],["173","OccupancyIdentifier"],["castle pines","PlaceName"],["co","StateName"],["80108-4608","ZipCode"]]}
-{"text":"dept pn-12 1500 south hicks rd, suite 400 rolling meadows il 60008","spans":[["dept pn","OccupancyType"],["-12","OccupancyIdentifier"],["1500","AddressNumber"],["south","StreetNamePreDirectional"],["hicks","StreetName"],["rd","StreetNamePostType"],["suite","OccupancyType"],["400","OccupancyIdentifier"],["rolling meadows","PlaceName"],["il","StateName"],["60008","ZipCode"]]}
+{"text":"dept pn-12 1500 south hicks rd, suite 400 rolling meadows il 60008","spans":[["dept","OccupancyType"],["pn-12","OccupancyIdentifier"],["1500","AddressNumber"],["south","StreetNamePreDirectional"],["hicks","StreetName"],["rd","StreetNamePostType"],["suite","OccupancyType"],["400","OccupancyIdentifier"],["rolling meadows","PlaceName"],["il","StateName"],["60008","ZipCode"]]}
 {"text":"dept 781115 po box 78000 detroit mi 48278","spans":[["dept","OccupancyType"],["781115","OccupancyIdentifier"],["po box","USPSBoxType"],["78000","USPSBoxID"],["detroit","PlaceName"],["mi","StateName"],["48278","ZipCode"]]}
 {"text":"600 32nd avenue, interim unit 1 san francisco, ca, 94121","spans":[["600","AddressNumber"],["32nd","StreetName"],["avenue","StreetNamePostType"],["interim unit","OccupancyType"],["1","OccupancyIdentifier"],["san francisco","PlaceName"],["ca","StateName"],["94121","ZipCode"]]}
 {"text":"504 seville d ste 201 denton tx 76205","spans":[["504","AddressNumber"],["seville d","StreetName"],["ste","OccupancyType"],["201","OccupancyIdentifier"],["denton","PlaceName"],["tx","StateName"],["76205","ZipCode"]]}
@@ -1090,12 +1090,12 @@
 {"text":"4500 pga blvd, # 204 palm beach gardens fl 33418","spans":[["4500","AddressNumber"],["pga","StreetName"],["blvd","StreetNamePostType"],["#","OccupancyType"],["204","OccupancyIdentifier"],["palm beach gardens","PlaceName"],["fl","StateName"],["33418","ZipCode"]]}
 {"text":"file 30538 p.o. box 60000 san francisco ca 94160","spans":[["file","OccupancyType"],["30538","OccupancyIdentifier"],["p.o. box","USPSBoxType"],["60000","USPSBoxID"],["san francisco","PlaceName"],["ca","StateName"],["94160","ZipCode"]]}
 {"text":"4674 marshall rd box 15 ca garden valley 95633-9306","spans":[["4674","AddressNumber"],["marshall","StreetName"],["rd","StreetNamePostType"],["box","USPSBoxType"],["15","USPSBoxID"],["ca","StateName"],["garden valley","PlaceName"],["95633-9306","ZipCode"]]}
-{"text":"research administration and finance 110 8th street, west hall, room 311 troy ny 12180","spans":[["research administration and finance","Recipient"],["110","AddressNumber"],["8th","StreetName"],["street","StreetNamePostType"],["west","OccupancyIdentifier"],["hall","OccupancyType"],["room","OccupancyType"],["311","OccupancyIdentifier"],["troy","PlaceName"],["ny","StateName"],["12180","ZipCode"]]}
+{"text":"research administration and finance 110 8th street, west hall, room 311 troy ny 12180","spans":[["research administration and finance","Recipient"],["110","AddressNumber"],["8th","StreetName"],["street","StreetNamePostType"],["west hall","LandmarkName"],["room","OccupancyType"],["311","OccupancyIdentifier"],["troy","PlaceName"],["ny","StateName"],["12180","ZipCode"]]}
 {"text":"1732 1st ave # 25366 new york ny 10128-5177","spans":[["1732","AddressNumber"],["1st","StreetName"],["ave","StreetNamePostType"],["#","OccupancyType"],["25366","OccupancyIdentifier"],["new york","PlaceName"],["ny","StateName"],["10128-5177","ZipCode"]]}
 {"text":"2010 w ave k ste 545 lancaster ca 93536-5229","spans":[["2010","AddressNumber"],["w","StreetNamePreDirectional"],["ave","StreetNamePreType"],["k","StreetName"],["ste","OccupancyType"],["545","OccupancyIdentifier"],["lancaster","PlaceName"],["ca","StateName"],["93536-5229","ZipCode"]]}
 {"text":"10905 spruce dr n la porte tx 77571","spans":[["10905","AddressNumber"],["spruce","StreetName"],["dr","StreetNamePostType"],["n","StreetNamePostDirectional"],["la porte","PlaceName"],["tx","StateName"],["77571","ZipCode"]]}
 {"text":"125 e merritt island cswy # 107341 merritt island fl 32952-3699","spans":[["125","AddressNumber"],["e","StreetNamePreDirectional"],["merritt island","StreetName"],["cswy","StreetNamePostType"],["#","OccupancyType"],["107341","OccupancyIdentifier"],["merritt island","PlaceName"],["fl","StateName"],["32952-3699","ZipCode"]]}
-{"text":"4193 solutions center lockbox no 774193 chicago il 60677","spans":[["4193","AddressNumber"],["solutions","StreetName"],["center","StreetNamePostType"],["lockbox","USPSBoxType"],["no 774193","USPSBoxID"],["chicago","PlaceName"],["il","StateName"],["60677","ZipCode"]]}
+{"text":"4193 solutions center lockbox no 774193 chicago il 60677","spans":[["4193","AddressNumber"],["solutions","StreetName"],["center","StreetNamePostType"],["lockbox no","USPSBoxType"],["774193","USPSBoxID"],["chicago","PlaceName"],["il","StateName"],["60677","ZipCode"]]}
 {"text":"1260 arrow highway blg e upland ca 91786-0000","spans":[["1260","AddressNumber"],["arrow","StreetName"],["highway","StreetNamePostType"],["blg","OccupancyType"],["e","OccupancyIdentifier"],["upland","PlaceName"],["ca","StateName"],["91786-0000","ZipCode"]]}
 {"text":"11085 gravois industrial st louis mo 63128","spans":[["11085","AddressNumber"],["gravois industrial","StreetName"],["st louis","PlaceName"],["mo","StateName"],["63128","ZipCode"]]}
 {"text":"1100 n dearborn # 403 rm 306 chicago il 60610","spans":[["1100","AddressNumber"],["n","StreetNamePreDirectional"],["dearborn","StreetName"],["#","OccupancyType"],["403","OccupancyIdentifier"],["rm","OccupancyType"],["306","OccupancyIdentifier"],["chicago","PlaceName"],["il","StateName"],["60610","ZipCode"]]}
@@ -1122,7 +1122,7 @@
 {"text":"1 dna way msc 24 s san fran ca 94080-4918","spans":[["1","AddressNumber"],["dna","StreetName"],["way","StreetNamePostType"],["msc","OccupancyType"],["24","OccupancyIdentifier"],["s san fran","PlaceName"],["ca","StateName"],["94080-4918","ZipCode"]]}
 {"text":"188 n main st # 1 branford ct","spans":[["188","AddressNumber"],["n","StreetNamePreDirectional"],["main","StreetName"],["st","StreetNamePostType"],["#","OccupancyType"],["1","OccupancyIdentifier"],["branford","PlaceName"],["ct","StateName"]]}
 {"text":"2070 homewood blvd., # 502 delray beach fl 33445","spans":[["2070","AddressNumber"],["homewood","StreetName"],["blvd.","StreetNamePostType"],["#","OccupancyType"],["502","OccupancyIdentifier"],["delray beach","PlaceName"],["fl","StateName"],["33445","ZipCode"]]}
-{"text":"ou health sciences center p.o box 26901, scb 223 oklahoma city ok 73126","spans":[["ou health sciences center","LandmarkName"],["p.o box","USPSBoxType"],["26901","USPSBoxID"],["scb","OccupancyType"],["223","OccupancyIdentifier"],["oklahoma city","PlaceName"],["ok","StateName"],["73126","ZipCode"]]}
+{"text":"ou health sciences center p.o box 26901, scb 223 oklahoma city ok 73126","spans":[["ou health sciences center","Recipient"],["p.o box","USPSBoxType"],["26901","USPSBoxID"],["scb","OccupancyType"],["223","OccupancyIdentifier"],["oklahoma city","PlaceName"],["ok","StateName"],["73126","ZipCode"]]}
 {"text":"1120 w 175th st east hazel crest il 60429","spans":[["1120","AddressNumber"],["w","StreetNamePreDirectional"],["175th","StreetName"],["st","StreetNamePostType"],["east hazel crest","PlaceName"],["il","StateName"],["60429","ZipCode"]]}
 {"text":"attn:charlotte duran 2905 rodeo park drive east bld 1 santa fe nm 87505","spans":[["attn:charlotte duran","Recipient"],["2905","AddressNumber"],["rodeo park","StreetName"],["drive","StreetNamePostType"],["east","StreetNamePostDirectional"],["bld","OccupancyType"],["1","OccupancyIdentifier"],["santa fe","PlaceName"],["nm","StateName"],["87505","ZipCode"]]}
 {"text":"1275 cromwell ave rocky hill ct","spans":[["1275","AddressNumber"],["cromwell","StreetName"],["ave","StreetNamePostType"],["rocky hill","PlaceName"],["ct","StateName"]]}
@@ -1167,7 +1167,7 @@
 {"text":"dept 30525 po box 790126 st louis mo 63179","spans":[["dept","OccupancyType"],["30525","OccupancyIdentifier"],["po box","USPSBoxType"],["790126","USPSBoxID"],["st louis","PlaceName"],["mo","StateName"],["63179","ZipCode"]]}
 {"text":"11408 otter creek south blvd mabelvale ar 72103","spans":[["11408","AddressNumber"],["otter creek south","StreetName"],["blvd","StreetNamePostType"],["mabelvale","PlaceName"],["ar","StateName"],["72103","ZipCode"]]}
 {"text":"109 paradose harbour bvd. apt. 305 north palm beach fl 33408","spans":[["109","AddressNumber"],["paradose harbour","StreetName"],["bvd.","StreetNamePostType"],["apt.","OccupancyType"],["305","OccupancyIdentifier"],["north palm beach","PlaceName"],["fl","StateName"],["33408","ZipCode"]]}
-{"text":"6000 feldwood road attn: lockbox # 402605 college park ga 30349","spans":[["6000","AddressNumber"],["feldwood","StreetName"],["road","StreetNamePostType"],["attn: lockbox # 402605","Recipient"],["college park","PlaceName"],["ga","StateName"],["30349","ZipCode"]]}
+{"text":"6000 feldwood road attn: lockbox # 402605 college park ga 30349","spans":[["6000","AddressNumber"],["feldwood","StreetName"],["road","StreetNamePostType"],["attn:","Recipient"],["lockbox #","USPSBoxType"],["402605","USPSBoxID"],["college park","PlaceName"],["ga","StateName"],["30349","ZipCode"]]}
 {"text":"3245 latta rd # 16988 rochester ny 14616","spans":[["3245","AddressNumber"],["latta","StreetName"],["rd","StreetNamePostType"],["#","OccupancyType"],["16988","OccupancyIdentifier"],["rochester","PlaceName"],["ny","StateName"],["14616","ZipCode"]]}
 {"text":"75 remittance dr. suite 1515 acct # 4398032 chicago il 60675","spans":[["75","AddressNumber"],["remittance","StreetName"],["dr.","StreetNamePostType"],["suite","OccupancyType"],["1515","OccupancyIdentifier"],["acct # 4398032","NotAddress"],["chicago","PlaceName"],["il","StateName"],["60675","ZipCode"]]}
 {"text":"re: acct # 50016 p.o. box 972651 dallas tx 75397","spans":[["re: acct # 50016","NotAddress"],["p.o. box","USPSBoxType"],["972651","USPSBoxID"],["dallas","PlaceName"],["tx","StateName"],["75397","ZipCode"]]}
@@ -1194,7 +1194,7 @@
 {"text":"2945 rodeo park dr east santa fe nm 87505","spans":[["2945","AddressNumber"],["rodeo park","StreetName"],["dr","StreetNamePostType"],["east","StreetNamePostDirectional"],["santa fe","PlaceName"],["nm","StateName"],["87505","ZipCode"]]}
 {"text":"4900 w. 95th st. lockbox 233204 oak lawn fl 60453","spans":[["4900","AddressNumber"],["w.","StreetNamePreDirectional"],["95th","StreetName"],["st.","StreetNamePostType"],["lockbox","USPSBoxType"],["233204","USPSBoxID"],["oak lawn","PlaceName"],["fl","StateName"],["60453","ZipCode"]]}
 {"text":"department 1480 po box 4110 woburn ma 01888","spans":[["department","OccupancyType"],["1480","OccupancyIdentifier"],["po box","USPSBoxType"],["4110","USPSBoxID"],["woburn","PlaceName"],["ma","StateName"],["01888","ZipCode"]]}
-{"text":"bin # 150003 po box 790322 st. louis mo 63179","spans":[["bin #","OccupancyType"],["150003","OccupancyIdentifier"],["po box","USPSBoxType"],["790322","USPSBoxID"],["st. louis","PlaceName"],["mo","StateName"],["63179","ZipCode"]]}
+{"text":"bin # 150003 po box 790322 st. louis mo 63179","spans":[["bin #","USPSBoxType"],["150003","USPSBoxID"],["po box","USPSBoxType"],["790322","USPSBoxID"],["st. louis","PlaceName"],["mo","StateName"],["63179","ZipCode"]]}
 {"text":"1950 n stemmons freeway suite 5010 lockbox 848104 dallas tx 75207","spans":[["1950","AddressNumber"],["n","StreetNamePreDirectional"],["stemmons","StreetName"],["freeway","StreetNamePostType"],["suite","OccupancyType"],["5010","OccupancyIdentifier"],["lockbox","USPSBoxType"],["848104","USPSBoxID"],["dallas","PlaceName"],["tx","StateName"],["75207","ZipCode"]]}
 {"text":"5280 main st n saint petersburg fl 33714-2245","spans":[["5280","AddressNumber"],["main","StreetName"],["st","StreetNamePostType"],["n","StreetNamePostDirectional"],["saint petersburg","PlaceName"],["fl","StateName"],["33714-2245","ZipCode"]]}
 {"text":"1191 n. federal highway delray beach fl 33483","spans":[["1191","AddressNumber"],["n.","StreetNamePreDirectional"],["federal","StreetName"],["highway","StreetNamePostType"],["delray beach","PlaceName"],["fl","StateName"],["33483","ZipCode"]]}
@@ -1221,7 +1221,7 @@
 {"text":"300 Frank W. Burr Boulevard Teaneck","spans":[["300","AddressNumber"],["Frank W. Burr","StreetName"],["Boulevard","StreetNamePostType"],["Teaneck","PlaceName"]]}
 {"text":"8213 Shady Oaks Dr","spans":[["8213","AddressNumber"],["Shady Oaks","StreetName"],["Dr","StreetNamePostType"]]}
 {"text":"800 BIESTERFIELD RD STE 402 ELK GROVE VILLAGE IL 60007","spans":[["800","AddressNumber"],["BIESTERFIELD","StreetName"],["RD","StreetNamePostType"],["STE","OccupancyType"],["402","OccupancyIdentifier"],["ELK GROVE VILLAGE","PlaceName"],["IL","StateName"],["60007","ZipCode"]]}
-{"text":"38 Private Road 54606","spans":[["38","AddressNumber"],["Private","StreetName"],["Road","StreetNamePostType"],["54606","ZipCode"]]}
+{"text":"38 Private Road 54606","spans":[["38","AddressNumber"],["Private Road","StreetNamePreType"],["54606","StreetName"]]}
 {"text":"P.O. Box 48","spans":[["P.O. Box","USPSBoxType"],["48","USPSBoxID"]]}
 {"text":"12514 Monterey Circle","spans":[["12514","AddressNumber"],["Monterey","StreetName"],["Circle","StreetNamePostType"]]}
 {"text":"1 Washington Square Village Apt 10A New York NY 10012","spans":[["1","AddressNumber"],["Washington Square","StreetName"],["Village","StreetNamePostType"],["Apt","OccupancyType"],["10A","OccupancyIdentifier"],["New York","PlaceName"],["NY","StateName"],["10012","ZipCode"]]}
@@ -1232,7 +1232,7 @@
 {"text":"1329 N Illinois Route 3","spans":[["1329","AddressNumber"],["N","StreetNamePreDirectional"],["Illinois Route","StreetNamePreType"],["3","StreetName"]]}
 {"text":"8617 Terrell Dr","spans":[["8617","AddressNumber"],["Terrell","StreetName"],["Dr","StreetNamePostType"]]}
 {"text":"PO BOX 195","spans":[["PO BOX","USPSBoxType"],["195","USPSBoxID"]]}
-{"text":"3665 Anderson County Rd 312","spans":[["3665","AddressNumber"],["Anderson County Rd 312","StreetName"]]}
+{"text":"3665 Anderson County Rd 312","spans":[["3665","AddressNumber"],["Anderson County Rd","StreetNamePreType"],["312","StreetName"]]}
 {"text":"176-214 Box Elder St","spans":[["176-214","AddressNumber"],["Box Elder","StreetName"],["St","StreetNamePostType"]]}
 {"text":"3121 187th street crt n east moline il 61244","spans":[["3121","AddressNumber"],["187th street","StreetName"],["crt","StreetNamePostType"],["n","StreetNamePostDirectional"],["east moline","PlaceName"],["il","StateName"],["61244","ZipCode"]]}
 {"text":"162 Jack Pine St","spans":[["162","AddressNumber"],["Jack Pine","StreetName"],["St","StreetNamePostType"]]}
@@ -1301,12 +1301,12 @@
 {"text":"160 JAMES W DAVIS LN SANFORD 27332","spans":[["160","AddressNumber"],["JAMES W DAVIS","StreetName"],["LN","StreetNamePostType"],["SANFORD","PlaceName"],["27332","ZipCode"]]}
 {"text":"902 LAKE N SHORE DR MOREHEAD CITY 28557","spans":[["902","AddressNumber"],["LAKE N SHORE","StreetName"],["DR","StreetNamePostType"],["MOREHEAD CITY","PlaceName"],["28557","ZipCode"]]}
 {"text":"728 C AND N SMITH MILL RD STONEVILLE 27048","spans":[["728","AddressNumber"],["C AND N SMITH MILL","StreetName"],["RD","StreetNamePostType"],["STONEVILLE","PlaceName"],["27048","ZipCode"]]}
-{"text":"820 North Highway 71 Business Lowell AR 72745","spans":[["820","AddressNumber"],["North","StreetNamePreDirectional"],["Highway 71 Business","StreetName"],["Lowell","PlaceName"],["AR","StateName"],["72745","ZipCode"]]}
+{"text":"820 North Highway 71 Business Lowell AR 72745","spans":[["820","AddressNumber"],["North","StreetNamePreDirectional"],["Highway","StreetNamePreType"],["71 Business","StreetName"],["Lowell","PlaceName"],["AR","StateName"],["72745","ZipCode"]]}
 {"text":"100 GENERAL A S JOHNSON ST STANLEY 28164","spans":[["100","AddressNumber"],["GENERAL A S JOHNSON","StreetName"],["ST","StreetNamePostType"],["STANLEY","PlaceName"],["28164","ZipCode"]]}
 {"text":"410 PIEDMONT AVE # APT 2 SHELBY 28150","spans":[["410","AddressNumber"],["PIEDMONT","StreetName"],["AVE","StreetNamePostType"],["# APT","OccupancyType"],["2","OccupancyIdentifier"],["SHELBY","PlaceName"],["28150","ZipCode"]]}
-{"text":"5191 RIVER RD LIBERTY GROVE RD NORTH WILKESBORO 28659","spans":[["5191","AddressNumber"],["RIVER RD LIBERTY GROVE","StreetName"],["RD","StreetNamePostType"],["NORTH WILKESBORO","PlaceName"],["28659","ZipCode"]]}
+{"text":"5191 RIVER RD LIBERTY GROVE RD NORTH WILKESBORO 28659","spans":[["5191","AddressNumber"],["RIVER","StreetName"],["RD","StreetNamePostType"],["LIBERTY GROVE","StreetName"],["RD","StreetNamePostType"],["NORTH WILKESBORO","PlaceName"],["28659","ZipCode"]]}
 {"text":"61 WOODROW W WELCH LN CHEROKEE 28719","spans":[["61","AddressNumber"],["WOODROW W WELCH","StreetName"],["LN","StreetNamePostType"],["CHEROKEE","PlaceName"],["28719","ZipCode"]]}
-{"text":"2296 COMPASS POINTE SOUTH WYND NE LELAND 28451","spans":[["2296","AddressNumber"],["COMPASS POINTE SOUTH WYND","StreetName"],["NE","StreetNamePostDirectional"],["LELAND","PlaceName"],["28451","ZipCode"]]}
+{"text":"2296 COMPASS POINTE SOUTH WYND NE LELAND 28451","spans":[["2296","AddressNumber"],["COMPASS POINTE SOUTH","StreetName"],["WYND","StreetNamePostType"],["NE","StreetNamePostDirectional"],["LELAND","PlaceName"],["28451","ZipCode"]]}
 {"text":"340 JAMES W GRAHAM RD MAXTON 28364","spans":[["340","AddressNumber"],["JAMES W GRAHAM","StreetName"],["RD","StreetNamePostType"],["MAXTON","PlaceName"],["28364","ZipCode"]]}
 {"text":"545 LIBERTY ST # APT 25 DURHAM 27701","spans":[["545","AddressNumber"],["LIBERTY","StreetName"],["ST","StreetNamePostType"],["# APT","OccupancyType"],["25","OccupancyIdentifier"],["DURHAM","PlaceName"],["27701","ZipCode"]]}
 {"text":"337 HOBSON DR # APT 5 MOCKSVILLE 27028","spans":[["337","AddressNumber"],["HOBSON","StreetName"],["DR","StreetNamePostType"],["# APT","OccupancyType"],["5","OccupancyIdentifier"],["MOCKSVILLE","PlaceName"],["27028","ZipCode"]]}
@@ -1347,7 +1347,7 @@
 {"text":"15841 RONALD W REAGAN BLVD","spans":[["15841","AddressNumber"],["RONALD W REAGAN","StreetName"],["BLVD","StreetNamePostType"]]}
 {"text":"5017 I 49 S SERVICE RD","spans":[["5017","AddressNumber"],["I 49 S SERVICE","StreetName"],["RD","StreetNamePostType"]]}
 {"text":"851 UNITED STATES HIGHWAY 53 BSNSS RTE N","spans":[["851","AddressNumber"],["UNITED STATES HIGHWAY 53 BSNSS","StreetName"],["RTE","StreetNamePostType"],["N","StreetNamePostDirectional"]]}
-{"text":"4354 US 117 SOUTH ALT HWY","spans":[["4354","AddressNumber"],["US 117 SOUTH ALT","StreetName"],["HWY","StreetNamePostType"]]}
+{"text":"4354 US 117 SOUTH ALT HWY","spans":[["4354","AddressNumber"],["US","StreetNamePreType"],["117 SOUTH ALT","StreetName"],["HWY","StreetNamePostType"]]}
 {"text":"3950 N A W GRIMES BLVD","spans":[["3950","AddressNumber"],["N","StreetNamePreDirectional"],["A W GRIMES","StreetName"],["BLVD","StreetNamePostType"]]}
 {"text":"201 SCOTTSVILLE W HENRIETTA RD","spans":[["201","AddressNumber"],["SCOTTSVILLE W HENRIETTA","StreetName"],["RD","StreetNamePostType"]]}
 {"text":"425 AVALON PARK SOUTH BLVD","spans":[["425","AddressNumber"],["AVALON PARK SOUTH","StreetName"],["BLVD","StreetNamePostType"]]}
@@ -1355,7 +1355,7 @@
 {"text":"14710 W PORTAGE RIVER SOUTH RD","spans":[["14710","AddressNumber"],["W","StreetNamePreDirectional"],["PORTAGE RIVER SOUTH","StreetName"],["RD","StreetNamePostType"]]}
 {"text":"2000 DR N W ATKINSON BLVD","spans":[["2000","AddressNumber"],["DR N W ATKINSON","StreetName"],["BLVD","StreetNamePostType"]]}
 {"text":"2361 CONG W L DICKINSON DR","spans":[["2361","AddressNumber"],["CONG W L DICKINSON","StreetName"],["DR","StreetNamePostType"]]}
-{"text":"1740 UNITED STATES HIGHWAY 18 BSNSS RTE W","spans":[["1740","AddressNumber"],["UNITED STATES HIGHWAY 18 BSNSS","StreetName"],["RTE","StreetNamePostType"],["W","StreetNamePostDirectional"]]}
+{"text":"1740 UNITED STATES HIGHWAY 18 BSNSS RTE W","spans":[["1740","AddressNumber"],["UNITED STATES HIGHWAY","StreetNamePreType"],["18 BSNSS RTE","StreetName"],["W","StreetNamePostDirectional"]]}
 {"text":"4351 THE CIRCLE AT NORTH HILLS ST","spans":[["4351","AddressNumber"],["THE CIRCLE AT NORTH HILLS","StreetName"],["ST","StreetNamePostType"]]}
 {"text":"134 ASTRONAUT E S ONIZUKA ST","spans":[["134","AddressNumber"],["ASTRONAUT E S ONIZUKA","StreetName"],["ST","StreetNamePostType"]]}
 {"text":"810 S W S YOUNG DR","spans":[["810","AddressNumber"],["S W","StreetNamePreDirectional"],["S YOUNG","StreetName"],["DR","StreetNamePostType"]]}
@@ -1376,7 +1376,7 @@
 {"text":"3481 Kingstown Road South Kingstown, Rhode Island 02892 United States","spans":[["3481","AddressNumber"],["Kingstown","StreetName"],["Road","StreetNamePostType"],["South Kingstown","PlaceName"],["Rhode Island","StateName"],["02892","ZipCode"],["United States","CountryName"]]}
 {"text":"209 4th Avenue Asbury Park, New Jersey 07712 United States","spans":[["209","AddressNumber"],["4th","StreetName"],["Avenue","StreetNamePostType"],["Asbury Park","PlaceName"],["New Jersey","StateName"],["07712","ZipCode"],["United States","CountryName"]]}
 {"text":"600 E Boulevard Ave, Dept 301 Bismarck, North Dakota 58505 United States","spans":[["600","AddressNumber"],["E","StreetNamePreDirectional"],["Boulevard","StreetName"],["Ave","StreetNamePostType"],["Dept","OccupancyType"],["301","OccupancyIdentifier"],["Bismarck","PlaceName"],["North Dakota","StateName"],["58505","ZipCode"],["United States","CountryName"]]}
-{"text":"510 U.S. 17 Business Surfside Beach, South Carolina 29575 United States","spans":[["510","AddressNumber"],["U.S. 17 Business","StreetName"],["Surfside Beach","PlaceName"],["South Carolina","StateName"],["29575","ZipCode"],["United States","CountryName"]]}
+{"text":"510 U.S. 17 Business Surfside Beach, South Carolina 29575 United States","spans":[["510","AddressNumber"],["U.S.","StreetNamePreType"],["17 Business","StreetName"],["Surfside Beach","PlaceName"],["South Carolina","StateName"],["29575","ZipCode"],["United States","CountryName"]]}
 {"text":"3110 West 12th Street Sioux Falls, South Dakota 57104 United States","spans":[["3110","AddressNumber"],["West","StreetNamePreDirectional"],["12th","StreetName"],["Street","StreetNamePostType"],["Sioux Falls","PlaceName"],["South Dakota","StateName"],["57104","ZipCode"],["United States","CountryName"]]}
 {"text":"42 Water Street New Shoreham, Rhode Island 02807 United States","spans":[["42","AddressNumber"],["Water","StreetName"],["Street","StreetNamePostType"],["New Shoreham","PlaceName"],["Rhode Island","StateName"],["02807","ZipCode"],["United States","CountryName"]]}
 {"text":"291 Dairy Barn Lane Fort Mill, South Carolina 29715 United States","spans":[["291","AddressNumber"],["Dairy Barn","StreetName"],["Lane","StreetNamePostType"],["Fort Mill","PlaceName"],["South Carolina","StateName"],["29715","ZipCode"],["United States","CountryName"]]}
@@ -1403,10 +1403,10 @@
 {"text":"4013 W COUNTY ROAD MM, Lebanon, WI 53098","spans":[["4013","AddressNumber"],["W","StreetNamePreDirectional"],["COUNTY ROAD","StreetNamePreType"],["MM","StreetName"],["Lebanon","PlaceName"],["WI","StateName"],["53098","ZipCode"]]}
 {"text":"6842 COUNTY ROAD D, Almond, WI 54909","spans":[["6842","AddressNumber"],["COUNTY ROAD","StreetNamePreType"],["D","StreetName"],["Almond","PlaceName"],["WI","StateName"],["54909","ZipCode"]]}
 {"text":"1737 COUNTY ROAD VV, Seymour, WI 54165","spans":[["1737","AddressNumber"],["COUNTY ROAD","StreetNamePreType"],["VV","StreetName"],["Seymour","PlaceName"],["WI","StateName"],["54165","ZipCode"]]}
-{"text":"COUNTY ROAD UV, Logan Township, NE 68038","spans":[["COUNTY ROAD UV","StreetName"],["Logan Township","PlaceName"],["NE","StateName"],["68038","ZipCode"]]}
+{"text":"COUNTY ROAD UV, Logan Township, NE 68038","spans":[["COUNTY ROAD","StreetNamePreType"],["UV","StreetName"],["Logan Township","PlaceName"],["NE","StateName"],["68038","ZipCode"]]}
 {"text":"1224 COUNTY ROAD DV, CASHTON, WI 54619","spans":[["1224","AddressNumber"],["COUNTY ROAD","StreetName"],["DV","StreetNamePostType"],["CASHTON","PlaceName"],["WI","StateName"],["54619","ZipCode"]]}
 {"text":"610 EAST MAIN MARION KANSAS","spans":[["610","AddressNumber"],["EAST","StreetNamePreDirectional"],["MAIN","StreetName"],["MARION","PlaceName"],["KANSAS","StateName"]]}
-{"text":"10 EAST LAKE, DENVER, COLORADO","spans":[["10","AddressNumber"],["EAST","StreetName"],["LAKE","StreetNamePostType"],["DENVER","PlaceName"],["COLORADO","StateName"]]}
+{"text":"10 EAST LAKE, DENVER, COLORADO","spans":[["10","AddressNumber"],["EAST","StreetNamePreDirectional"],["LAKE","StreetName"],["DENVER","PlaceName"],["COLORADO","StateName"]]}
 {"text":"2104 WINDSOR PLACE, SAVOY, ILLINOIS","spans":[["2104","AddressNumber"],["WINDSOR","StreetName"],["PLACE","StreetNamePostType"],["SAVOY","PlaceName"],["ILLINOIS","StateName"]]}
 {"text":"19 HARGROVE GRADE, PALM COAST FL","spans":[["19","AddressNumber"],["HARGROVE GRADE","StreetName"],["PALM COAST","PlaceName"],["FL","StateName"]]}
 {"text":"100 WEST SEVENTH, LOS ANGELES, CALIFORNIA","spans":[["100","AddressNumber"],["WEST","StreetNamePreDirectional"],["SEVENTH","StreetName"],["LOS ANGELES","PlaceName"],["CALIFORNIA","StateName"]]}
@@ -1443,7 +1443,7 @@
 {"text":"1411 49th Street South, Saint Petersburg, FL 33707","spans":[["1411","AddressNumber"],["49th","StreetName"],["Street","StreetNamePostType"],["South","StreetNamePostDirectional"],["Saint Petersburg","PlaceName"],["FL","StateName"],["33707","ZipCode"]]}
 {"text":"110 1st Street Southwest, Moultrie, GA 31768","spans":[["110","AddressNumber"],["1st","StreetName"],["Street","StreetNamePostType"],["Southwest","StreetNamePostDirectional"],["Moultrie","PlaceName"],["GA","StateName"],["31768","ZipCode"]]}
 {"text":"Highway 34 East, Albia, IA 52531","spans":[["Highway","StreetNamePreType"],["34","StreetName"],["East","StreetNamePostDirectional"],["Albia","PlaceName"],["IA","StateName"],["52531","ZipCode"]]}
-{"text":"2615 1/2 Gary Avenue, Dodge City, KS 67801","spans":[["2615 1/2","AddressNumber"],["Gary","StreetName"],["Avenue","StreetNamePostType"],["Dodge City","PlaceName"],["KS","StateName"],["67801","ZipCode"]]}
+{"text":"2615 1/2 Gary Avenue, Dodge City, KS 67801","spans":[["2615","AddressNumber"],["1/2","AddressNumberSuffix"],["Gary","StreetName"],["Avenue","StreetNamePostType"],["Dodge City","PlaceName"],["KS","StateName"],["67801","ZipCode"]]}
 {"text":"New Iberia, LA 70560","spans":[["New Iberia","PlaceName"],["LA","StateName"],["70560","ZipCode"]]}
 {"text":"3555 68th Street Southeast, Caledonia, MI 49316","spans":[["3555","AddressNumber"],["68th","StreetName"],["Street","StreetNamePostType"],["Southeast","StreetNamePostDirectional"],["Caledonia","PlaceName"],["MI","StateName"],["49316","ZipCode"]]}
 {"text":"Highway 59 North, Detroit Lakes, MN 56501","spans":[["Highway","StreetNamePreType"],["59","StreetName"],["North","StreetNamePostDirectional"],["Detroit Lakes","PlaceName"],["MN","StateName"],["56501","ZipCode"]]}

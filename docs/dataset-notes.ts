@@ -181,7 +181,7 @@ export const DATASET_NOTES: Record<string, DatasetNotes> = {
     why: "Real business mail: organization names, suites, floors, mail codes, named buildings, house numbers in words (One Main Plaza), nine-digit ZIPs with no hyphen, rural routes, intersections and lines split by line breaks.",
     weaknesses: [
       "Offices and PO boxes are much more common than homes, and most text is uppercase.",
-      "Lines neither the rules nor the hand labels cover (about 7%) are left out, so the strangest ones are missing.",
+      "The lines no rule covers were labeled by an LLM, and only a sample of those labels was checked.",
       "The fields are joined with commas or line breaks by the build, not by the filer.",
       "Rare forms are kept in full and the rest sampled, so shares of forms are not the source's.",
     ],
